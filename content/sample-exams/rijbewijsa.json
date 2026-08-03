@@ -1,0 +1,1649 @@
+[
+  {
+    "questionArray": {
+      "question": "You're on the motorway. What is the maximum allowed speed here?",
+      "image": "images/oefenvragen/Snelheid-image72.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "70 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "90 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "120 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The maximum permitted speed on a motorway is 120 km/h.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive a motorcycle down this street?",
+      "image": "images/oefenvragen/Verkeersborden-image110.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>According to the road sign, access is prohibited for drivers of:</p>\r\n<p>- motor vehicles with more than two wheels and motorcycles with sidecars,<br>- motorcycles,<br>-Mopeds.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "The car stopped at the crossing. Can you catch up here?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image75.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The left-hand overtaking of a truss, a two-wheeled motor vehicle or a vehicle with more than two wheels shall be prohibited when the driver stops for a pedestrian crossing point or a cross-over point for cyclists and drivers of two-wheeled mopeds or approaches these crossing points in places where traffic is not regulated by a qualified person or by traffic lights.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "You want to leave the motorway. What are you doing?",
+      "image": "images/oefenvragen/Snelheid-image78.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Now you're gonna slow down and turn on the direction indicator.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You set up the direction indicator and slow down gradually on the exit.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>At about 300 to 400 meters before the exit you should set the direction indicator (calling traffic behind), but only on the exit you start to brake (not to hinder the rear beams on the right lane of the motorway).</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Can you catch the vehicle for you?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image42.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A continuous line means that any driver is prohibited from crossing it.<br></p>\r\n<p>The provisional markings (orange) make the other white longitudinal markings placed in the same position worthless.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "What do you do when you see a cop in front of you like that?",
+      "image": "images/oefenvragen/hierarchie-overweg-image27.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can only turn left.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to stop.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can only drive straight.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The main orders are:</p>\r\n<p>1. Stitched the arm upright: that means stopping for all road users, except for those at a crossroads. Those road users must therefore clear the intersection.\r\n  </p>\r\n<p>2. The arm (s) stretched horizontally: This means stopping for road users approaching from directions designated by the arm or arms, transverse.\r\n  </p>\r\n<p>3. Cross-waving with a red light means stopping for the drivers who have turned the light.\r\n  </p>\r\n<p>A simple rule that you can remember: You see the cop's belly or his back, you stop!\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "What answer is correct?",
+      "image": "images/oefenvragen/Verkeersborden-image131.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "All vehicles larger than 5 metres are prohibited.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "All vehicles weighing more than 5 tonnes are prohibited.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "All vehicles may drive up to 5 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The bottom sign means that it is forbidden to drive faster than indicated.</p>\r\n<p>The top plate means \"overground hollowing' or \"rotary back', meaning that there may be wells in the lane.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "From this sign it is forbidden",
+      "image": "images/oefenvragen/Verkeersborden-image147.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a vehicle with an MTM of more than 3,5 tonnes to catch up.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "for vehicles with an MTM exceeding 3,5 tonnes to catch up.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "for trucks to catch up.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means that, from the road sign to the next intersection, it is prohibited for drivers of vehicles or towing used for the carriage of goods (the maximum permissible mass of which is more than 3,500 kg), to make up a belt or a vehicle with more than two wheels on the left.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "You call hands-free while you're driving. Are you more at risk of an accident than a driver who doesn't call?",
+      "image": "images/oefenvragen/A-AM-20.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>It's forbidden to hold a phone. This is allowed when you stand still or park.</p>\r\n<p>For example, when you get a red traffic light, you should not call because you do not stand still or park. You stopped at the time.\r\n  </p>\r\n<p>You can call hands-free, but it's distracting.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Beyond this sign is the maximum speed",
+      "image": "images/oefenvragen/Verkeersborden-image140.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Always 90 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "only 90 km/h between 8am and 7pm.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "only 90 km/h if there is fog.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When these signs are right in your direction, they are always valid.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "If you want to turn left, you should give priority to",
+      "image": "images/oefenvragen/A-sketch-6.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The yellow car",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The blue car",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The yellow and blue car",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When you come from a dirt road or a path on a public road, you must always give priority to any driver who drives on the public road or the lane you drive.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "The response rate depends on",
+      "image": "images/oefenvragen/AAM31.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The speed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the road surface condition.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the individual.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The reaction time is the time between seeing the danger and the moment you react.<br>The reaction time depends on: fatigue, influence of alcohol, distraction,...</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "You want to drive straight. Do you have to give priority to the grey car?",
+      "image": "images/oefenvragen/voorrang-image81.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, unless he stops.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The intersection is not equipped with priority signs.</p>\r\n<p>So here priority is given to the right (even if the vehicle stops).\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "The car for you is slowing down. Can you catch him?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image41_170528_132212.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The left-hand overtaking of a truss, a two-wheeled motor vehicle or a vehicle with more than two wheels shall be prohibited when the driver stops for a pedestrian crossing point or a cross-over point for cyclists and drivers of two-wheeled mopeds or approaches these crossing points in places where traffic is not regulated by a qualified person or by traffic lights.<br></p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "This road sign means that",
+      "image": "images/oefenvragen/Verkeersborden-image78.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "This is a one-way lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You need to give priority to the anti-coaches.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't drive any further in this direction.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Narrow passage. You must give priority to the drivers who come from the other direction.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "You drive inside the built-up area.",
+      "image": "images/oefenvragen/Snelheid-image87_170511_100417.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "invulAntwoord",
+        "fields": {
+          "zin": "Hoe snel mag je voorbij dit bord rijden? (Enkel getal invullen)",
+          "antwoord": "50"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Within the built-up area the speed is limited to 50 km per hour.<br></p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "When will the ABS not always work optimally?",
+      "image": "images/oefenvragen/A-AM-16.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "In fog.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "On a loose surface.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "On a dry road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>ABS is an anti-lock system that prevents wheel blocking when braking force is applied. The main advantage is that the vehicle remains controllable during such a powerful brake. In some cases it can provide a shorter braking path, on smooth and wet surfaces it usually provides a longer braking path.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "This indicates that",
+      "image": "images/oefenvragen/Verkeersborden-image119.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're required to drive straight ahead at the next intersection.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't return to the next intersection.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't turn right at the next intersection.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Forbidden to turn off the next intersection in the direction indicated by the arrow.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "The motorcyclist",
+      "image": "images/oefenvragen/Hierarchie-AAM-1.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "must stop driving.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "must clear the intersection by continuing.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "must clear the intersection by reversing.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The main orders are:<br></p>\r\n<p>1. Stitched the arm upright: that means stopping for all road users, except for those at a crossroads. Those road users must therefore clear the intersection.\r\n  </p>\r\n<p>2. The arm (s) stretched horizontally: This means stopping for road users approaching from directions designated by the arm or arms, transverse.\r\n  </p>\r\n<p>3. Cross-waving with a red light means stopping for the drivers who have turned the light.\r\n  </p>\r\n<p>A simple rule that you can remember: You see the cop's belly or his back, you stop!\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "The biker gets priority?",
+      "image": "images/oefenvragen/A-sketch-11.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>There are no priority signs, which gives priority to the right.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Beyond this sign",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image17.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "It's forbidden for a car to catch a motorcycle on the left.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "It's forbidden for a motorcycle to catch a car on the left.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>From the road sign to the next intersection, prohibit a car or a vehicle with more than two wheels from catching up on the left.<br></p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "A red traffic light means",
+      "image": "images/oefenvragen/Hierarchie-image65.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stop.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "first stop then drive carefully.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "slow down and drive carefully.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A red light means that it is forbidden to pass the stop line or, if there is no stop line, the traffic light itself.<br></p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "In this narrow passage",
+      "image": "images/oefenvragen/Verkeersborden-image82.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "vehicles weighing less than 18 tonnes shall have priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "vehicles weighing more than 18 tonnes shall have priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "vehicles weighing more than 18 tonnes are prohibited.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The top sign means: narrow passage. The drivers coming from the other direction should give you priority.</p>\r\n<p>The bottom sign means: prohibited passage for vehicles weighing more than 18 tonnes.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Can you keep driving this rice too after catching up with the vehicle?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-images.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Only in the case of heavy traffic you can continue on the left lane.</p>\r\n<p>In this case, you'll have to take your place on the right.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "This vehicle is leaving its property. Do you have to give him priority?",
+      "image": "images/oefenvragen/Voorrang-image13.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The driver wishing to perform a manoeuvre shall give priority to the other road users.</p>\r\n<p>The following shall be considered manoeuvres: \r\n  </p>\r\n<p>- change lanes or traffic jams, </p>\r\n<p> - cross the lane, </p>\r\n<p> - leaving a parking lot or driving, </p>\r\n<p> - come from a adjacent property, </p>\r\n<p>-turn or reverse.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Winter tyres are recommended at temperatures below",
+      "image": "images/oefenvragen/AAM33.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "7°C.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "0°C.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "-5°C.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Unlike summer tyres, winter tyres retain their flexibility at temperatures below 7°C.</p>\r\n<p> Winter tyres wear faster in summer.<br></p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "What does this mean?",
+      "image": "images/oefenvragen/Verkeersborden-image3.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50m long turn to the right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50m further there is a sharp right turn.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50m further you have priority on the right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Here one points to a dangerous turn to the right which is 50 meters further.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Track formation",
+      "image": "images/oefenvragen/Verkeersborden-image204.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "That you should drive the lead.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "that there are deep grooves in the longitudinal direction.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There are multiple tracks in the lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The triangular sign with an exclamation point in it means \"danger\" that is not determined by a special symbol \"danger.\"</p>\r\n<p>A lower sign indicates the nature of the danger.\r\n  </p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "What does this sign mean?",
+      "image": "images/oefenvragen/Verkeersborden-image60.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You must give priority to the traffic that comes from the side streets.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have priority over the traffic coming from the side streets.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're going into a tunnel.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means you'll have priority at the next intersection.</p>\r\n<p>At the next intersection, priority shall again be given to the right unless priority signs are re-established.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "This road sign applies to",
+      "image": "images/oefenvragen/C25.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "trucks.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "All vehicles.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Forbidden access for drivers of vehicles or tows whose length, including load, is greater than the specified.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "You have to brake during a heavy rain. What brake do you use?",
+      "image": "images/oefenvragen/Techniek-image134.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The front brake.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The rear brake.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Front and rear brakes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>On a slippery road, there is a good chance that the front wheel will be blocked and therefore slipped. Therefore use the rear brake.</p>\r\n<p>A slipping rear wheel is much better to control than a slipping front wheel.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Speed increases the risk of an accident because it",
+      "image": "images/oefenvragen/AAM52.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "narrows your vision.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Your reflexes are slowing down.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The higher the speed, the closer the driver's field of vision becomes. A high speed also extends the brake distance.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "This sign warns against",
+      "image": "images/oefenvragen/Verkeersborden-image12.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a cobblestone strip.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "An exaggeration.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "an elevated facility.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>200 meters further, there is an overflowing hollowing or donkey back. \r\n  </p>\r\n<p>This indicates an unevenness in the road surface.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "From when do you have a criminal alcohol content?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image15.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "From 0.22 mg/l UAL and above.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "At more than 0.22 mg/l UAL.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You are already punishable by blowing from:</p>\r\n<p>- 0.22 mg per litre of exhaled alveolar air or 0.5 promille per litre of blood (minimum 3 hours driving ban);\r\n  </p>\r\n<p>- 0.35 mg per litre of exhaled alveolar air or 0.8 per litre of blood, in this case the penalties are heavier (minimum 6 hours driving ban).\r\n  </p>\r\n<p>For certain occupational categories this has been reduced to 0.09 mg per litre of alveolar air or 0.2 promille per litre of blood.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Footers are road users.",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image72.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Anyone who participates in public road traffic is a road user.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "This sign means:",
+      "image": "images/oefenvragen/Verkeersborden-image194.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "end of works.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "work vehicles prohibited.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "end of prohibitions imposed at the beginning of works.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means \"end of work'.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "The blue sign means:",
+      "image": "images/oefenvragen/Verkeersborden-image153.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "One-way traffic.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Priority road goes left.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "mandatory left turn.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The blue round sign with a white arrow on it means that as a driver you have to follow the direction of the arrow.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Can you catch the cyclist?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image40.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if I leave at least a foot of lateral distance.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The second sign means: this is a bicycle street. In a cycling street it is forbidden to catch up with cyclists.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "What are the consequences if you refuse a breath test?",
+      "image": "images/oefenvragen/A-AM-15.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You get a six-hour driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You get a 12-hour driving ban.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can keep driving.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving in a public place of a vehicle or of a driver or accompanying him for the purpose of training shall be prohibited to any person who was driving a vehicle or a rider, who made such a move or accompanied a driver for the purpose of training or was about to accompany a driver for the purpose of training, for the duration of 12 hours from the date of determination:</p>\r\n<p><b>1°</b> when the breath analysis results in an alcohol concentration of<b> at least 0.22 milligrams</b> measures per litre of exhaled alveolar air;</p>\r\n<p><b>2°</b> when the breath analysis cannot be performed and the breath test indicates an alcohol concentration of <b>at least 0.22 milligrams</b> per litre of exhaled alveolar air;</p>\r\n<p><b>3°</b> in case of refusal of the breath test or of the breath analysis;</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "How important is the recommended tyre pressure?",
+      "image": "images/oefenvragen/AAM02.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to follow it as closely as possible.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "This is just an indication.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Too low voltage gives faster wear, worse steering behaviour and greater risk of a flat tyre.</p>\r\n<p>A too high tyre pressure gives less grip on the road surface.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "During the breath test, the result of the breath test means that I",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image34.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "may continue driving.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "get a three-hour driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "get a driving ban of 6 hours.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The breath test can give different results:</p>\r\n<p>S (safe)</p>\r\n<p>A (alarm) from 0.22 mg/l UAL or 0.5o to 0.34 mg/l UAL or 0.79o</p>\r\n<p>P (positive) from 0.35 mg/l UAL or 0.82 and above</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "You can drive across the bus stop to turn right.",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image23.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving over a bus stop is allowed.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "150 meters further",
+      "image": "images/oefenvragen/Verkeersborden-image44.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There's a station.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There's a way around without barriers.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There can be trains running in the lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A crossing with barriers is announced by the traffic sign with a drawing of a fence.</p>\r\n<p>A crossing without barriers is announced by the traffic sign with a drawing of a train.</p>\r\n<p>The sign with the tram indicates a public road crossed by one or more tracks (trams) built in the lane.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "What does the sign mean?",
+      "image": "images/oefenvragen/Verkeersborden-image67.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Start of the priority road.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Start of the yellow zone.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Double caution.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The yellow window is placed at the beginning of the priority road and will be repeated after each intersection until the end of the priority road is indicated.</p>\r\n<p>This means that drivers on this public road have priority over the next intersections until the end of the road.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "The black vehicle wants to move to the left lane. Who's got priority?",
+      "image": "images/oefenvragen/voorrang-image86.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He has priority, as he comes from the right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He'll have priority if he sets up his direction indicator.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He has to give me priority.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Anyone who changes lanes must carry out a manoeuvre and therefore give priority.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "For whom is a danger triangle a mandatory equipment?",
+      "image": "images/oefenvragen/A-AM-7.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "For all motor vehicles.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "For motor vehicles with more than two wheels.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only for car dynamometers.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Vehicles with more than two wheels shall have a danger triangle on board for the purpose of signalling an immobilised vehicle or a load falling on the public road.</p>\r\n",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "The tire pressure is too low. What influence does this have on the road?",
+      "image": "images/oefenvragen/AAM188.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The road position is improving.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The road position remains the same.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The road's slowing down.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If the tyre pressure is too low, the vehicle will consume more fuel and the tyre will wear out faster.\r\n</p>\r\n<p> If the tyre pressure is extremely low, the tyre will heat through the large contact surface. This could lead to a flat tire.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "What does this sign mean?",
+      "image": "images/oefenvragen/Borden-image16.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Parking only for disabled persons.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Parking only for passenger cars.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Parking only for motorcycles, passenger cars, double use and minibuses.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Here parking is allowed for motorcycles, passenger cars, double-use cars and minibuses.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Is this group driving correctly on the lane?",
+      "image": "images/oefenvragen/AAM130.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When motorcyclists with at least two in a group ride on a road with lanes, they shall not drive in a row; they may drive in two parallel rows in the same lane, with a sufficient safety distance between them.<br></p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Who gets to cross?",
+      "image": "images/oefenvragen/hierarchie-overweg-image43.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The blue car",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The red car",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The motorcycle",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The orders of the authorized persons are above the road signs and traffic rules.<br></p>\r\n<p>The main orders are:</p>\r\n<p>1. Stitched the arm upright: that means stopping for all road users, except for those at a crossroads. Those road users must therefore clear the intersection.\r\n  </p>\r\n<p>2. The arm (s) stretched horizontally: This means stopping for road users approaching from directions designated by the arm or arms, transverse.\r\n  </p>\r\n<p>3. Cross-waving with a red light means stopping for the drivers who have turned the light.\r\n  </p>\r\n<p>A simple rule that you can remember: You see the cop's belly or his back, you stop!\r\n</p>",
+    "givenAnswer": null
+  }
+]

@@ -1,0 +1,1746 @@
+[
+  {
+    "questionArray": {
+      "question": "What's a store parking lot?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image4.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Private parking.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A public road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A public place.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A public place shall mean: areas accessible to the public and restricted areas accessible to a certain number of persons.\r\n</p>\r\n<p> Think of a parking lot of a shop or underground parking lot closed with barriers.</p>\r\n<p> Although the traffic regulations do not apply here, other laws apply. For example, you should not be there under the influence of alcohol.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "A two stroke engine is less polluting than a four stroke engine.",
+      "image": "images/oefenvragen/AAM30.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A two-stroke engine much less economical and therefore worse for the environment than a four-stroke engine. This is mainly because it is never possible to ensure that all fuel burns: New fuel often escapes through the exhaust gate.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Mixing of exhaust gases and sunlight forms",
+      "image": "images/oefenvragen/AAM31.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "ozone.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "benzene.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Sulphur.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Ozone is not directly emitted by traffic, but is formed by emissions combined with high temperatures and sunlight.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "A two-wheeled vehicle with a 40CC engine capable of driving 22 km/h is a",
+      "image": "images/oefenvragen/AAM8.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Brombike Class A.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Brombike class B.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Motorcycle.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A moped class A shall be fitted with an internal combustion engine of a cylinder capacity not exceeding 50 cm3 with a maximum net power of not more than 4 kW or with an electric motor with a maximum continuous rated power of not more than 4 kW and a maximum design speed of 25 km/h, excluding motorised propulsion.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "On a closed road you can best",
+      "image": "images/oefenvragen/hierarchie-overweg-image52.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stop the engine.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "let the engine run at a low speed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Run the engine at a high speed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Keeping the engine stationary for a long time is not good for the engine, nor for the environment. It is also prohibited.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "A two-wheeled vehicle with an engine of 650 CC and 45 kW is a",
+      "image": "images/oefenvragen/AAM98.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Brombike Class A.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Brombike class B.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Motorcycle.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A motorcycle is any two-wheel motor vehicle with or without a sidecar and does not comply with the moped's determination.</p>\r\n<p>So a vehicle with a cylinder hold above 50 cm3.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When is it better to turn off the engine?",
+      "image": "images/oefenvragen/A-AM-15.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "As soon as you stop.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "If you stand still for more than one minute.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "If you stand still for more than three minutes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The engine turns off if you stop for more than a minute If you turn it off every time, it costs more fuel, because the engine has to start up again and again. If you let the engine run if you stand still longer, it will cost unnecessary fuel and this is also worse for the environment.</p>\r\n<p>Many new cars also have a built-in start-stop system that ensures that the engine stops automatically when the car stops.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is this biker?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image27.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A driver.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No driver.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A cyclist is a driver and has to drive on the cycle path or, in the absence of this, on the lane.\r\n</p>\r\n<p> This driver must therefore not come on the sidewalk, except on public roads outside the built-up area where there is no bicycle path. In addition, he must not interfere with pedestrians.</p>\r\n<p> Cyclists under the age of 9 may use the sidewalk.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What license do you need for a vehicle with a motor of 650 CC and 45 kW?",
+      "image": "images/oefenvragen/AAM98.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A1",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A2",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving licence A is valid from 24 years for motorcycles with a power exceeding 35 kW/47 hp.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "A two-wheeled vehicle with a 49CC engine that can drive 43 km/h is a",
+      "image": "images/oefenvragen/AAM47.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Brombike Class A",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Brombike Class B",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Motorcycle",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A moped class B is each two-wheeled vehicle, excluding Class A mopeds and motorized propulsion equipment, with a maximum design speed not exceeding 45 km/h and having the following characteristics:</p>\r\n<p>a cylinder capacity of not more than 50 cm3 with a maximum net power of not more than 4 kW in the case of an internal combustion engine; or\r\n  </p>\r\n<p>a maximum continuous rated power of not more than 4 kW in the case of an electric motor.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "A motor vehicle with an engine of 400CC and 2 wheels in front that are 40 cm apart",
+      "image": "images/oefenvragen/AAM104.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is a moped.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is a motorcycle.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is a tricycle with engine.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Any three-wheel motor vehicle which does not comply with the determination of the moped and whose maximum unladen mass does not exceed 1000 kg shall be considered a tricycle with engine.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What license do you need for a vehicle with a 113 CC and 6.7 kW engine?",
+      "image": "images/oefenvragen/AAM46.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A1",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A2",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving licence A1 shall be valid from 18 years for motorcycles with a maximum cylinder capacity of 125 cc, a maximum power of 11 kW/15 hp and a power/weight ratio of up to 0,1 kW/kg.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which theorem is correct?",
+      "image": "images/oefenvragen/Voorrang-image78_170528_143137.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A tram driver is required to stop at a stop sign.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A tram driver is obliged to stop at a traffic light.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A tram driver is obliged to stop at a stop sign and a traffic light.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If traffic is not regulated by an agent or traffic lights, the tram always has priority.</p>\r\n<p>A tram driver must therefore follow the orders of an agent and stop at a traffic light, but does not have to take into account other priority rules.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which driving licence do you need to use with this 650 CC two-wheeler with 51kW.",
+      "image": "images/oefenvragen/AAM103.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A1",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A2",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving licence A is valid from 24 years for motorcycles with a power exceeding 35 kW/47 hp.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Long-term overspeed driving",
+      "image": "images/oefenvragen/AAM012.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "reduces fuel consumption.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "does not affect fuel consumption.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "increases fuel consumption.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The engine is being overloaded. Not only will the consumption be higher, but the vehicle will also make a lot of noise that is at the expense of the environment.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're about to leave. What are you doing?",
+      "image": "images/oefenvragen/AAM62.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You better wait till the engine warms up.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're driving the first mile at a higher speed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're gonna drive away until the engine warms up.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Always leave quietly and continue quietly without making high turns until the operating temperature (optimal temperature) is reached.</p>\r\n<p>The oil circulates in the right way. If the temperature is too low or too high, there is more wear and tear.\r\n \r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to go to the bank (about 500 meters away). How do you move?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image6.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You walk.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're taking the bus.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're taking the bike.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>For short distances you can go on foot or by bike.</p>\r\n<p>For this, you have to rely on the STOP principle. This determines the order of desirable means of transport.\r\n  </p>\r\n<p>Steps (on foot), Steps (by bike), Public transport, Private transport (car).\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Someone pushing a wheelchair is a",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image39-2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Driver.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "pedestrian.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A pedestrian is a person moving on foot. Persons who lead a wheelbarrow, a pram, a wheelchair or any other vehicle without a motor (which does not need a wider space than the space required for pedestrians) and persons who lead a bicycle, a motorised bicycle or a two-wheeled moped are treated as pedestrians.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "At a lower speed the consumption is",
+      "image": "images/oefenvragen/A-AM-10.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Higher.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Lower.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The lower the speed, the lower the consumption.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is a driver's license B sufficient to drive a 25kW motorcycle?",
+      "image": "images/oefenvragen/AAM48.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if your license B was issued before January 1st, 1989.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If you are over 24 years old you can drive a motorcycle (or a scooter) on the public road without any limitation of the power or engine capacity, if the driving licence B was issued before 1 January 1989.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is this person on his hoverboard?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image29.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He's a driver.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He's a pedestrian.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Pedestrians are people on foot, persons pushing a wheelchair or stroller, persons leading a (moped) bike, but also persons on a step, with roller skates, a skateboard, a hoverboard and the like.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is the traffic regulations also applicable to dirt roads?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The traffic rules apply to all public roads and apply to all road users except for railway vehicles.<br></p>\r\n<p>This also means that the traffic regulations apply on earth roads.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What negative effects does traffic have on the environment?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image76.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "None.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Noise.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Noise and increased ozone concentration.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Noise, increased ozone concentration and acid rain.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Motorised traffic is responsible for a large proportion of emissions.</p>\r\n<p>These contribute to climate change and air pollution. \r\n  </p>\r\n<p>It is also an important source of noise. All this has a major negative impact on health.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When driving in a low gear there is a",
+      "image": "images/oefenvragen/AAM57.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "increased carbon dioxide formation.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "reduced carbon dioxide formation.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "reduced fuel consumption.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If you drive in too low a gear, the speed is higher than optimal.</p>\r\n<p>As a result, fuel consumption is increasing and emissions are also rising.\r\n \r\n \r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're 18 years old and you have a driver's license A1. Can you drive a 50 kW motorcycle?",
+      "image": "images/oefenvragen/AAM95.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving licence A1 shall be valid from 18 years for motorcycles with a maximum cylinder capacity of 125 cc, a maximum power of 11 kW/15 hp and a power/weight ratio of up to 0,1 kW/kg.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How old do you have to be to get a license A2?",
+      "image": "images/oefenvragen/AAM94.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "18 years.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 years.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "22 years.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>From 20 years you can get the driver's license A.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What license do you need to drive this tricycle with a power of 25 kW?",
+      "image": "images/oefenvragen/AAM102.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "AM",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "B",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>To drive tricycles with motor with a power of more than 15 kW you need a driving licence A.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What vehicle do you need a driving licence for?",
+      "image": "images/oefenvragen/AAM101.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Electric bicycle",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Speed pedal",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Brombike Class A",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A speed pedal (fast electric bike) is considered a moped. In particular, a two-wheeled vehicle with pedals, with an auxiliary drive with the main purpose of pedal support, the drive force of which is interrupted at a vehicle speed not exceeding 45 km/h.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What license can you get from 16 years?",
+      "image": "images/oefenvragen/AAM49.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "AM",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A1",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A2",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>From 16 years you can obtain the driving licence AM.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What harmful vapours are released when filling?",
+      "image": "images/oefenvragen/A-AM-6.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Ozone",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "CO2",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Benzene",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Benzene is released from tobacco smoke, exhaust gases from auto-smoke and industry.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Someone accompanying a horse is",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image32.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A pedestrian.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a driver.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Someone who guides/ride his horse is a driver.</p>\r\n<p>The position of this driver is on the lane and not on a bike path or pavement. \r\n  </p>\r\n<p>He will also have to follow the rules of the driver and should not be under the influence of alcohol or drugs.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is risk perception?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image71_170511_093949.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Being able to control a vehicle when it slips.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "To identify, analyse and act correctly on potential risk derivatives.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Maintaining your vehicle well.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Candidates who will take their practical examination in the <u>Flemish Region</u> must pass the GOCA-Risk Perception Test.</p>\r\n<p>During this computer test, it will be checked whether you can identify and assess potential hazards. This is not about speed of reaction or knowledge of the traffic regulations.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You can drive your provisional driver's license Friday night at 24 hours if you're over 24 years old.",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image3-2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, but not on holidays.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The candidate of less than 24 years of age may not drive from 22 to 6 am on Friday, Saturday, Sunday, the eve of the public holidays and the public holidays</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How old do you have to be at least to get the license A1?",
+      "image": "images/oefenvragen/AAM64.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "18 years",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 years",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "22 years",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>From 18 you can obtain the A1 driving licence.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In the event of a closed passage",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image60.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can stop the engine.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to stop the engine.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Keeping the engine stationary for a long time is not good for the engine, nor for the environment. It is also prohibited.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who or what are road users?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image24.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Anyone moving on the public road.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Anyone driving a vehicle on the public road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Pedestrians on the public road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Anyone who participates in public road traffic is a road user.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When you drive the car, do you always have to carry the original documents?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image14.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The vehicle you are allowed to drive on the public road always includes a certificate of conformity, an insurance certificate, a registration certificate and a certificate of inspection.</p>\r\n<p>These shall always be present on the vehicle when the vehicle is on the public road. In addition, these should be the original documents and not a copy.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How old do you have to be to get a driver's license?",
+      "image": "images/oefenvragen/AAM93.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 years.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "22 years.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "24 years.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>From 24 years you can obtain the driver's license A. This age is reduced to 22 years if you have a driving licence A2 for at least 2 years.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You got your license. What are you doing with it?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image10_170416_164017.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You keep it at home.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You keep it by the bike.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You keep it on when you drive.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If you drive a vehicle on the public road you must always have a suitable driving licence.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How old do you have to be at least to get the license A2?",
+      "image": "images/oefenvragen/AAM64.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "18 years",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 years",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "22 years",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>From 20 years you can get the driver's license A.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This person pushes his moped.",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image28.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He's a driver.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He's a pedestrian.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A person who pushes his moped is considered a pedestrian and is therefore allowed to go on the sidewalk.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The tire pressure is too low. What influence does this have on the road?",
+      "image": "images/oefenvragen/AAM188.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The road position is improving.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The road position remains the same.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The road's slowing down.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If the tyre pressure is too low, the vehicle will consume more fuel and the tyre will wear out faster.\r\n</p>\r\n<p> If the tyre pressure is extremely low, the tyre will heat through the large contact surface. This could lead to a flat tire.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When increasing rapidly, consumption is",
+      "image": "images/oefenvragen/AAM037.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Lower.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "equal to gradual lifting.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Higher.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Rapid lifting means high speed.</p>\r\n<p>The higher the speed, the higher the fuel consumption. \r\n  </p>\r\n<p>Moreover, it reduces the life of the tyres.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "If you drive preventively,",
+      "image": "images/oefenvragen/AAM12.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Always drive slow.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Always drive fast to get away.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "adjust the speed to the conditions to be able to properly assess risk derivatives.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Each driver must adjust his speed to the conditions as there are: the presence of other road users, in particular the most vulnerable, the weather conditions, the location, the obstacle and obstacles on the lane, the traffic density, the visibility, the state of the road, the state and the load of his vehicle. Its speed must not cause accidents or hinder traffic.</p>\r\n<p>The driver shall keep sufficient safety distance between his vehicle and his vehicle and his vehicle in front, taking into account his speed. The driver shall be able to stop in all circumstances for a barrier that can be foreseen.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What documents do you have with you as a driver?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image7.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Your license.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Your license and ID.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Your license, ID and vehicle documents.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Your driver's license, identity card, vehicle documents and a collision form",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Road users over the age of 15 must always have their identity card in their possession.</p>\r\n<p>As a driver, you must also be in possession of the corresponding driving licence and the accompanying documents of the vehicle.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who is the traffic regulations for?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image1.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "For all motor vehicles.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "For all vehicles.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "For all vehicles except for rail vehicles.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "For all motor vehicles except for rail vehicles.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The traffic rules apply to all public roads and apply to all road users except for railway vehicles.<br></p>\r\n<p>There is a different regulation for rail vehicles.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How old do you have to be to get a license A1?",
+      "image": "images/oefenvragen/AAM94.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "18 years.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 years.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "22 years.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>From 18 you can obtain the A1 driving licence.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What's car sharing?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image106.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Drive to the same place with several people.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "One car is used by several people via a reservation system.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Putting together friends to buy one car.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The use of one or more cars for payment through a car sharing association is systematic and in turn by predefined persons.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "To use as little fuel as possible on departure",
+      "image": "images/oefenvragen/AAM11.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Drive away as quietly as you can.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Get out of here as fast as you can.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Rapid lifting means high speed.</p>\r\n<p>The higher the speed, the higher the fuel consumption. \r\n  </p>\r\n<p>Moreover, it reduces the life of the tyres.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What will reduce fuel consumption?",
+      "image": "images/oefenvragen/A-AM-10.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Slow down.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Let's slow down.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Pull up faster.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Driving in low gear",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Slowing down will reduce fuel consumption. Be careful not to drive abnormally slow, you must always participate in traffic in a smooth way.</p>",
+    "givenAnswer": ""
+  }
+]

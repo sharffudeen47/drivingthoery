@@ -1,0 +1,1698 @@
+[
+  {
+    "questionArray": {
+      "question": "This sign means:",
+      "image": "images/oefenvragen/Verkeersborden-image155.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "prohibited access for every driver.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "prohibited parking.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "End all prohibitions.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "End of parking arrangements.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means: parking is prohibited on the side of the sign, on the lane and on the roadside.</p>\r\n<p>The bottom board in the form of a black arrow pointing upwards and downwards means that the ban applies over a longer distance.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this sign mean?",
+      "image": "images/oefenvragen/C24c_170528_135415.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No access due to flood area.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Forbidden for trucks during rain.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No access for vehicles with dangerous pollutants.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Banned access for drivers of vehicles transporting the dangerous pollutants determined by Ministers responsible for the transport of dangerous goods.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to park 100 meters away. Can you drive down this street?",
+      "image": "images/oefenvragen/Verkeersborden-image96.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>200 metres further there is a forbidden direction for each driver. So no driver is allowed to enter the street. There are vehicles that can drive out the street. This public road is accessible in both directions over a distance of 200 meters.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this sign mean?",
+      "image": "images/oefenvragen/F45.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Bike street.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Dead end street except for cyclists and pedestrians.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Dead end road for cyclists and pedestrians.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Dead end, except for pedestrians and cyclists.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this sign mean?",
+      "image": "images/oefenvragen/Verkeersborden-image4.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Double bend.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Forbidden to catch up in the turn.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Slip danger.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>150 meters further there is a dangerous double bend, the first to the left.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Track formation",
+      "image": "images/oefenvragen/Verkeersborden-image204.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "That you should drive the lead.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "that there are deep grooves in the longitudinal direction.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There are multiple tracks in the lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The triangular sign with an exclamation point in it means \"danger\" that is not determined by a special symbol \"danger.\"</p>\r\n<p>A lower sign indicates the nature of the danger.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Where do you stop?",
+      "image": "images/oefenvragen/Verkeersborden-image55.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "For the stop line.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "For the board.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "For the crossroads.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The stop line on the ground indicates the place where you must stop and give priority as a driver.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This sign means:",
+      "image": "images/oefenvragen/Verkeersborden-image167.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "end of priority road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "end of motorway.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "End of highway.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This sign means \"motorway end'. The bottom sign indicates that the motorway only ends 1000 metres further.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this sign mean?",
+      "image": "images/oefenvragen/Verkeersborden-image6.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Dangerous decline.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A steep slope.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>There's a dangerous 10% drop.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This sign warns against",
+      "image": "images/oefenvragen/Verkeersborden-image12.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a cobblestone strip.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "An exaggeration.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "an elevated facility.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>200 meters further, there is an overflowing hollowing or donkey back. \r\n  </p>\r\n<p>This indicates an unevenness in the road surface.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The danger signs always stand",
+      "image": "images/oefenvragen/Verkeersborden-image1.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "at the level of danger.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 meters from the danger.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "150 meters from the danger.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>With the exception of signs A45 and A47, which are placed on or in the immediate vicinity of the crossing to indicate the number of tracks, the danger signs shall be placed approximately 150 metres away from the dangerous location.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This sign means",
+      "image": "images/oefenvragen/Verkeersborden-image70.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the end of all prohibitions.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the end of the settlement.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the end of the priority road.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign shall mean the end of the priority road.</p>\r\n<p>At the next intersection, priority over right-handover shall again apply, unless priority signs have been re-established.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to go straight.",
+      "image": "images/oefenvragen/Verkeersborden-image180.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You pick the middle lane.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The blue sign is a sign that announces arrows on the lane and prescribes the choice of lane.</p>\r\n<p>This sign can indicate the different directions. The line between the lanes may be interrupted.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This road sign means that",
+      "image": "images/oefenvragen/Verkeersborden-image78.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "This is a one-way lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You need to give priority to the anti-coaches.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't drive any further in this direction.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Narrow passage. You must give priority to the drivers who come from the other direction.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this combination of signs mean?",
+      "image": "images/oefenvragen/Verkeersborden-image135.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "From the signs the maximum allowed speed is 50 km/h over a distance of 100 m",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "100 meters further, the speed is limited to 50 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>100 meters further, it is forbidden to drive faster than indicated. This sign is valid from the traffic sign to the next intersection.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "From this sign it is forbidden",
+      "image": "images/oefenvragen/Verkeersborden-image147.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a vehicle with an MTM of more than 3,5 tonnes to catch up.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "for vehicles with an MTM exceeding 3,5 tonnes to catch up.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "for trucks to catch up.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means that, from the road sign to the next intersection, it is prohibited for drivers of vehicles or towing used for the carriage of goods (the maximum permissible mass of which is more than 3,500 kg), to make up a belt or a vehicle with more than two wheels on the left.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive straight through here?",
+      "image": "images/oefenvragen/Verkeersborden-image103.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, but cyclists aren't allowed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Access shall be prohibited for each driver in both directions except for local traffic. Cyclists are not allowed at all.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does the lower road sign mean?",
+      "image": "images/oefenvragen/Verkeersborden-image7.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Lane reduction",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Row increase",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Road grinder",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>150 meters further the lane narrows on the right.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The sign under the light was placed to",
+      "image": "images/oefenvragen/Verkeersborden-image198.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "indicate that cyclists should not turn right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the drivers turning off on cyclists and two-wheeled mopeds.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A road sign that points drivers, changing direction, points to cyclists and drivers of two-wheel mopeds following the same public road.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What kind of road sign is this?",
+      "image": "images/oefenvragen/A47.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A danger sign.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A priority sign.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "This is not mentioned in the traffic regulations.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This danger sign indicates a multiple-track crossing.</p>\r\n<p>You'll find it in the immediate vicinity of the tracks.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this sign mean?",
+      "image": "images/oefenvragen/Verkeersborden-image72.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You'll have priority at the next intersection.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You don't have a priority at the next intersection.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have priority on this road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means you'll have priority at the next intersection.</p>\r\n<p>At the next intersection, priority over right-handover shall again apply, unless priority signs have been re-established.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This sign means:",
+      "image": "images/oefenvragen/Verkeersborden-image89.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "mandatory traffic.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "This is not the case.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Turn left only is allowed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Mandatory circular traffic towards the arrows.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This road sign means",
+      "image": "images/oefenvragen/Verkeersborden-image11.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Movable bridge.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Closed lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "channel without guardrail.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>150 meters further there is a movable bridge (lift bridge).</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you hit the street on the left in front of you?",
+      "image": "images/oefenvragen/Verkeersborden-image98.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Prohibition signs shall be placed on the right in the direction of travel.</p>\r\n<p>The road sign that shows the forbidden direction for every driver is on the left of the street you want to drive into. \r\n  </p>\r\n<p>So it's allowed to drive down this street.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What form do danger signs usually take?",
+      "image": "",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Gevaarsbord.png",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Voorrangsbord.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Gebodsbord.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Verbodsbord.png",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "150 meters further",
+      "image": "images/oefenvragen/Verkeersborden-image44.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There's a station.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There's a way around without barriers.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There can be trains running in the lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A crossing with barriers is announced by the traffic sign with a drawing of a fence.</p>\r\n<p>A crossing without barriers is announced by the traffic sign with a drawing of a train.</p>\r\n<p>The sign with the tram indicates a public road crossed by one or more tracks (trams) built in the lane.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This street",
+      "image": "images/oefenvragen/Verkeersborden-image186.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is the end of a residential inheritance.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "It's a one-way street.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Dead end.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This sign means \"dead end road'.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive the bike with sidecar into the street?",
+      "image": "images/oefenvragen/C5.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means: prohibited access for drivers of motor vehicles with more than two wheels and for motorcycles with sidecars.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you find trucks on this road?",
+      "image": "images/oefenvragen/C22.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Only cars are banned with this sign.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which road sign is used to indicate a residential inheritance?",
+      "image": "",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Verkeersborden-image179.jpeg",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Verkeersborden-image177.jpeg",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Verkeersborden-image178.jpeg",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign \"B' means: \"beginning of a dwelling or an inheritance'.</p>\r\n<p>The special traffic rules in residential or heirs apply from the place where the sign is placed.\r\n  </p>\r\n<p>The signs A and C are not official road signs.\r\n  </p>\r\n<p>&nbsp;&nbsp;\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "On this road",
+      "image": "images/oefenvragen/Verkeersborden-image222.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't keep driving.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Turn left.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You must give priority.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The reverse triangle means giving priority.</p>\r\n<p>The blue sign with the white arrow means you have to follow the direction of the arrow.\r\n  </p>\r\n<p>The red round sign with the white stripe means \"no direction\" for each driver. \r\n  </p>\r\n<p>When a sign applies to you, it's always on your right side, so this sign doesn't apply to you.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is a reduction of lanes announced here?",
+      "image": "images/oefenvragen/Verkeersborden-image9.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>150 meters further the lane narrows on the right.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What claim is correct?",
+      "image": "images/oefenvragen/Verkeersborden-image132.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "After 10 km this road is dead.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The maximum allowed speed in the dead end street is 10 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The top sign means that it is forbidden to drive faster than indicated.</p>\r\n<p>The sign shall have the same meaning, regardless of whether the entry is \"km'.\r\n  </p>\r\n<p>The lower sign means \"dead-end road'.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "My speed after these traffic signs is limited to",
+      "image": "images/oefenvragen/Verkeersborden-image160.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The white sign indicates you're entering the built-up area.</p>\r\n<p>The maximum speed within the built-up area is 50 km/h, unless there are other signs that give you a different speed limit or speed limit.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "2,500 meters further you approach",
+      "image": "images/oefenvragen/Verkeersborden-image188.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the end of the motorway.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a traffic changer.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>These signs above the lane indicate a choice of direction.</p>\r\n<p>Downward or upward directed arrows refer to forward directions, upward or downward directional arrows refer to downward directions.</p>\r\n<p>The number of arrows represents the number of lanes.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive down this street?",
+      "image": "images/oefenvragen/Verkeersborden-image236.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The road sign only imposes a parking ban.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this sign mean?",
+      "image": "images/oefenvragen/Verkeersborden-image125.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "End ban from left turn.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Forbidden at the next intersection turn left.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No turning back.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>From the road sign to the next intersection it is forbidden to turn.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This road sign warns against",
+      "image": "images/oefenvragen/A11.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a cobblestone strip.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a way out, a quay or a bank.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A deep abyss next to the road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The road leads to a quay or a bank.</p>\r\n<p>Attention, there is a danger of driving in the water.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "At a crossroads with this road sign you must",
+      "image": "images/oefenvragen/Verkeersborden-image56.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stop.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stop and give priority.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stop and give priority to right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means you have to stop at the stop line, and if there is no stop line, to the stop sign and give priority.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What can you expect 150 meters further?",
+      "image": "images/oefenvragen/Verkeersborden-image66.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A reverse triangle.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A stop sign.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The beginning of a priority road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means that you will have to stop at the stop line 150 meters further, and if there is no stop line, at the stop sign and give priority.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What do these signs mean?",
+      "image": "images/oefenvragen/Verkeersborden-image138.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "From here the maximum speed is limited to 70 km/h over a distance of 200 meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "200 meters further, the maximum speed is limited to 70 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "From here the maximum speed is limited to 70 km/h for vehicles over 200 m",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>200 meters further, it is forbidden to drive faster than indicated. This sign is valid from the traffic sign to the next intersection.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This road sign warns against",
+      "image": "images/oefenvragen/A43.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A train stop.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A tourist train.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A road trip.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A crossing with barriers is announced by the traffic sign with a drawing of a fence.</p>\r\n<p>A crossing without barriers is announced by the traffic sign with a drawing of a train.</p>\r\n<p>The sign with the tram indicates a public road crossed by one or more tracks (trams) built in the lane.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this sign indicate?",
+      "image": "images/oefenvragen/Verkeersborden-image58.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Harbour",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Inspection station",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Charging point for electric car propulsion",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Along the motorways you will find these signs to indicate where to set up your vehicle safer, further from the lane.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this sign mean?",
+      "image": "images/oefenvragen/Verkeersborden-image57.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Mandatory driving with passing lamps.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Listen to the traffic info on the radio.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Place with frequent speed checks.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This informal sign indicates that speed checks are regularly carried out at this place.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does .. . . . . . . . . . . . . . . . . . . . . .",
+      "image": "images/oefenvragen/verkeersborden-image89_170528_150538.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The reference number for the road manager.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The number of the exit.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The number of the detour.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The number at the bottom indicates the number of the exit.</p>\r\n<p>This number can be passed on to emergency services in case of emergency.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Slippery lane",
+      "image": "images/oefenvragen/Verkeersbordenimage27.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "In 700 meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Over a distance of 700 meters.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The length of a dangerous part of the public road can be indicated by a lower sign of the following model.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which road sign applies to this situation?",
+      "image": "images/oefenvragen/Verkeersborden-image25_170517_213910.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/A27.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/A51.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/A29.png",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A special road sign is provided for the transit of cattle.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this sign mean?",
+      "image": "images/oefenvragen/Verkeersborden-image108.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Banned access for passenger cars.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Prohibited access for motor vehicles with more than two wheels.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Prohibited access for motor vehicles with more than two wheels and motorcycles with their own",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>No access for drivers of motor vehicles with more than two wheels and of motorcycles with sidecars.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you turn right?",
+      "image": "images/oefenvragen/Verkeersborden-image122.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Here it is forbidden to turn in the direction indicated by the arrow at the next intersection. \r\n  </p>\r\n<p>So turning right is not allowed.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which sign indicates a tunnel over 500 metres?",
+      "image": "images/oefenvragen/Verkeersborden-image170.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/A51.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/A11.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/F8.png",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign with the exclamation mark indicates a danger not determined by a special symbol. A lower sign indicates the nature of the danger.</p>\r\n<p>The second sign means that the road opens on a quay.\r\n  </p>\r\n<p>The blue sign means \"tunnel\" with a length of more than 500 metres. The length of the tunnel and, where appropriate, the name are indicated on the signs.\r\n</p>",
+    "givenAnswer": ""
+  }
+]

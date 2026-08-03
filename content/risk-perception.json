@@ -1,0 +1,222 @@
+[
+  {
+    "questionArray": {
+      "question": "What did you see?",
+      "image": "",
+      "video": "fUjL0vH1ADQ"
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A pedestrian wanted to cross when leaving the roundabout",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There was a defective vehicle on the roundabout.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There was a cyclist on the roundabout",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "On the roundabout, a vehicle drove to your left.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "What did you see?",
+      "image": "",
+      "video": "M8hV05I5XOA"
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The roundabout is in the built-up area.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There was a pedestrian at the crossing.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There was a vehicle behind you on the roundabout.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Two drivers are pushing each other on the roundabout.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "What did you see?",
+      "image": "",
+      "video": "yX9RLQQ7WMQ"
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There was a motorcycle behind you.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There were pedestrians crossing behind a truck.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A vehicle coming from left wanted to insert",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There was a cyclist on the bike path",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "What did you see?",
+      "image": "",
+      "video": "iLtMggbZN2A"
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There was a cyclist on the bike path",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There was a pedestrian on the sidewalk on the right",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A vehicle left the gas station",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I drove in built-up bowl",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "What did you see?",
+      "image": "",
+      "video": "xdcpjqy_bjc"
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A car came from the street on the left.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A pedestrian wanted to cross the street",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The cyclist got no priority",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A vehicle wanted to leave its parking lot",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "",
+    "givenAnswer": null
+  }
+]

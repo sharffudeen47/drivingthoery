@@ -1,0 +1,1430 @@
+[
+  {
+    "questionArray": {
+      "question": "Should the yellow car give priority to the grey car that comes from a dirt road?",
+      "image": "images/oefenvragen/Voorrang-image137.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Drivers coming out of a dirt road should give priority to traffic on paved roads.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When driving up a roundabout",
+      "image": "images/oefenvragen/Voorrang-image9.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the right is the priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Your priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "should give priority to the drivers who are already on the roundabout.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign inverted triangle means grant . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  The inverted triangle combined with the sign \"rounding traffic\" indicates a roundabout. On a roundabout you must give priority to the traffic already on the roundabout.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In what order are these vehicles allowed to cross? Drag (the frames of) the vehicles in the correct order.",
+      "image": "images/oefenvragen/image132.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "volgordeAntwoord",
+        "fields": {
+          "zin1": "",
+          "zin2": "",
+          "zin3": "",
+          "afbeelding1": "images/oefenvragen/VW-groen.png",
+          "afbeelding2": "images/oefenvragen/VW-wit.png",
+          "afbeelding3": "images/oefenvragen/VW-rood.png"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The red car should give priority to the main road, so to the white and green car.</p>\r\n<p>The driver turning to the left shall give priority to the drivers on the lane he is leaving. The white car must therefore give priority to the green car.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "At this intersection",
+      "image": "images/oefenvragen/Voorrang-image52.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The cyclist has priority.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The blue car takes priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong><br></p>\r\n<p>The driver crossing a sidewalk or cycle path shall give priority to road users using the sidewalk or cycle path.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Should the car give priority to you?",
+      "image": "images/oefenvragen/voorrang-image89.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When you come from a dirt road or a path on a public road, you must always give priority to any driver who drives on the public road or the lane you drive.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "cyclists have priority at this crossing point.",
+      "image": "images/oefenvragen/Voorrang-image49.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Where a (broom) cyclist is not yet at the crossing point, the (broom) cyclist shall give priority.</p>\r\n<p>If a biker is already at the crossing point, you should not hinder or endanger the biker or the biker or have him crossed.</p>\r\n<p>At a crossing point (broom) cyclists have no priority, on a continuous cycle path though.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which vehicle will be the last to cross?",
+      "image": "images/oefenvragen/Voorrang-image196.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/VW-donker-grijze-wagen.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Fietser.png",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The cyclist has no priority over a crossing point. He must give priority to the grey car</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who gets to cross the intersection first?",
+      "image": "images/oefenvragen/Voorrang-image166.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/VW-blauw.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/VW-donker-grijze-wagen.png",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Fietser.png",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The cyclist does not take precedence over a crossing point and should therefore, like the car, give priority to the right.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "At the next intersection",
+      "image": "images/oefenvragen/Voorrang-image26.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the first person to arrive at the intersection has priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the vehicle coming from the right shall have priority.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only cyclists have priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>There are no priority signs, which gives priority to the right.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which vehicle can leave first?",
+      "image": "images/oefenvragen/Voorrang-image190.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/VW-blauw.png",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/VW-wit.png",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The white vehicle shall give priority to the right.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The traffic lights are out. Drag (the frames of) the vehicles in order of priority.",
+      "image": "images/oefenvragen/Voorrang-image152.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "volgordeAntwoord",
+        "fields": {
+          "zin1": "",
+          "zin2": "",
+          "zin3": "",
+          "afbeelding1": "images/oefenvragen/VW-donker-grijze-wagen.png",
+          "afbeelding2": "images/oefenvragen/VW-wit.png",
+          "afbeelding3": "images/oefenvragen/VW-blauw.png"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The grey car runs on the priority road and is therefore allowed to enter the intersection first.\r\n  </p>\r\n<p>The driver turning to the left shall give priority to the drivers on the lane he is leaving. The blue car must therefore give priority to the white car.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In what order are these vehicles allowed to cross? Drag (the frames of) the vehicles in the correct order.",
+      "image": "images/oefenvragen/image126.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "volgordeAntwoord",
+        "fields": {
+          "zin1": "",
+          "zin2": "",
+          "zin3": "",
+          "afbeelding1": "images/oefenvragen/VW-groen.png",
+          "afbeelding2": "images/oefenvragen/VW-wit.png",
+          "afbeelding3": "images/oefenvragen/VW-rood.png"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The red car should give priority to the main road, so to the white and green car.</p>\r\n<p>The driver turning to the left shall give priority to the drivers on the lane he is leaving. The white car must therefore give priority to the green car.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who's got priority here?",
+      "image": "images/oefenvragen/Voorrang-image52.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The biker.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The car.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong><br></p>\r\n<p>The driver crossing a sidewalk or cycle path shall give priority to road users using the sidewalk or cycle path.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You need to get to the left lane. Do you have to give priority to traffic on that lane?",
+      "image": "images/oefenvragen/Voorrang-image40.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When changing lanes you have to give priority, because you make a manoeuvre.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to park backwards.",
+      "image": "",
+      "video": "_GycLscgOhg"
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to get priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to give priority to this.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A parking lot is a maneuver. The driver wishing to perform a manoeuvre shall give priority to the other road users.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "(Brom) cyclists who want to cross here",
+      "image": "images/oefenvragen/Voorrang-IMG_20170415_132239F50.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "give priority to drivers on the lane.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "They have priority if they come from the right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "They have priority if they cross on foot.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You may only approach a crossing point for bikers and bike drivers at moderate speed.</p>\r\n<p>Where a (broom) cyclist is not yet at the crossing point, the (broom) cyclist shall give priority.\r\n  </p>\r\n<p>If a biker is already at the crossing point, you should not hinder or endanger the biker or the biker or have him crossed.\r\n</p>\r\n<p>At a crossing place (bloped) cyclists do not have priority on a continuous cycle path though.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Does traffic come first from the right?",
+      "image": "images/oefenvragen/hierarchie-overweg-image36.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The arm (s) stretched horizontally means stopping for road users approaching from directions which cross them designated by the arm or arms.</p>\r\n<p>A simple rule that you can remember: You see the cop's belly or his back, you stop!\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In what order are these vehicles allowed to cross? Drag (the frames of) the vehicles in the correct order",
+      "image": "images/oefenvragen/Voorrang-image112.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "volgordeAntwoord",
+        "fields": {
+          "zin1": "",
+          "zin2": "",
+          "zin3": "",
+          "afbeelding1": "images/oefenvragen/VW-wit.png",
+          "afbeelding2": "images/oefenvragen/VW-geel.png",
+          "afbeelding3": "images/oefenvragen/VW-donker-grijze-wagen.png"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Also on earth roads priority is given to the right.</p>\r\n<p>Only the white vehicle should not give priority to anyone here, so it can leave first.</p>\r\n<p>The grey vehicle shall then give priority to the yellow vehicle.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're driving outside the built-up area. The bus leaves its stop. Who's got priority?",
+      "image": "images/oefenvragen/Voorrang-image12.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The bus takes priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have priority.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Only within the built-up area shall any driver who follows the same direction as a bus leave his stop when he has indicated his intention to re-move his vehicle with the direction indicators. To do this, he must slow down and, if necessary, stop.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which vehicle will be the last to cross?",
+      "image": "images/oefenvragen/Voorrang-image195.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/VW-donker-grijze-wagen.png",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Fietser.png",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The cyclist rides on the bike path and thus has priority.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're from a dirt road. Who's got priority?",
+      "image": "images/oefenvragen/Voorrang-image2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The black car takes priority.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When a driver comes from a dirt road or a path on a public road, he must always give priority to any driver who drives on the public road or the lane that drives the driver.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You drive the white car. Do you have to give priority to the cyclist?",
+      "image": "images/oefenvragen/Voorrang-image150.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means you're on a priority road.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In what order do these road users leave the intersection? Put road users in order of priority.",
+      "image": "images/oefenvragen/Voorrang-image139.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "volgordeAntwoord",
+        "fields": {
+          "zin1": "",
+          "zin2": "",
+          "zin3": "",
+          "afbeelding1": "images/oefenvragen/Voetganger.png",
+          "afbeelding2": "images/oefenvragen/VW-wit.png",
+          "afbeelding3": "images/oefenvragen/VW-blauw.png"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><b>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</b></p><p>The driver changing direction shall give priority to pedestrians crossing the lane he is about to drive. So the pedestrian can cross first.</p>\r\n<p>The driver turning to the left shall give priority to the drivers on the lane he is leaving. The blue car must therefore give priority to the grey car.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In what order are these vehicles allowed to cross? Drag (the frames of) the vehicles in the correct order.",
+      "image": "images/oefenvragen/Voorrang-image148.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "volgordeAntwoord",
+        "fields": {
+          "zin1": "",
+          "zin2": "",
+          "zin3": "",
+          "afbeelding1": "images/oefenvragen/VW-wit.png",
+          "afbeelding2": "images/oefenvragen/VW-groen.png",
+          "afbeelding3": "images/oefenvragen/VW-rood.png"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The green and the white wagon are on the priority road. So the red car has to wait.\r\n  </p>\r\n<p>The driver turning to the left shall give priority to the drivers on the lane he is leaving. The green car must therefore give priority to the white car.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In what order are these vehicles allowed to cross? Drag (the frames of) the vehicles in the correct order",
+      "image": "images/oefenvragen/Voorrang-image116.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "volgordeAntwoord",
+        "fields": {
+          "zin1": "",
+          "zin2": "",
+          "zin3": "",
+          "afbeelding1": "images/oefenvragen/VW-blauw.png",
+          "afbeelding2": "images/oefenvragen/VW-geel.png",
+          "afbeelding3": "images/oefenvragen/VW-donker-grijze-wagen.png"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The blue vehicle shall not give priority to the grey vehicle as it comes from a dirt road.\r\n  </p>\r\n<p>The yellow vehicle must give priority to the blue car because it turns left. The driver turning to the left must give priority to the drivers on the lane he is leaving.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "On this priority road",
+      "image": "images/oefenvragen/Voorrang-image56.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The black car takes priority because it comes from the right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You'll have priority once the black car stops.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have priority.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You're on a priority path, so you're the priority.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who gets to cross first?",
+      "image": "images/oefenvragen/Voorrang-image37.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The blue car",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The yellow car",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The grey car",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>To the right of the yellow car is a stop sign, which means that the yellow car will have to stop and give priority.</p>\r\n<p>The blue car must also give priority to the grey car, since all drivers turning left must give priority to the drivers on the lane he is leaving.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In what order are these vehicles allowed to cross? Drag (the frames of) the vehicles in the correct order.",
+      "image": "images/oefenvragen/Voorrang-image142.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "volgordeAntwoord",
+        "fields": {
+          "zin1": "",
+          "zin2": "",
+          "zin3": "",
+          "afbeelding1": "images/oefenvragen/VW-groen.png",
+          "afbeelding2": "images/oefenvragen/VW-rood.png",
+          "afbeelding3": "images/oefenvragen/VW-blauw.png"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The green car is on the priority road and should therefore not give priority to anyone in this situation.</p>\r\n<p>The driver turning to the left shall give priority to the drivers on the lane he is leaving. The blue car must therefore give priority to the red car.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "At this intersection without priority signs",
+      "image": "images/oefenvragen/Voorrang-image50_170721_221737.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "cyclists must give priority to the right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "cyclists have priority over traffic coming from the right.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The driver crossing a sidewalk or cycle path shall give priority to road users on that sidewalk or cycle path.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This lady wants to cross. What are you doing?",
+      "image": "images/oefenvragen/Voorrang-image46.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to give her the opportunity to cross.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can give her the opportunity to cross.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>As there is no pedestrian crossing area, you should not give priority to the pedestrian.</p>\r\n<p>However, it may be, but take into account the delay possibilities of your retarders.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who gets to cross the intersection first?",
+      "image": "images/oefenvragen/Voorrang-image65.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The blue car",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The red car",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Both the blue and red cars have an inverted triangle on their right.</p>\r\n<p>In that case, the basic \"basic' rule shall prevail over the right.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In what order are these road users allowed to cross? Drag (the frames of) the road users in the correct order.",
+      "image": "images/oefenvragen/Voorrang-image160.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "volgordeAntwoord",
+        "fields": {
+          "zin1": "",
+          "zin2": "",
+          "zin3": "",
+          "afbeelding1": "images/oefenvragen/Tram.png",
+          "afbeelding2": "images/oefenvragen/VW-donker-grijze-wagen.png",
+          "afbeelding3": "images/oefenvragen/VW-wit.png"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>Rail vehicles always have priority.\r\n  </p>\r\n<p>The driver turning to the left shall give priority to the drivers on the lane he is leaving. The white car must therefore give priority to the grey car.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Does the cyclist have priority?",
+      "image": "images/oefenvragen/Voorrang-image153.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A reverse triangle means you have to give priority.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In what order are these road users allowed to cross? Drag (the frames of) the road users in the correct order.",
+      "image": "images/oefenvragen/Voorrang-image165.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "volgordeAntwoord",
+        "fields": {
+          "zin1": "",
+          "zin2": "",
+          "zin3": "",
+          "afbeelding1": "images/oefenvragen/Fietser.png",
+          "afbeelding2": "images/oefenvragen/VW-donker-grijze-wagen.png",
+          "afbeelding3": "images/oefenvragen/VW-blauw.png"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The cyclist has priority as it runs on the bike path.</p>\r\n<p>Next, the blue car should give priority to the right.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who's got priority?",
+      "image": "images/oefenvragen/Voorrang-image61.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The grey car that goes straight ahead.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The blue car that wants to turn down.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong><br></p>\r\n<p>All drivers turning to the left shall give priority to the drivers on the lane when leaving them.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who should give priority?",
+      "image": "images/oefenvragen/image122.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/VW-licht-grijs.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/VW-oranje.png",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The red vehicle shall give priority to the right.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Traffic coming from the right takes precedence.",
+      "image": "images/oefenvragen/Voorrang-image72.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The signs indicate you're driving at the priority intersection.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Give the order of priority. Drag (the frames of) the vehicles in the correct order.",
+      "image": "images/oefenvragen/Voorrang-image134.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "volgordeAntwoord",
+        "fields": {
+          "zin1": "",
+          "zin2": "",
+          "zin3": "",
+          "afbeelding1": "images/oefenvragen/VW-blauw.png",
+          "afbeelding2": "images/oefenvragen/VW-wit.png",
+          "afbeelding3": "images/oefenvragen/VW-rood.png"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>At this crossroads priority is given to the right.</p>\r\n<p>The blue vehicle does not have to give priority to anyone here and therefore can continue driving.\r\n  </p>\r\n<p>The red vehicle shall then give priority to the white vehicle.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Did you have to give the cyclists priority?",
+      "image": "",
+      "video": "0Z-nilU871A"
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When there is a crossing point for cyclists and drivers of two-wheeled mopeds, cyclists and drivers of two-wheeled mopeds on the bike path must use it.<br></p>\r\n<p>They may only proceed carefully at the crossing point taking into account approaching vehicles. Only on a continuous cycle path a cyclist has priority, so not on a crossing point.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to turn right and there's no traffic approaching. Do you have to stop?",
+      "image": "images/oefenvragen/Voorrang-image34.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, you stop and then you drive.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, you slow down and then drive on.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, you're driving.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The road sign means \"stopping\" and giving priority to \"fine.\"</p>\r\n<p>Even though there's no other traffic on the track, you're obligated to stop.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You drive the blue car. Do you have to give priority to the cyclist?",
+      "image": "images/oefenvragen/Voorrang-image146.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means intersection where the priority to the right is valid.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Do you have to give priority to the tram when turning right?",
+      "image": "images/oefenvragen/Voorrang-image79-2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The special traffic light on the right of the tram tracks indicates that the tram can continue straight ahead.</p>\r\n<p>When turning right you have to take into account an upcoming tram.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which car can drive first?",
+      "image": "images/oefenvragen/Voorrang-image16.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The black car",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The red car",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The blue car",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This is a crossroads where priority is given to the right.</p>\r\n<p>The black car must give priority to the blue car and the blue car must give priority to the red car. \r\n  </p>\r\n<p>There is no car on the right side of the red car, which allows it to continue first.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In what order are these vehicles allowed to cross? Drag (the frames of) the vehicles in the correct order.",
+      "image": "images/oefenvragen/Voorrang-image133.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "volgordeAntwoord",
+        "fields": {
+          "zin1": "",
+          "zin2": "",
+          "zin3": "",
+          "afbeelding1": "images/oefenvragen/VW-rood.png",
+          "afbeelding2": "images/oefenvragen/VW-wit.png",
+          "afbeelding3": "images/oefenvragen/VW-groen.png"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The green car should give priority to the main road, so to the white and red car.</p>\r\n<p>The driver turning to the left shall give priority to the drivers on the lane he is leaving. The white car must therefore give priority to the red car.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You drive the blue car. Do you have to give priority to the truck?",
+      "image": "images/oefenvragen/Voorrang-image152.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means you're on a priority road.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "There are no signs at the intersection. Who's got priority?",
+      "image": "images/oefenvragen/voorrang-image81.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Drivers coming from the right have priority.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Road users coming from the right have priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Whoever arrives at the intersection first takes priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>There are no priority signs.</p>\r\n<p>This is therefore a priority for the right between drivers.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to drive straight. Do you have to give priority to the grey car?",
+      "image": "images/oefenvragen/voorrang-image81.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, unless he stops.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The intersection is not equipped with priority signs.</p>\r\n<p>So here priority is given to the right (even if the vehicle stops).\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "At the intersection",
+      "image": "images/oefenvragen/Voorrang-image27.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're on the priority road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have priority, because the marker indicates that this is a priority intersection.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the drivers who come from the right have priority.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>There are no priority signs and cross on the ground indicates that this is a crossroads with priority to right\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This vehicle is leaving its property. Do you have to give him priority?",
+      "image": "images/oefenvragen/Voorrang-image13.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The driver wishing to perform a manoeuvre shall give priority to the other road users.</p>\r\n<p>The following shall be considered manoeuvres: \r\n  </p>\r\n<p>- change lanes or traffic jams, </p>\r\n<p> - cross the lane, </p>\r\n<p> - leaving a parking lot or driving, </p>\r\n<p> - come from a adjacent property, </p>\r\n<p>-turn or reverse.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The vehicle on the right comes from an Earth road. Who's got priority?",
+      "image": "images/oefenvragen/Voorrang-image1.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have priority.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The blue car takes priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When a driver comes from a dirt road or a path on a public road, he must always give priority to any driver who drives on the public road or the lane that drives the driver.</p>",
+    "givenAnswer": ""
+  }
+]

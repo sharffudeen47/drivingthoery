@@ -1,0 +1,1682 @@
+[
+  {
+    "questionArray": {
+      "question": "What do you have to do when the orange-yellow flashing light is on?",
+      "image": "images/oefenvragen/hierarchie-overweg-image47.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stop and give priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Double caution and give priority.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "To give priority only to drivers coming from the right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>There are several orange flashing lights:</p>\r\n<p>1. A light placed alone or two lamps burning alternately.\r\n  </p>\r\n<p>2. The orange-yellow light of the three-colour system when the whole of this system is not in operation.\r\n  </p>\r\n<p>3. In special cases, a light burning in the three-colour system instead of the green light.\r\n  </p>\r\n<p>An orange-yellow flashing light means you can drive by the traffic light twice as carefully. It does not change the priority arrangement.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What can you do about these traffic lights?",
+      "image": "images/oefenvragen/hierarchie-overweg-image82.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't turn right because the red light is on.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can turn right.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When one or more additional lamps in the form of one or more green arrows are lit simultaneously with a red light or an orange yellow light, the arrows mean that only in the directions indicated by the arrows may be driven.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Do you have to give priority to the cyclist who wants to cross?",
+      "image": "images/oefenvragen/hierarchie-overweg-image98.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A three-colored traffic light doesn't say anything about priority.</p>\r\n<p>All road users may have green light in the same longitudinal direction.\r\n  </p>\r\n<p>The transverse direction will have a red light. \r\n  </p>\r\n<p>Since the cyclist comes from the transverse direction, he has red.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Identify the priority vehicle.",
+      "image": "",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/image9.jpeg",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/image3_170415_202730.jpeg",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/image7.jpeg",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Priority vehicles are always equipped with blue flashing lights and a special sound device (sirene).</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this flashing traffic light mean?",
+      "image": "images/oefenvragen/hierarchie-overweg-image75.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can keep driving, but you have to be double careful.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You need to stop unless this isn't safe anymore.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The traffic lights are out of service, the signs or the rules governing the traffic are applicable",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>There are several orange flashing lights:</p>\r\n<p>1. A light placed alone or two lamps burning alternately.\r\n  </p>\r\n<p>2. The orange-yellow light of the three-colour system when the whole of this system is not in operation.\r\n  </p>\r\n<p>3. In special cases, a light burning in the three-colour system instead of the green light. An orange-yellow flashing light means you can drive by the traffic light twice as carefully, but it does not change the priority control.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You drive the blue car. What answer is correct?",
+      "image": "images/oefenvragen/hierarchie-overweg-image31.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to drive straight ahead.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You may proceed in any direction.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to stop.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The arm (s) stretched horizontally means stopping for road users approaching from directions which cross them designated by the arm or arms.</p>\r\n<p>A simple rule that you can remember: You see the cop's belly or his back, you stop!\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Do you have to stop at the red light to turn right?",
+      "image": "images/oefenvragen/hierarchie-overweg-image94.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The road signs are above traffic rules.</p>\r\n<p>\r\n</p>\r\n<p>If the traffic lights work in a particular location, the priority signs placed there do not apply.</p><p>You only have to follow the traffic lights that are set on your right or above your lane.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What do you do when you see a cop in front of you like that?",
+      "image": "images/oefenvragen/hierarchie-overweg-image27.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can only turn left.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to stop.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can only drive straight.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong><br>The main orders are:</p>\r\n<p>1. Stitched the arm upright: that means stopping for all road users, except for those at a crossroads. Those road users must therefore clear the intersection.\r\n  </p>\r\n<p>2. The arm (s) stretched horizontally: This means stopping for road users approaching from directions designated by the arm or arms, transverse.\r\n  </p>\r\n<p>3. Cross-waving with a red light means stopping for the drivers who have turned the light.\r\n  </p>\r\n<p>A simple rule that you can remember: You see the cop's belly or his back, you stop!\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Traffic lights are down.",
+      "image": "images/oefenvragen/Vlicht-voorrang.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Then priority is on the right, so the white car goes first.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The white car takes priority.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The grey car takes precedence.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When the traffic lights do not work, you give priority to the right, unless there are priority signs.</p>\r\n<p>In this case, the white car has a road sign priority. The grey vehicle has given priority to a road sign.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You hear an ambulance approaching with siren. What are you doing?",
+      "image": "images/oefenvragen/hierarchie-overweg-image36-2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're slowing down.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're accelerating.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're giving him passage.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>As soon as the special sound equipment (sirene) announces approaching a priority vehicle, each road user shall immediately clear the passage and give priority. If necessary, the road user must stop.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The red car",
+      "image": "images/oefenvragen/hierarchie-overweg-image42.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "must stop driving.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "must clear the intersection by continuing.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "must clear the intersection by reversing.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The main orders are:</p>\r\n<p>1. Stitched the arm upright: that means stopping for all road users, except for those at a crossroads. Those road users must therefore clear the intersection.\r\n  </p>\r\n<p>2. The arm (s) stretched horizontally: This means stopping for road users approaching from directions designated by the arm or arms, transverse.\r\n  </p>\r\n<p>3. Cross-waving with a red light means stopping for the drivers who have turned the light.\r\n  </p>\r\n<p>A simple rule that you can remember: You see the cop's belly or his back, you stop!\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You drive the blue car and you want to turn left. What are you doing?",
+      "image": "images/oefenvragen/hierarchie-overweg-image34-2.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can turn left.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to stop.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The arm (s) stretched horizontally means stopping for road users approaching from directions which cross them designated by the arm or arms.</p>\r\n<p>A simple rule that you can remember: You see the cop's belly or his back, you stop!<span></span></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What do the orders of a qualified person go above?",
+      "image": "images/oefenvragen/hierarchie-overweg-image24.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The traffic lights.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The road signs.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The traffic lights and the traffic signs.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The orders of authorized persons are above the road signs and traffic rules.</p><p>If the traffic lights work in a particular location, the priority signs placed there do not apply.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Do you have to stop before you pass the green traffic light?",
+      "image": "images/oefenvragen/hierarchie-overweg-image49.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If the traffic lights work in a particular location, the priority signs placed there do not apply</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you turn left now?",
+      "image": "images/oefenvragen/hierarchie-overweg-image85.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong><br></p>\r\n<p>The red light, the fixed orange-yellow light and the green light may be replaced by one or more red, orange-yellow or green arrows respectively.</p>\r\n<p>These arrows have the same meaning as the lights, but the ban or permission is limited to the directions indicated by the arrows.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "There's a tram behind you. What are you doing?",
+      "image": "images/oefenvragen/hierarchie-overweg-image2.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You'll clear the tracks as soon as possible.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're gonna keep up your speed.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You stop because the tram takes priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>It is forbidden to drive or stop abnormally slow for no reason. It is also prohibited to drive faster than the permitted speed.</p>\r\n<p>A tram riding behind you will not change that.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The cop raises his hand. What should the car do at the intersection?",
+      "image": "images/oefenvragen/hierarchie-overweg-image25.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He has to stand.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He can only drive straight.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He must clear the intersection as soon as possible.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The main orders are:</p>\r\n<p>1. Stitched the arm upright: that means stopping for all road users, except for those at a crossroads. Those road users must therefore clear the intersection.\r\n  </p>\r\n<p>2. The arm (s) stretched horizontally: This means stopping for road users approaching from directions designated by the arm or arms, transverse.\r\n  </p>\r\n<p>3. Cross-waving with a red light means stopping for the drivers who have turned the light.\r\n  </p>\r\n<p>A simple rule that you can remember: You see the cop's belly or his back, you stop!\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The truck",
+      "image": "images/oefenvragen/hierarchie-overweg-image26.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Turn left.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Got to drive straight.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Must wait.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The main orders are:</p>\r\n<p>1. Stitched the arm upright: that means stopping for all road users, except for those at a crossroads. Those road users must therefore clear the intersection.\r\n  </p>\r\n<p>2. The arm (s) stretched horizontally: This means stopping for road users approaching from directions designated by the arm or arms, transverse.\r\n  </p>\r\n<p>3. Cross-waving with a red light means stopping for the drivers who have turned the light.\r\n  </p>\r\n<p>A simple rule that you can remember: You see the cop's belly or back, you stop!A simple rule that you can remember: You see the cop's belly or his back, you stop!\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you follow the ambulance, which drives faster than allowed?",
+      "image": "images/oefenvragen/hierarchie-overweg-image17.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if it's a family member being transported in the ambulance.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A priority vehicle (a vehicle equipped with a blue flashing light (swinging light) and the sound signal (sirene) in operation) shall not in all circumstances follow traffic rules. All other vehicles are subject to traffic rules.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the grey car continue?",
+      "image": "images/oefenvragen/Hierarchie-image180.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The orders of the authorized persons are above the road signs and traffic rules.</p>\r\n<p>The arm (s) stretched horizontally means stopping for road users approaching from directions which cross them designated by the arm or arms.\r\n  </p>\r\n<p>A simple rule that you can remember: You see the cop's belly or his back, you stop!</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The traffic light is flashing orange. What are you doing?",
+      "image": "images/oefenvragen/image73.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to stop and give priority.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to stop if possible.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>There are several orange flashing lights:</p>\r\n<p>1. A light placed alone or two lamps burning alternately.\r\n  </p>\r\n<p>2. The orange-yellow light of the three-colour system when the whole of this system is not in operation.\r\n  </p>\r\n<p>3. In special cases, a light burning in the three-colour system instead of the green light.\r\n  </p>\r\n<p>An orange-yellow flashing light means you can drive by the traffic light twice as carefully, but it does not change the priority control.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the fire department handle traffic?",
+      "image": "images/oefenvragen/Hierarchie-image31.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes, until the police arrive.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p></p><p>Road users must follow the instructions given by the competent persons such as police.\r\n  \r\n<p>The fire department can also regulate traffic under these conditions.\r\n  \r\n<p>They can stop traffic at intersections where no lights or police are present.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which vehicle is priority?",
+      "image": "",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/image5_170415_202701.jpeg",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/image3_170415_202730.jpeg",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/image9.jpeg",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Priority vehicles are always equipped with blue flashing lights and a special sound device (sirene).</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the white car continue?",
+      "image": "images/oefenvragen/Hierarchie-image176.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The orders of the authorized persons are above the road signs and traffic rules.</p>\r\n<p>The arm (s) stretched horizontally means stopping for road users approaching from directions which cross them designated by the arm or arms.\r\n  </p>\r\n<p>A simple rule that you can remember: You see the cop's belly or his back, you stop!\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "A priority vehicle is approaching with blue flashing lights, but without siren. What are you doing?",
+      "image": "images/oefenvragen/hierarchie-overweg-image12.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to stop.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You must clear the passage.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You don't do anything special and drive on.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>Only when the blue flashing light (swinging light) and the sound signal (sirene) are in operation will you have to give passage or priority and possibly stop</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the grey car continue?",
+      "image": "images/oefenvragen/Hierarchie-image186.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><b>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</b></p><p>The arm is placed upright, means stopping for all road users, except for those who are at a crossroads and who must therefore be freed.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive over an unguarded road?",
+      "image": "images/oefenvragen/Hierarhie-overweg-image52.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Be careful when crossing, there are no tools such as a traffic light or barrier to warn you when a train will arrive.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "At this traffic light",
+      "image": "images/oefenvragen/hierarchie-Afbeelding-2.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can just keep driving.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to stop before driving.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You must give priority to the right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A green traffic light admits you can continue driving. The stop sign has no meaning here since the traffic light works.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this flashing traffic light mean?",
+      "image": "images/oefenvragen/hierarchie-overweg-image74.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can keep driving, but you have to be double careful.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You need to stop unless this isn't safe anymore.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The traffic lights are out.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>There are several orange flashing lights:</p>\r\n<p>1. A light placed alone or two lamps burning alternately.\r\n  </p>\r\n<p>2. The orange-yellow light of the three-colour system when the whole of this system is not in operation.\r\n  </p>\r\n<p>3. In special cases, a light burning in the three-colour system instead of the green light.\r\n  </p>\r\n<p>An orange-yellow flashing light means you can drive by the traffic light twice as carefully, but it does not change the priority control.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does a cop with two outstretched arms mean?",
+      "image": "images/oefenvragen/Politie-horizontaal.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Road users may only drive in the direction indicated.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Road users in front and behind the cop must stop.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The road users on the left and right of the cop must stop.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The main orders are:</p>\r\n<p>1. Stitched the arm upright: that means stopping for all road users, except for those at a crossroads. Those road users must therefore clear the intersection.\r\n  </p>\r\n<p>2. The arm (s) stretched horizontally means stopping for road users approaching from directions designated by the arm or arms.\r\n  </p>\r\n<p>3. Cross-waving with a red light means stopping for the drivers who have turned the light.\r\n  </p>\r\n<p>A simple rule that you can remember: You see the cop's belly or his back, you stop!\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You'll hear the sound of the crossing. Can you keep driving?",
+      "image": "images/oefenvragen/hierarchie-overweg-image54.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if the red flashing lights don't work",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes, as long as the barriers are open.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><b>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</b></p><p>It shall be prohibited to move on a journey where:</p>\r\n<p>1. The barriers in motion or closed.\r\n  </p>\r\n<p>2. The red flashing lights are on.\r\n  </p>\r\n<p>3. The Audi Q5 is working.\r\n  </p>\r\n<p>Moreover, you should not drive a road if traffic is obstructed in such a way that you should probably stop on that road.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This orange traffic light means:",
+      "image": "images/oefenvragen/Hierarchie-image66.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stop!",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stop and drive carefully.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stop unless it can't be safe anymore.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A fixed orange-yellow light means that it is prohibited to pass the stop line or, if there is no stop line, the traffic light itself unless the driver is so close to the sign when entering that light that he cannot stop in a sufficiently safe manner.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who gets to cross?",
+      "image": "images/oefenvragen/hierarchie-overweg-image95.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The red car and the motorcycle.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The black car and the blue car.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Nobody.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The red car and the motorcycle have red, which means they have to stop.</p>\r\n<p>The black car and the blue car have an orange flashing light at the place where the green light is normally placed. \r\n  </p>\r\n<p>This means that they are allowed to continue driving, but must be twice as careful.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you turn right now?",
+      "image": "images/oefenvragen/hierarchie-overweg-image29.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The main orders are:</p>\r\n<p>1. Stitched the arm upright: that means stopping for all road users, except for those at a crossroads. Those road users must therefore clear the intersection.\r\n  </p>\r\n<p>2. The arm (s) stretched horizontally: This means stopping for road users approaching from directions designated by the arm or arms, transverse.\r\n  </p>\r\n<p>3. Cross-waving with a red light means stopping for the drivers who have turned the light.\r\n  </p>\r\n<p>A simple rule that you can remember: You see the cop's belly or his back, you stop!\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does a cop with the arm in the air mean?",
+      "image": "images/oefenvragen/Politie-omhoog_170415_210356.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stop the engine.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stop immediately.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stopping, road users at the intersection must clear them as soon as possible.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The main orders are:</p>\r\n<p>1. Stitched the arm upright: that means stopping for all road users, except for those at a crossroads. Those road users must therefore clear the intersection.\r\n  </p>\r\n<p>2. The arm (s) stretched horizontally means stopping for road users approaching from directions designated by the arm or arms.\r\n  </p>\r\n<p>3. Cross-waving with a red light means stopping for the drivers who have turned the light.\r\n  </p>\r\n<p>A simple rule that you can remember: You see the cop's belly or his back, you stop!\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "A priority vehicle with only a blue flashlight approaches. What are you doing?",
+      "image": "images/oefenvragen/hierarchie-overweg-image12.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're slowing down.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You stop and let him through.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You clear your space and stop if necessary.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're not doing anything.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>Only when the blue flashing light (swinging light) and the sound signal (sirene) are in operation will you have to give passage or priority and possibly stop.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the white car turn left now?",
+      "image": "images/oefenvragen/Hierarchie-image41.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong>\r\n</p>\r\n<p>The evacuation arrow across the street indicates that the anti-coaches have red and the drivers at the intersection have time to clear the intersection safely.<br></p>\r\n<p>If you're not at the intersection yet, you have to follow the red traffic light.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who's allowed to drive here?",
+      "image": "images/oefenvragen/hierarchie-overweg-image44.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The blue car",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The red car",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Nobody",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The orders of a qualified person go above the road signs and traffic rules.</p>\r\n<p>The main orders are:</p>\r\n<p>1. Stitched the arm upright: that means stopping for all road users, except for those at a crossroads. Those road users must therefore clear the intersection.\r\n  </p>\r\n<p>2. The arm (s) stretched horizontally: This means stopping for road users approaching from directions designated by the arm or arms, transverse.\r\n  </p>\r\n<p>3. Cross-waving with a red light means stopping for the drivers who have turned the light.</p>\r\n<p>A simple rule that you can remember: You see the cop's belly or his back, you stop!</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What order of a cop will allow you to continue driving?",
+      "image": "",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Politie-omhoog_170415_210356.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Politie-horizontaal.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/politie-horizontaal-zijdelings.png",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The main orders are:</p>\r\n<p>1. Stitched the arm upright: that means stopping for all road users, except for those at a crossroads. Those road users must therefore clear the intersection.\r\n  </p>\r\n<p>2. The arm (s) stretched horizontally means stopping for road users approaching from directions designated by the arm or arms.\r\n  </p>\r\n<p>3. Cross-waving with a red light means stopping for the drivers who have turned the light.\r\n  </p>\r\n<p>A simple rule that you can remember: You see the cop's belly or his back, you stop!\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this traffic light mean over the lane?",
+      "image": "images/oefenvragen/Rood-kruis.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Clear lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Forbidden to continue in this direction.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Forbidden to use this lane.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Traffic lights placed above the lanes or parts of the public road shall have the following meaning:<br></p>\r\n<p>The red light that forms a cross means forbidden direction on the lane or part of the public road.</p>\r\n<p>The green light which is shaped like a directionally directed arrow shall mean an allowed direction on the lane or part of the public road;\r\n  </p>\r\n<p>The orange light, which may flash, which is shaped like an arrow facing downwards, means a forbidden direction, except to leave the lane or part of the public road in the direction indicated by the arrow.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Do you have to stop at the traffic light?",
+      "image": "images/oefenvragen/hierarchie-overweg-image50.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If the traffic lights work in a particular location, the priority signs placed there do not apply.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What order does it require that all road users stop and clear the intersection?",
+      "image": "",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Politie-horizontaal.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Politie-horizontaal-links.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Politie-omhoog_170415_210356.png",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The main orders are:</p>\r\n<p>1. Stitched the arm upright: that means stopping for all road users, except for those at a crossroads. Those road users must therefore clear the intersection.\r\n  </p>\r\n<p>2. The arm (s) stretched horizontally means stopping for road users approaching from directions designated by the arm or arms.\r\n  </p>\r\n<p>3. Cross-waving with a red light means stopping for the drivers who have turned the light.\r\n  </p>\r\n<p>A simple rule that you can remember: You see the cop's belly or his back, you stop!\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How will an authorized supervisor stop traffic?",
+      "image": "images/oefenvragen/Hierarchie-image22.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "By pointing to the pedestrians crossing the street.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "By showing a stop sign.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "By showing a red light.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "By showing a prohibition board (C3).",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Apart from the competent persons, there are other persons who can give instructions:</p>\r\n<p>- authorized military personnel,</p>\r\n<p> - signal providers (for example for cycling races);</p>\r\n<p> - road captains (e.g. for a group of motorcyclists);</p>\r\n<p> - group leaders (a group of pedestrians);</p>\r\n<p> - yard guards.</p>\r\n<p>They can stop traffic at intersections where no lights or police are present.\r\n  </p>\r\n<p>They must use a disc showing the traffic sign C3 (white round sign with red edge).\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this traffic light mean over the lane?",
+      "image": "images/oefenvragen/Ontruimingspijl.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Clear lane.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Mandatory to follow the direction of the arrow.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Get out.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Traffic lights placed above the lanes or parts of the public road shall have the following meaning:</p>\r\n<p>The red light that takes the form of a cross means forbidden direction on the lane or the part of the public road</p>\r\n<p>The green light which is shaped like a directionally directed arrow shall mean an allowed direction on the lane or part of the public road;\r\n  </p>\r\n<p>The orange light, which may flash, which is shaped like an arrow facing downwards, means a forbidden direction, except to leave the lane or part of the public road in the direction indicated by the arrow.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You drive the blue car and the traffic light flashes orange. What are you doing?",
+      "image": "images/oefenvragen/Hierarchie-Overweg-Verkeerslichten1.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to give priority to the right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You must give priority to left and right.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If the traffic lights work in a particular place, the traffic signs relating to priority are not applicable (which are placed on the same road).</p>\r\n<p>If the orange-yellow flashing light is on, the priority signs will apply!\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who's a qualified person?",
+      "image": "",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/image18.jpeg",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/image19.jpeg",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/image20.jpeg",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/image21.png",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Road users must follow the instructions given by the competent persons such as police.</p>\r\n<p>However, there are other people who can give clues:\r\n  </p>\r\n<p>-authorized military personnel;</p>\r\n<p> -signals (for example for cycling races);</p>\r\n<p> - road captains (e.g. for a group of motorcyclists);</p>\r\n<p> -group leaders (accompanied by a group of pedestrians);</p>\r\n<p> - Wardens.</p>\r\n<p> They can stop traffic at intersections where no lights or police are present.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the priority vehicle continue with the lights and siren?",
+      "image": "images/oefenvragen/Voorrang-image107.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Only a priority vehicle with a blue flashing light (swinging light) and a sound signal (sirene) may continue to drive with a red light at moderate speed.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you turn right?",
+      "image": "images/oefenvragen/hierarchie-overweg-image84.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The red light, the fixed orange-yellow light and the green light may be replaced by one or more red, orange-yellow or green arrows respectively.</p>\r\n<p>These arrows have the same meaning as the lights, but the ban or permission is limited to the directions indicated by the arrows.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Should the light grey car, which wants to turn right, stop at the red traffic light on his left?",
+      "image": "images/oefenvragen/hierarchie-overweg-image93.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The grey wagon should not stop, because the three-coloured circular traffic light is not on its right side.</p>\r\n<p>A three-colored circular traffic light should always be on your right.\r\n  </p>\r\n<p>When it is not circular, but in the form of arrows, this is not the case.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The light suddenly goes out. What are you doing?",
+      "image": "",
+      "video": "9CjEN6O6iOQ"
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'm allowed to drive, but I have to give priority.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'm allowed to continue driving and take priority at the intersection.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I have to wait for the traffic lights to work again.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If the traffic lights do not work at any given location, the traffic signs relating to the priority placed on the same road shall apply.</p>",
+    "givenAnswer": ""
+  }
+]

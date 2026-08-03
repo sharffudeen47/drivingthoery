@@ -1,0 +1,1634 @@
+[
+  {
+    "questionArray": {
+      "question": "You want to get a passenger off, can we have this at the bus stop?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image67.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>It is prohibited to park less than 15 meters before and after the sign indicating a bus or tram stop on the road and the side of the road. Don't move.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You can stop on the lane and get someone to board.",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image69.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "It's allowed.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "That's illegal.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't do that on the lane. You can on the bike path.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Parking ban on the lane when divided into lanes. Stand still is allowed.</p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to park in this parking lot.",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image103.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "That's illegal.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "That's allowed with a special parking card.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "It's allowed if I take a parking ticket.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>On the bottom sign it is stated that only the drivers may park a special parking card here.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does the lower road sign mean?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image8.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Start parking ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "End of parking ban.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Black arrow pointing down means the end of regulation.</p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you stop at the arrow's place to make a phone call?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image50.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Drivers shall not drive, stop or park on expulsion surfaces.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In this street you can go left",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image19.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Hold still.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "stop and park.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "do not stop and do not park.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The blue sign indicates that this is a one-way street.</p>\r\n<p>On a one-way lane you can park and stop both left and right in the direction of travel.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "At a bus stop, you can have someone board.",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image66.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Parking is prohibited 15 meters before and after the sign indicating a bus or tram stop on the lane and on the side. Don't move.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can this car park here?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image98.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, because this is a bad break.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, no, no, no, no.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A broad white continuous line may be placed on the lane to indicate the imaginary edge of that lane.</p>\r\n<p>The section of the public road on the other side of this line is reserved for parking and parking, except on motorways and motorways.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You park the vehicle between the sign and the black car on Saturday at 11:02.",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image37.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You put the parking disc at 11:00.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You put the parking disc at 11:30.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're not putting the parking disc.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Use parking disc only on working days (also Saturday) from 9 a.m. to 6 p.m.</p>\r\n<p>The driver must place the parking disc arrow on the dash following the time of arrival.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How many meters away do you have to leave at parking for a crossing?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image80.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "2 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "5 metres",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "10 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Parking and stopping on the lane is prohibited at less than 5 meters in front of the crossing.</p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can this vehicle park here?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image100.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes, everyone.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Just customers.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If there is no usable roadside, the vehicle shall be positioned on the lane, to the right in relation to its direction of travel, as far as possible from the axis of the lane, parallel to the edge of the lane and in a single file.</p>\r\n<p>&nbsp;\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the blue vehicle park here in this one-way street?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image13_170519_143228.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The bottom sign in the form of an arrow pointing down means the end of the parking ban.</p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can this vehicle load and unload here?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image102.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, with the four pointers on.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means: \"Stand still\" and park prohibited on the side of the sign on the lane and on the side of the road.<br>The bottom sign in the form of a black arrow pointing upwards means the beginning of the ban.<br>In addition, it is prohibited to stand or park less than 5 meters in front of a crossing point, on the lane.</p>\r\n<p>However, its vehicle shall be only 1,65m high and the sign shall reach at least 2m above the ground.</p>\r\n<p>The four direction indicators shall only be used in the event of accident or accident.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the car stop here on these markings?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image87.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Stand still, park and drive over expulsion surfaces is prohibited.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Parking for the traffic light is",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image72.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": ".",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "bans less than 20 m from traffic lights.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "prohibited.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Parking and stopping is prohibited at less than 20 metres before the traffic lights at the intersections.</p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you stop here on the highway to the right of the continuous line to answer your cell phone?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image90.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A broad continuous line indicates the imaginary edge of the lane. The right-hand section is reserved for stopping and parking except on motorways and motorways.</p>\r\n<p>You can't use this bad luck strip unless you have bad luck.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can I park the yellow car here?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image45.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, always.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes, only within the built-up area can you park on the lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, parking on the lane is not allowed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If there is no usable ground-floor verge within the built-up area, the vehicle shall be positioned on the lane.</p>\r\n<p>Allow a clear passage of 3m.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you park here?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image34_170528_131242.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means: Parking prohibited on the side of the sign on the lane and on the side of the road.</p>\r\n<p>The lower sign in the form of a double arrow means that the parking ban applies over longer distances.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is the blue vehicle parked correctly?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image78.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Parking and stopping on the lane is prohibited at less than 5 meters in front of the crossing.</p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're lost. Can you stand on the left to set up the GPS?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image49.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Drivers shall not drive, stop or park on expulsion surfaces.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can this vehicle stop here to set up the navigation system?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image11_170519_143048.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>By the road sign \"Stand still\" and Parking prohibited on the side of the sign on the lane and on the side of the road and the bottom sign in the form of a black arrow pointing upwards, which means the beginning of the ban, it is forbidden to park or stand still after the sign.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How many meters do you have to leave at a bus stop at the parking lot?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image73.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "5 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "15 metres",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Parking is prohibited 15 meters before and after the sign indicating a bus or tram stop on the lane and on the side.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you stop past this sign and take a hitchhiker?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image14.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Stand still and park is forbidden on the highway.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Where do you get to park on the ground side?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image46.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only inside the built-up area.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only outside the built-up area.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Both inside and outside the built-up area.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Stand still and park outside the lane always on the ground side, or outside the built-up area on any side.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you set the GPS to the right of the continuous line?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image89.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if you stop.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, to see if this is the exit you need to take.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, this is never allowed here.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A broad continuous line indicates the imaginary edge of the lane. The right-hand section is reserved for stopping and parking except on motorways and motorways.</p>\r\n<p>You can't use this bad luck strip unless you have bad luck.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Parking time has expired.",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image39.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You need to leave the parking lot.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can adjust the time on the parking disc.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The vehicle must have left the parking lot at the latest on expiry of the authorised parking period.</p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You don't have a parking disc in the car.",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image40.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Then parking is not allowed here.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Then parking is only allowed for 5 minutes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Then you should get a pay ticket.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Any driver who parks on a working day (also Saturday) between 9 a.m. and 6 p.m. in places where a parking disc is required must use this parking card.</p><p>The parking disc shall be fitted to the inside of the windscreen.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you stop here to get someone out?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image34_170528_131242.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means: Parking prohibited on the side of the sign on the lane and on the side of the road.</p>\r\n<p>The lower sign in the form of a double arrow means that the parking ban applies over longer distances.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The blue underboard is empty. Can this vehicle park here?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image15.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The bottom sign in the form of a black arrow down indicates the end of the stop and parking ban on lanes and roadsides.</p>\r\n<p>For the sign, the parking and parking is prohibited.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When do you have to change sides at the parking lot?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image9.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "On the last day of the period between 7pm and 8pm.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "On the last day of the period between 7:30 and 8:00.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "On the last day of the period between 11:30 and 24:00.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Changing side of the lane must be done on the last day of each period between 7:30 and 20:00.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How long may a defective vehicle be on the public road?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image3.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "12 hours",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "24 hours",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "36 hours",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You have 24 hours to remove your defective vehicle from the public road even though it is parked in a regular parking lot.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The parking disc you have to use from",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image33.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Monday through Friday from 8am to 7pm.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Monday to Saturday from 8am to 9pm.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Monday to Saturday from 9am to 6pm.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Any driver who parks on a working day (also Saturday) between 9 a.m. and 6 p.m. in places where a parking disc is required must apply the parking disc to the inside of the windscreen.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The red car is parked 5 m from the crossing. What car trailers are parked wrong?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image79.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Just the black car.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The black and the green car.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The black, the green and the blue car.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Parking and stopping on the lane is prohibited at less than 5 meters in front of the crossing.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can I park under a bridge on the lane?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image43.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes, if the lights are on.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, never.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Stand still and park on the lane is prohibited under a bridge and in tunnels, unless traffic signs permit.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does the lower road sign mean?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image7_170519_142528.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Start parking ban.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "End of parking ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Black arrow pointing up means the beginning of regulation.</p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Are these vehicles parked correctly?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image96.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, parking on the sidewalk is prohibited.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The road sign indicates that the vehicle must be partly positioned on the sidewalk or the sidewalk and partly on the lane.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You live on the right. Can you unload the groceries on the lane?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-Afbeelding1.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign indicates that parking is prohibited.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Are both vehicles parked correctly?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image29.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Parking on the berm is required by the parking sign.</p>\r\n<p>The bottom plate in the form of an arrow pointing upwards means the beginning of the regulation.\r\n  </p>\r\n<p>Any stationary or parked vehicle shall be positioned to the right of the direction of travel. The white vehicle is not in the direction of travel.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "To the right of the continuous line",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image62.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Just stand still.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "stop and park.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Neither.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A broad white continuous line may be placed on the lane to indicate the imaginary edge of that lane.</p>\r\n<p>The section of the public road on the other side of this line is reserved for parking and parking, except on motorways and motorways.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The blue car can be here.",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image60.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "do not stop and do not park.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stand while the driver goes to the store.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "to unload some trunks.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A yellow interrupted stripe on the sidewalk means that it is forbidden to park on the lane.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When the parking time has expired, you can move the disc.",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image33.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The vehicle must have left the parking lot at the latest on expiry of the authorised parking period.</p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Parking for the sign on Tuesday at 12:00",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image10.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is prohibited.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is allowed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The road sign means \"Forbidden\" to park on the lane and the side of the road sign.</p>\r\n<p>The blue underboard indicates when the parking ban applies.\r\n  </p>\r\n<p>The bottom sign with the black arrow pointing down means the end of the ban. \r\n  </p>\r\n<p>Parking on Tuesdays at 12:00 is prohibited for the sign, as parking ban in the week applies from 8.30 a.m. to 1 p.m.\r\n  </p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can this vehicle stand still in that position?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image23.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, in a one-way street.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>It is forbidden to park or stand still on a sidewalk, unless traffic signs permit.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When does your vehicle need to be moved to the other side of the lane?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image17.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "On the 15th day of the month between 7:30 and 8:00.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "On the 16th day of the month between 7:30 and 8:00.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "On the 16th day of the month before 8 a.m.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This sign means that you are not allowed to park on the lane from the 16th until the 31st of each month.</p>\r\n<p>The bottom sign in the form of a double arrow means a repeat of the parking ban.\r\n  </p>\r\n<p>Your vehicle must be moved on the last day of the period between 7:30 and 8:00.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is the white vehicle parked correctly?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image29.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Parking on the berm is required by the parking sign.</p>\r\n<p>The bottom plate in the form of an arrow pointing upwards means the beginning of the regulation.\r\n  </p>\r\n<p>Any stationary or parked vehicle shall be positioned to the right of the direction of travel.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How long can you park with a parking disc?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image38.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "1 hour",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "2 hours",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "3 hours",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The maximum parking time with parking disc is 2 hours.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "At the bus stop you can",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image65.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Never stop.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "parking.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stop to get someone out.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>It is forbidden to park less than 15 meters before and after the sign indicating bus or tram stop on the lane and on the side of the road.</p>\r\n<p>The road marking shows this distance.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Where do you park in a one-way street?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image21.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Left in the direction of travel.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Right in the direction of travel.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Left or right direction.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>On a one-way lane you can park and stop both left and right in the direction of travel.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you park past this sign?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image16.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, 15 minutes tops.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes, from the 1st to the 15th of the month.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes, from the 16th to the 31st of the month.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, just stand still.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This sign means that you are not allowed to park on the lane from the 1st to the 15th of every month.</p>\r\n<p>The bottom sign in the form of a double arrow means a repeat of the parking ban.\r\n  </p>\r\n<p>Neither before nor behind the sign may park from the 1st to the 15th of each month.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Where can you park on this street?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image20.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only left.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Left and right.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>On a one-way lane you can park and stop both left and right in the direction of travel.</p>",
+    "givenAnswer": ""
+  }
+]

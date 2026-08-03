@@ -1,0 +1,1666 @@
+[
+  {
+    "questionArray": {
+      "question": "From this sign",
+      "image": "images/oefenvragen/Verkeersborden-image24.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Watch out for cattle.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "are prohibited.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Drive on a dirt road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This sign is placed where cattle regularly cross the road.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The bottom sign means:",
+      "image": "images/oefenvragen/Verkeersborden-image152.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "One-way lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "That you're on a single lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're obligated to drive straight.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The blue round sign with a white arrow on it means that as a driver you have to follow the direction of the arrow.</p>\r\n<p>The top sign means giving priority.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "There's no traffic, can you turn around?",
+      "image": "images/oefenvragen/Verkeersborden-image61.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if the lane is wide enough.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>From the road sign to the next intersection, ban to reverse.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is a reduction of lanes announced here?",
+      "image": "images/oefenvragen/Verkeersborden-image8.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>16 meters further the road narrows on both sides.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What claim is correct?",
+      "image": "images/oefenvragen/Verkeersborden-image88.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "To the right is a one-way street.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Mandatory right turn, except for cyclists and mopeds class A.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Cyclists and mopeds class A must turn right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Each driver is obliged to follow the direction of the arrow.</p>\r\n<p>Except those on the white underboard.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you turn right?",
+      "image": "images/oefenvragen/Verkeersborden-image122.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Here it is forbidden to turn in the direction indicated by the arrow at the next intersection. \r\n  </p>\r\n<p>So turning right is not allowed.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does the traffic sign mean with the underboard?",
+      "image": "images/oefenvragen/Verkeersborden-image14.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There are elevated facilities over a distance of 50 metres.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 meters further there is an elevated decor.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This sign indicates an elevated device (traffic threshold) 50 meters further.<br>The blue sign will be placed at the height of the raised device itself, unless it is located at a crossroads.</p>\r\n<p>On raised devices, a driver shall be twice as careful and shall approach them only at moderate speed so that he or she drives over them at a speed not exceeding 30 km/h. Catching up on each left is forbidden and, moreover, he may not stand or park on it unless there is a sign that it is allowed.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which road sign applies to this situation?",
+      "image": "images/oefenvragen/Verkeersborden-image25_170517_213910.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/A27.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/A51.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/A29.png",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A special road sign is provided for the transit of cattle.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "100 meters further",
+      "image": "images/oefenvragen/Verkeersborden-image22.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "be careful of cyclists and mopeds.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "cyclists and mopeds are prohibited.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is there a place where many cyclists come.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Here you will be warned of a crossing place for cyclists and two-wheeled mopeds or a place where the bike path ends and these drivers should be on the lane.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does the blue sign mean?",
+      "image": "images/oefenvragen/Verkeersborden-image172.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only passenger cars allowed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only passenger cars without trailers allowed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Begin highway.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This sign means \"Mutual Road.\" The special traffic rules on motorways apply from the place where the sign is placed.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this sign mean at the back of a vehicle?",
+      "image": "images/oefenvragen/woonwerk-verkeer.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Home-work traffic.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Wear vehicle.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Transport of dangerous goods.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign indicates that this vehicle is intended for commuting.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In this street",
+      "image": "images/oefenvragen/Verkeersborden-image92.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "vehicles are not allowed except cyclists in this direction.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "cyclists are not allowed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "cyclists are not allowed in this direction.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><b>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</b></p><p>This is a forbidden direction for every driver. So no driver can drive into the street. There are vehicles that can drive out the street.</p>\r\n<p>The white underboard indicates that traffic is allowed for cyclists in both directions.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you still catch up past this road sign?",
+      "image": "images/oefenvragen/Verkeersborden-image144.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means that, from the traffic sign to the next intersection, it is forbidden to catch up with a car with more than two wheels on the left.</p>\r\n<p>The bottom sign indicates that the ban will only enter into force 150 meters further.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This sign means the end of",
+      "image": "images/oefenvragen/Verkeersborden-image163.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A built-up bowl.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a zone 30.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a residential inheritance.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The white sign with the red line indicates that you are outside the built-up area.</p>\r\n<p>The maximum speed outside the built-up area is 70 km/h, unless there are other signs that give you a different speed limit or speed limit.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What traffic rule does not apply?",
+      "image": "images/oefenvragen/Verkeersborden-image224.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Pedestrian drivers may use the full width of the public road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The speed is limited to 20 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can park anywhere.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The blue sign means \"herd\" or \"landmark.\" Within this yard or estate:<br></p>\r\n<p>1. Allow pedestrians to use the full width of the public road. \r\n  </p>\r\n<p>2. Drivers should not endanger pedestrians and should not hinder them, these drivers should stop if necessary. \r\n  </p>\r\n<p>They should also be twice as careful as regards children. However, pedestrians should not unduly hinder traffic.\r\n  </p>\r\n<p>3. The speed is limited to 20 km per hour.\r\n  </p>\r\n<p>4. Parking shall be prohibited, except in places marked by road markings or by a road cover in a different colour and where the letter \"P' has been affixed. \r\n  </p>\r\n<p>In places where a sign permits, stationary or parked vehicles may be positioned on the right or left relative to their direction of travel.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This sign means:",
+      "image": "images/oefenvragen/Verkeersborden-image167.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "end of priority road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "end of motorway.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "End of highway.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This sign means \"motorway end'. The bottom sign indicates that the motorway only ends 1000 metres further.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This sign means:",
+      "image": "images/oefenvragen/Verkeersborden-image194.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "end of works.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "work vehicles prohibited.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "end of prohibitions imposed at the beginning of works.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means \"end of work'.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you take the exit?",
+      "image": "images/oefenvragen/Verkeersborden-image175.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, car wrecks are not allowed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This sign means \"the end of the motorway'.</p>\r\n<p>The sign says nothing about whether or not to turn down.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to go straight.",
+      "image": "images/oefenvragen/Verkeersborden-image180.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You pick the middle lane.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The blue sign is a sign that announces arrows on the lane and prescribes the choice of lane.</p>\r\n<p>This sign can indicate the different directions. The line between the lanes may be interrupted.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Beyond this road sign",
+      "image": "images/oefenvragen/C24a.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "vehicles with dangerous goods are prohibited.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "vehicles with an MTM exceeding 3,5 tonnes are prohibited.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "are lorries with a single axle prohibited.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><b>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</b></p><p>Banned access for drivers of vehicles transporting dangerous goods.</p>\r\n<p>This is determined by the Minister responsible.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can someone push their bike down this street?",
+      "image": "images/oefenvragen/Verkeersborden-image105.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>No access in both directions for each driver except local traffic. Local traffic means:</p>\r\n<p>-inhabitants,<br>-visitors,<br>- suppliers,<br>- public transport,<br>- vehicles for maintenance and surveillance,<br>-cyclists,<br>- Horsemen,<br>-priority vehicles if the nature of their mission justifies this.</p>\r\n<p> A person pushing his motorcycle is a driver. Unless this person is local traffic, he can't go down this street.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This sign indicates",
+      "image": "images/oefenvragen/Verkeersborden-image182.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a mandatory direction of travel.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A one-way street.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The city centre.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A blue square sign with white arrow means one-way state.</p>\r\n<p>The bottom sign indicates that cyclists and two-wheeled moped riders are allowed to drive class A in both directions.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The blue sign indicates that",
+      "image": "images/oefenvragen/Verkeersborden-image196.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "pedestrians are allowed on this road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "pedestrians must follow the sidewalk.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "there is a pedestrian crossing here.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This blue sign indicates a pedestrian crossing.</p>\r\n<p>Within 30 metres, pedestrians must use it, and they have priority.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The triangular sign means",
+      "image": "images/oefenvragen/Verkeersborden-image19.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "school environment.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "place where many children come.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "pedestrians on the lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Careful, 150 meters further there is a place where many children come.</p>\r\n<p>This sign will mainly come to you near schools, but also near a child care center, a playground and the like.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The maximum mass of 2 tonnes refers to",
+      "image": "images/oefenvragen/Verkeersborden-image217.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the mass in laden condition.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the maximum authorised mass.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Only the road freight forwards relating to speed, parking, overtaking and cruise control refer to the maximum permitted mass (MTM).</p>\r\n<p>All other signs refer to the laden mass.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this sign mean?",
+      "image": "images/oefenvragen/F12b.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The settlement.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "An area 30.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A homeyard.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Beyond this road sign you leave a residential yard.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "There's a bottom plate of reset because",
+      "image": "images/oefenvragen/Verkeersborden-image137.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the previous speed sign was also 50 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a different speed regime expires within the built-up area.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "there are regular road works in that place.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>There was an abnormal speed regime that deviated from the rule or the zonal speed restriction.</p>\r\n<p>E.g. You were allowed to drive 70 km/h locally within the built-up area. \r\n  </p>\r\n<p>A sign with the maximum speed allowed shall then be placed with the underboard \"Recurrence'.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The mass of +2,5 tonnes refers to",
+      "image": "images/oefenvragen/C43-25T.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the mass in laden condition.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the maximum authorised mass.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Only the road freight forwards relating to speed, parking, overtaking and cruise control refer to the maximum permitted mass (MTM).</p>\r\n<p>All other signs refer to the laden mass.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This road sign applies to",
+      "image": "images/oefenvragen/C25.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "trucks.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "All vehicles.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Forbidden access for drivers of vehicles or tows whose length, including load, is greater than the specified.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The sign Kortrijk South gives",
+      "image": "images/oefenvragen/Verkeersborden-image215.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the end of the motorway.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "To approaching a crossroads.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'm sorry you're on a traffic changer.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign points to a traffic changer.</p>\r\n<p>You will get a choice of direction to different national roads.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "150 meters further",
+      "image": "images/oefenvragen/Verkeersborden-image44.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There's a station.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There's a way around without barriers.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There can be trains running in the lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A crossing with barriers is announced by the traffic sign with a drawing of a fence.</p>\r\n<p>A crossing without barriers is announced by the traffic sign with a drawing of a train.</p>\r\n<p>The sign with the tram indicates a public road crossed by one or more tracks (trams) built in the lane.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Does this sign only apply to the side of the road where it was placed?",
+      "image": "images/oefenvragen/Verkeersborden-image16.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This sign indicates that there is a parking ban on the side of the road where this sign stands. (Railway and roadside)</p>\r\n<p>Is it about standing still and parking that will always have an orange color the pole and the back of the road sign.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Turn right is prohibited for vehicles with",
+      "image": "images/oefenvragen/Verkeersborden-image216.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a laden mass of more than 3,5 tonnes.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a maximum authorised mass of more than 3,5 tonnes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Only the road freight forwards relating to speed, parking, overtaking and cruise control refer to the maximum permitted mass (MTM).</p>\r\n<p>All other signs refer to the laden mass.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive 60 miles an hour past this sign?",
+      "image": "images/oefenvragen/Verkeersborden-image162.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The white sign with the red line indicates that you are outside the built-up area.</p>\r\n<p>The maximum speed outside the built-up area is 70 km/h, unless there are other signs that give you a different speed limit or speed limit.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive down this street with your car?",
+      "image": "images/oefenvragen/Verkeersborden-image113.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Access prohibited for drivers of vehicles intended or used for carrying goods. So you can drive a passenger car down this street. A lower board will often impose a restriction on vehicles with a laden mass higher than indicated.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you turn right?",
+      "image": "images/oefenvragen/Verkeersborden-image121.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Here it is forbidden to turn in the direction indicated by the arrow at the next intersection.</p>\r\n<p>Turn right in so allowed, left not.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This road sign means that",
+      "image": "images/oefenvragen/Verkeersborden-image34.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is allowed in several lanes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the lane is divided into several lanes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "traffic is permitted in both directions, after one-way traffic",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>150 metres further, traffic is re-enabled in both directions, after a section of the one-way lane.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What's this sign announcing?",
+      "image": "images/oefenvragen/Verkeersborden-image44.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "150 meters further, tracks were laid in the lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "150 meters further there is a crossing with barriers.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "150 meters further there is a crossing without barriers.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A crossing with barriers is announced by the traffic sign with a drawing of a fence.</p>\r\n<p>A crossing without barriers is announced by the traffic sign with a drawing of a train.</p>\r\n<p>The sign with the tram indicates a public road crossed by one or more tracks (trams) built in the lane.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this sign mean?",
+      "image": "images/oefenvragen/Verkeersborden-image48.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "One-way traffic",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Priority",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Main road",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means giving priority and, if necessary, stopping.</p>\r\n<p>The white shark teeth (triangulars) on the surface may indicate the place where priority should be given.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This road sign means",
+      "image": "images/oefenvragen/Verkeersborden-image11.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Movable bridge.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Closed lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "channel without guardrail.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>150 meters further there is a movable bridge (lift bridge).</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you hit the street on the left in front of you?",
+      "image": "images/oefenvragen/Verkeersborden-image98.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Prohibition signs shall be placed on the right in the direction of travel.</p>\r\n<p>The road sign that shows the forbidden direction for every driver is on the left of the street you want to drive into. \r\n  </p>\r\n<p>So it's allowed to drive down this street.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive your passenger car down this street?",
+      "image": "images/oefenvragen/Verkeersborden-image148.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Vehicles with a weight of 10 tonnes or more shall not enter this road.</p>\r\n<p>The weight of a passenger car is never more than 3500 kg.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Here's",
+      "image": "images/oefenvragen/Verkeersborden-image157.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "- I can't stand it.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stand still and park prohibited.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stand still, park and stop prohibited.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means: parking and standing still is prohibited on the side of the sign, on the lane and the side of the road.</p>\r\n<p>The bottom board in the form of a black arrow pointing upwards and downwards means that the ban applies over a longer distance.\r\n  </p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This indicates that",
+      "image": "images/oefenvragen/Verkeersborden-image119.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're required to drive straight ahead at the next intersection.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't return to the next intersection.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't turn right at the next intersection.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Forbidden to turn off the next intersection in the direction indicated by the arrow.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "On this bridge",
+      "image": "images/oefenvragen/Verkeersborden-image79.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "vehicles weighing more than 10 tonnes are not allowed.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "vehicles weighing more than 10 tonnes in this direction are not permitted.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "two vehicles weighing more than 10 tonnes shall not cross.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Narrow passage. You must give priority to the drivers who come from the other direction. Vehicles weighing more than 10 tonnes are not allowed.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "At this intersection",
+      "image": "images/oefenvragen/Verkeersborden-image97.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "It is forbidden to do so.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "It's illegal to catch up.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "It's forbidden to drive straight.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><b>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</b></p><p>This is a forbidden direction for every driver. So no driver is allowed to enter the street. There are vehicles that can drive out the street.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which sign indicates a tunnel over 500 metres?",
+      "image": "images/oefenvragen/Verkeersborden-image170.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/A51.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/A11.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/F8.png",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign with the exclamation mark indicates a danger not determined by a special symbol. A lower sign indicates the nature of the danger.</p>\r\n<p>The second sign means that the road opens on a quay.\r\n  </p>\r\n<p>The blue sign means \"tunnel\" with a length of more than 500 metres. The length of the tunnel and, where appropriate, the name are indicated on the signs.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In this street",
+      "image": "images/oefenvragen/Verkeersborden-image225.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "pedestrians may use the full width of the road.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can drive up to 30 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "parking is prohibited.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The blue sign means \"herd\" or \"landmark.\" Within this yard or estate:</p>\r\n<p>1. Allow pedestrians to use the full width of the public road. \r\n  </p>\r\n<p>2. Drivers must not endanger pedestrians and not hinder them, they must stop if necessary. \r\n  </p>\r\n<p>They should also be twice as careful as regards children. However, pedestrians should not unduly hinder traffic.\r\n  </p>\r\n<p>3. The speed is limited to 20 km per hour.\r\n  </p>\r\n<p>4. Parking shall be prohibited, except in places marked by road markings or by a road cover in a different colour and where the letter \"P' has been affixed. \r\n  </p>\r\n<p>In places where a sign permits, stationary or parked vehicles may be positioned on the right or left relative to their direction of travel.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Beyond these signs you come in a",
+      "image": "images/oefenvragen/Verkeersborden-image20.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Playground.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "school environment.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "residential inheritance.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The triangular traffic sign (place where many children come) in combination with a 30-year-old sign means that you come into a school environment. The speed limit is always 30 km/h.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This sign indicates that there is",
+      "image": "images/oefenvragen/Verkeersborden-image18.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "150 meters further is a place where many children come.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "100 meters further a pedestrian crossing is located.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "150 meters away is a school.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Careful, 150 meters further there is a place where many children come.</p>\r\n<p>This sign will mostly meet you near schools, \r\n  </p>\r\n<p>but also near a child care, a playground and the like.\r\n</p>",
+    "givenAnswer": ""
+  }
+]

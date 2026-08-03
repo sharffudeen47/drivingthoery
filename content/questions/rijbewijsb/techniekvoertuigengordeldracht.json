@@ -1,0 +1,1778 @@
+[
+  {
+    "questionArray": {
+      "question": "At a speed of 30 km/h the stop distance is",
+      "image": "images/oefenvragen/image3_170716_141950.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "5 meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "14 meters.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "32 meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The stopping distance is the length of the vehicle between the detection of the danger and the stopping of the vehicle. So the response distance + brake distance.</p>\r\n<p>The table below can help you with this.\r\n  </p>\r\n<p><strong>Speed Distance</strong>\r\n  </p>\r\n<p>50 km/h ± 25 m\r\n  </p>\r\n<p>70 km/h ± 45 m\r\n  </p>\r\n<p>90 km/h ±70 m</p>\r\n<p>120 km/h ±110 m</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The tyre pressure is best measured in",
+      "image": "images/oefenvragen/Techniek-image77.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "cold state.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "warm condition.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Any condition, this has no influence.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The tyre pressure depends on the temperature. Hot air is shutting down. Therefore measure the tyre pressure in cold condition. At a distance of less than 5 km the tyres are still sufficiently cold.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is the average response time of a driver?",
+      "image": "images/oefenvragen/Techniek-image111.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "1/10th of a second.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "10 seconds.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "One second.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The reaction time is the time between seeing a danger and the moment the brake pedal is pressed.</p>\r\n<p>On average, a human needs 0.2 seconds to react. In traffic, response time rises to 1 second because it has to respond to something unexpected.\r\n  </p>\r\n<p>An alert driver who drives 50 km/h thus already lays down 14 meters before pressing the brake pedal. At 120 km/h, the distance reaches 33 meters.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How is the belt set in the correct height?",
+      "image": "",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Techniek-image168.jpeg",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Techniek-image169.jpeg",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The belt shall always be worn in a correct manner so that its operation is not affected. This means the diagonal strap over the shoulder, the horizontal section over the hips and especially not twisted.</p>\r\n<p>The diagonal belt should be adjusted as short as possible above the shoulder.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which statement is correct?",
+      "image": "images/oefenvragen/Techniek-image19.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Suddenly braking can slip the car.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Hard braking always ensures the shortest stop distance.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "With good tires the car will never slip.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The AudiTT can slip in several ways: understuff, upset, aquaplaning, etc.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The tyre pressure needs to be adjusted for better road handling in freezing rain.",
+      "image": "images/oefenvragen/Techniek-image73.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Right, best lower the tire pressure.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Right, best to increase tyre pressure.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Wrong. Keep the tyre pressure unchanged.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The tyre pressure depends on the temperature, so the voltage adjusts automatically. So you leave the tire pressure unchanged.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In places equipped with an airbag you should not wear a seat belt.",
+      "image": "images/oefenvragen/Techniek-image154.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Each occupant shall wear a belt at each position (or be carried in an adapted child restraint).</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Your departure on a far journey. You're gonna hit the tire pressure.",
+      "image": "images/oefenvragen/Techniek-image72_170516_102108.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "low.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Leave it at once.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "increase.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A heavily loaded car must be compensated with a higher tyre pressure.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "It's foggy this morning. When do you need to use the foglight?",
+      "image": "images/oefenvragen/Techniek-image132.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "At visibility less than 100 meters.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "At visibility less than 200 metres.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Always.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The rear fog lamp shall be lit when visibility by snow or fog is less than about 100 metres and in case of strong rain. Under the same conditions, the front fog lights may be lit.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When is the best time to switch to a higher gear with a petrol engine?",
+      "image": "images/oefenvragen/Techniek-image59.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "1500 rows per minute",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "2000 rpm",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "2500 RPM per minute",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "3000 rpm",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>With a diesel engine you should switch a gear higher between 2000 to 2500 rpm. With a petrol engine it is better to switch between 2500 and 3000 rpm. The sooner you switch off the less the consumption, but don't switch too early.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How do you transport a 10-year-old six-foot kid?",
+      "image": "images/oefenvragen/Techniek-gordel-5.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He needs to be in a child seat.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He can't be in a child seat.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can choose a custom child seat or seat belt.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>All occupants shall be correctly secured in the vehicle and shall only be seated in the places where a restraint system is provided.</p>\r\n<p>Persons under 18 years of age and less than 1,35m must be secured in an adapted child restraint.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How many fluo hoes should there be in the car?",
+      "image": "images/oefenvragen/Techniek-image23.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "One for each seat.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "One for each passenger.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "At least one for the driver.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "None, but that's advisable.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When, on motorways and motorways, the driver of a breakdown vehicle ends up in a place where he is not allowed to stop or park, he must wear a retro-reflective safety vest as soon as he leaves his vehicle.</p>\r\n<p>However, it is advisable to provide a fluo hoist for passengers.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is aquaplaning?",
+      "image": "images/oefenvragen/Techniek-image87.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The tires cannot drain the water in time.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The wipers cannot drain the water.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The view is limited by splashing water.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Aquaplaning creates a thin layer of water between the tyre and the road surface, making the vehicle temporarily uncontrolled. The smaller the tread depth of the tyres, the greater the risk of aquaplaning.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The rear fog lamp shall be switched on if the visibility is less than approximately",
+      "image": "images/oefenvragen/Techniek-image131.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "100 meters.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "200 meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The rear fog lamp shall be lit when visibility by snow or fog is less than about 100 metres and in case of strong rain. Under the same conditions, the front fog lights may be lit.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is the stopping distance of 90 km/h on a wet road?",
+      "image": "images/oefenvragen/Techniek-image9_170716_143029.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "44 meters",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "64 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "96 metres",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The stopping distance is the length of the vehicle between the detection of the danger and the stopping of the vehicle. So the response distance + brake distance.</p>\r\n<p>The table below can help you with this.\r\n  </p>\r\n<p><strong>Speed Distance</strong>\r\n  </p>\r\n<p>50 km/h ± 25 m\r\n  </p>\r\n<p>70 km/h ± 45 m\r\n  </p>\r\n<p>90 km/h ±70 m\r\n  </p>\r\n<p>120 km/h ±110 m\r\n  </p>\r\n<p>In the case of wet surfaces, the braking distance shall be increased by half. This means that you have to do the brake distance on a dry road x 1,5.\r\n  </p>\r\n<p>At 120 km/h it becomes 102m x 1.5 =153m\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Winter tyres are mandatory",
+      "image": "images/oefenvragen/Techniek-image71.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "When it snows.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "during the winter months.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Never.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>In Belgium winter tyres are not mandatory. Careful! In other countries winter tyres may be mandatory.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What liquid is in this reservoir?",
+      "image": "images/oefenvragen/Techniek-image46.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Brake fluid",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Air conditioning solution",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Coolant",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Here's the brake fluid. This fluid ensures that the force on the brake pedal is passed to the brake cylinders.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The uneven wear-out of tyres may indicate a problem",
+      "image": "images/oefenvragen/Techniek-image24.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "with the suspension.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "with the engine.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "with the brakes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "with the gears.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Irregular wear often indicates a mechanical problem or an incorrect tyre pressure.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You have to brake for the red light. What are you doing?",
+      "image": "images/oefenvragen/Techniek-image101.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You disconnect first and then you slow down.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You disconnect and brake simultaneously.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You slow down first and disconnect at a low speed.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Always release the accelerator first and then brake. At a low speed (± 1000 revolutions), fully enter the clutch pedal.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What accessories does not need to be present in a vehicle?",
+      "image": "images/oefenvragen/Techniek-image15.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The fire extinguisher.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The parking disc.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The first aid kit.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "All 3 objects must be present.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A fire extinguisher, a first aid kit, a danger triangle and a fluohesje must be required in every car.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The response rate depends on",
+      "image": "images/oefenvragen/Techniek-image102.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The speed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the road surface condition.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the individual.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The reaction time is the time between seeing the danger and the moment you react.<br>The reaction time depends on: fatigue, influence of alcohol, distraction,...</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "An 8 year old child of 1.25 meters",
+      "image": "images/oefenvragen/Techniek-gordel.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Should be in a child seat.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "must not be in a child seat.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "may choose, an adapted child seat or seat belt.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><b>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</b></p><p>Anyone under 18 years of age and less than 1,35 meters must be transported in a child seat adapted.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're parked. Should the rear fog light be lit in case of heavy fog when visibility is less than 50 metres?",
+      "image": "images/oefenvragen/Techniek-image144.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The rear fog lamp shall be lit when visibility by snow or fog is less than about 100 metres and always in the event of strong rain. Under the same conditions, the front fog lights may be lit.</p>\r\n<p>When you park, you can leave the fog light on, but it's not an obligation.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The orange warning light indicates that",
+      "image": "images/oefenvragen/Techniek-image61.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the airbag is defective.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the passenger's airbag is disabled.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't keep driving.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This warning light indicates that the passenger's airbag is switched off. This is necessary when you place a child seat on the front passenger seat against the direction of travel. Do not forget to re-activate this airbag when there is no child seat.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "It snows and reduces visibility. When do I have to turn on my passing lights?",
+      "image": "images/oefenvragen/Techniek-image123.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "At a visibility of less than 200 metres.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "At a visibility of less than 100 metres.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "At a visibility of less than 50 metres.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The passing lights must be used between the nightfall and the dawn of the day or when the visibility becomes less than about 200 meters.<br>The rear fog lamps shall be used in the event of snowfall if the visibility is less than about 100 metres.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This is a correct steering position.",
+      "image": "images/oefenvragen/Techniek-image32.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Keeps your hands at a quarter to three. This reduces the risk of injuries from the airbag and you can perform all steering movements optimally.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is ESP?",
+      "image": "images/oefenvragen/Techniek-image99.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "ESP provides a shorter braking path.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "ESP is a brake retardant.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "ESP reduces the risk of slipping.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>ESP is an electronic stability program that supports the driver when the vehicle is likely to slip in a sudden diversion or when taking an incorrect bend.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You accidentally fueled diesel in your gasoline car. Can you drive without a problem?",
+      "image": "images/oefenvragen/Techniek-image17.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You notice the error while refueling: put your car in neutral and push it to a place where it is safe and not in the way of other road users.</p>\r\n<p>You notice the error while driving: park your car immediately in a safe place and turn off the engine.\r\n  </p>\r\n<p>You do not notice the error: your engine will automatically turn off. Since your engine is not built to operate on diesel and petrol, this will probably happen within a 1 kilometer radius of the gas station.\r\n  </p>\r\n<p>The wrong fuel will have to be sucked out of the tank and the pipe and purified.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The orange warning light indicates that",
+      "image": "images/oefenvragen/Techniek-image135.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the reverse heating is on.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The fog light is on at the back.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a light is defective.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The green light indicates that the front fog lights are on, the orange light indicates that the rear fog light is on.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What do you do when you feel the tyres are out of grip on the road?",
+      "image": "images/oefenvragen/Techniek-image89.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You send short to the left and right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're letting go of the accelerator.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're going to brake.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>As soon as the brakes are no longer applied, the wheels will regain their grip on the road surface. As soon as the Audi A6 has a grip again you can brake and or adjust.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you leave now?",
+      "image": "images/oefenvragen/Techniek-image63.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, the hand brake is still on.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, the brakes are broken.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The red light . . . . . . . . . . . . indicates that the parking brake or hand brake is still on.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is maximum noise production imposed on motor vehicles?",
+      "image": "images/oefenvragen/Techniek-image14.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Each vehicle has a maximum sound production. This means that a particular vehicle may not produce more noise than is legally established.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who shouldn't wear their seat belt?",
+      "image": "images/oefenvragen/Techniek-image161.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A mailman while begging the mail.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A cab driver.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A police officer.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>All occupants shall be correctly secured in the vehicle and shall only be seated in the places where a restraint system is provided.</p>\r\n<p>A number of persons are exempt:</p>\r\n<p>- A driver who drives backwards\r\n<br>- A taxi driver transporting a customer\r\n<br>- A postman while begging the post\r\n<br>- A qualified person if the contract justifies it <br>- Anyone for medical reasons with a certificate from the Minister responsible (no pregnant women)</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "A child aged 14 and 1m39 in a child seat",
+      "image": "images/oefenvragen/Techniek-gordel-4.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "May.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Must.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I can't.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>All occupants shall be correctly secured in the vehicle and shall only be seated in the places where a restraint system is provided.</p>\r\n<p>Persons under 18 years of age and less than 1,35m must be secured in an adapted child restraint.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How is the side mirror correctly adjusted?",
+      "image": "",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Techniek-image5.jpg",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Techniek-image6.jpg",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Techniek-image7.jpg",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You can adjust the side mirrors optimally by looking at the side of the car. The less you see of this, the more you narrow the blind spot. Furthermore, you can see 2/3 of the lane, and 1/3 of the horizon for an optimal view of the traffic behind you.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What do you need in the car?",
+      "image": "images/oefenvragen/Techniek-image21_170515_193553.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A tow cable.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A car jack.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A first aid kit.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A fire extinguisher, a first aid kit, a danger triangle and a fluohesje must be required in every car.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Here you can add your wiper fluid.",
+      "image": "images/oefenvragen/Techniek-image44.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Here's the coolant. This is used to drain the heat produced by the engine and thus protect the engine from damage. It also cleans the engine and causes noise reduction. Always check the level with a cold engine. Never unscrew the cap, the hot liquid can cause severe burns.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who is required to wear the seat belt?",
+      "image": "images/oefenvragen/Techniek-image151.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "All occupants.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Drivers moving backwards.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A taxi driver carrying a customer.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>All occupants shall be correctly secured in the vehicle and shall only be seated in the places where a restraint system is provided.</p>\r\n<p>A number of persons are exempt:</p>\r\n<p>- A driver who drives backwards<br>- A taxi driver transporting a customer\r\n<br>- A postman while begging the post\r\n<br>- A qualified person if the contract justifies it\r\n<br>- Anyone for medical reasons with a certificate from the Minister responsible (no pregnant women)</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When can the front fog lights be lit?",
+      "image": "images/oefenvragen/Techniek-image138.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "When fog reduces visibility to 100 meters.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Always between the fall of the evening and the dawn of the day.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Always, out of town.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The rear fog lamp shall be lit when visibility by snow or fog is less than about 100 metres and always in the event of strong rain. Under the same conditions, the front fog lights may be lit.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does E10 mean?",
+      "image": "images/oefenvragen/Tanken.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Up to 10% bioethanol",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Code for approved additives",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "File to -10°c",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The 95 E10 is a gasoline. It contains up to 10% bioethanol.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "At 90 km/h the stop distance is",
+      "image": "images/oefenvragen/Techniek-image107.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "45 meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "65 meters.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "85 meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The stopping distance is the length of the vehicle between the detection of the danger and the stopping of the vehicle. So the response distance + brake distance.</p>\r\n<p>The table below can help you with this.\r\n  </p>\r\n<p>Speed: Distance\r\n  </p>\r\n<p>50 km/h: ± 25 m\r\n  </p>\r\n<p>70 km/h: ± 45 m\r\n  </p>\r\n<p>90 km/h: ±70 m</p>\r\n<p>120 km/h: ±110 m</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Applying a mirror cover",
+      "image": "images/oefenvragen/gevaar-image25.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is prohibited.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is allowed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "if the mirror glass is not covered.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The driver shall adjust the rear-view mirrors in such a way as to allow him to monitor from his seat the rear and left of him and to observe, inter alia, another vehicle which has begun to catch up on the left.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The wearing of a seat belt is not mandatory for",
+      "image": "images/oefenvragen/Techniek-image157.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a taxi driver transporting a customer.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a pregnant woman.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Someone who recently had surgery.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>All occupants shall be correctly secured in the vehicle and shall only be seated in the places where a restraint system is provided.</p>\r\n<p>A number of persons are exempt:</p>\r\n<p>- A driver who drives backwards\r\n<br>- A taxi driver transporting a customer\r\n<br>- A postman while begging the post\r\n<br>- A qualified person if the contract justifies it\r\n<br>- Anyone for medical reasons with a certificate from the Minister responsible (no pregnant women)</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is the main cause of aquaplaning?",
+      "image": "images/oefenvragen/Techniek-image28_170513_190651.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "High speed.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Tracking.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Too low tire pressure.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Aquaplaning creates a thin layer of water between the tyre and the road surface, making the vehicle temporarily uncontrolled.</p>\r\n<p>Aquaplaning is faster at a lot of water, high speed and low profile depth. By driving slower you can prevent aquaplaning.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "After switching, I place my foot",
+      "image": "images/oefenvragen/Techniek-image29.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "on the clutch pedal.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "for the clutch pedal.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "next to the clutch pedal.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>After switching, place your foot on the footrest to the left of the clutch pedal. Here the foot rests in an optimal position and it is close if you should operate the clutch.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What do you have to do in these circumstances?",
+      "image": "images/oefenvragen/Techniek-image29_170528_130804.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Disable the ABS.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Put the sun visor down.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The dipped-beam headlamps ignite.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The passing lights must be used between the nightfall and the dawn of the day or when the visibility becomes less than about 200 meters.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You just started the engine. Can you leave?",
+      "image": "images/oefenvragen/Techniek-image64.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, the engine hasn't warmed up yet.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, the brakes are broken.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, someone's not wearing their seat belt yet.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The red light . . . . . . . . . . . . indicates that the parking brake or hand brake is still on. The other red patch indicates that someone is not wearing a seat belt.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "If the side mirror is set correctly, you can turn off the blind angle.",
+      "image": "images/oefenvragen/Techniek-image2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You can adjust the mirrors so that the blind spot is as small as possible, but a blind spot will always be there.</p>\r\n<p>Many accidents are due to poor viewing techniques.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Black smoke indicates",
+      "image": "images/oefenvragen/Techniek-image55.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "leaking coolant.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a problem with the air supply.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "combustion of oil.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Black smoke indicates a problem with the fuel system. This could be a problem with the air supply.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who is not obliged to wear a belt?",
+      "image": "images/oefenvragen/Techniek-image150.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Someone who drives backwards.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A pregnant woman.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A cab driver.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>All occupants shall be correctly secured in the vehicle and shall only be seated in the places where a restraint system is provided.</p>\r\n<p>A number of persons are exempt:\r\n  </p>\r\n<p>- A driver who drives backwards<br>- A taxi driver transporting a customer<br>- A postman while begging the post<br>- A qualified person if the contract justifies it<br>- Anyone for medical reasons with a certificate from the Minister responsible (no pregnant women)</p>",
+    "givenAnswer": ""
+  }
+]

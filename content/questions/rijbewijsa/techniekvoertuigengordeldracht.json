@@ -1,0 +1,1722 @@
+[
+  {
+    "questionArray": {
+      "question": "Which brake should you use on cobbles?",
+      "image": "images/oefenvragen/AAM149.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The front brake.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The rear brake.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Cassettes are bumpy, allowing the wheels to block faster when you brake.\r\n  </p>\r\n<p>For the stability of your vehicle, use the rear brake.\r\n  </p>\r\n<p>A slipping rear wheel is much better to control than a slipping front wheel.\r\n</p><p></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The four direction indicators may be used simultaneously",
+      "image": "images/oefenvragen/Techniek-image145.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "during traffic.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "in the event of imminent danger of an accident.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "parking in double traffic.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "when unloading goods.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The four direction indicators shall only be used in the event of an imminent danger of accident to alert other road users and to signal a defective vehicle. A school bus may also use the 4 direction indicators to warn children that they can get on or off.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What do you do when you feel the tyres are out of grip on the road?",
+      "image": "images/oefenvragen/Techniek-image89.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You send short to the left and right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're letting go of the gas.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're going to brake.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>As soon as the brakes are no longer applied, the wheels will regain their grip on the road surface. As soon as the Audi A6 has a grip again you can brake and or adjust.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How important is the recommended tyre pressure?",
+      "image": "images/oefenvragen/AAM02.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to follow it as closely as possible.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "This is just an indication.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Too low voltage gives faster wear, worse steering behaviour and greater risk of a flat tyre.</p>\r\n<p>A too high tyre pressure gives less grip on the road surface.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "With age, the tires of a motorcycle become",
+      "image": "images/oefenvragen/AAM33.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Harder.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Lower.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>For tyres older than 10 years you have a chance that the tyre has become hard and can therefore have less grip on the road surface.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The tyre pressure is best checked",
+      "image": "images/oefenvragen/AAM29.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "cold, before you drove.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "warm, after an hour's drive.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The tyre pressure depends on the temperature. Hot air is shutting down. Therefore measure the tyre pressure in cold condition.\r\n</p>\r\n<p> At a distance of less than 5 km the tyres are still sufficiently cold.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're going downhill. What are you doing?",
+      "image": "images/oefenvragen/Verkeersborden-image6.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're driving in a lower gear.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You drive in neutral and let your balls run.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You push the clutch in and keep braking.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If you fall steeply, you should slow down on the engine by taking a lower gear, so you avoid damage to the brakes. Long-term braking can lead to overheating and reduced braking performance.\r\n</p>\r\n<p> If you need to brake, do not do this all the time. It is better to brake pumping already so the brakes can cool down. Brakes in neutral or with pressed coupling can lead to very dangerous situations as the wheels run independently of the engine.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Should a 16-year-old passenger wear a helmet?",
+      "image": "images/oefenvragen/AAM50.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Motorcyclists and passengers of engines of more than 50 cc must wear a motorcycle helmet, in combination with full equipment (gloves, jacket and long trousers, high shoes or boots). On the moped or scooter only a helmet is required.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What are the consequences of too low tyre pressure?",
+      "image": "images/oefenvragen/AAM188.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The tyres have more grip on the road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The tyres have less friction on the road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The tires will wear out faster.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If the tyre pressure is too low, the vehicle will consume more fuel and the tyre will wear out faster.\r\n</p>\r\n<p> If the tyre pressure is extremely low, the tyre will heat through the large contact surface. This could lead to a flat tire.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How is the braking force distributed?",
+      "image": "images/oefenvragen/AAM13.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 per cent front wheel",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "33% front wheel . . . . 67% rear wheel",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "67% front wheel . . . 33% rear wheel",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Under normal conditions, you use both brakes. First use the front brake, then the rear brake and last, squeeze the clutch lever.</p>\r\n<p>The faster it is driven, the harder it is braked. The front suspension will be pressed more, increasing the pressure on the front wheel and reducing the rear wheel. The more pressure on the front wheel, the more grip the tyre has on the road surface, the more powerful it can be braked with the front brake.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What do you do when the motorcycle slips with ABS during an emergency stop?",
+      "image": "images/oefenvragen/AAM163.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Keep your brakes down.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Release the front brake and pump further brakes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If the engine slips without ABS during an emergency stop, release the front brake to relieve the front wheel and keep braking.<br></p>\r\n<p>If the motorbike slips with ABS during an emergency stop, continue to brake hard when the ABS system starts operating.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is the function of motor oil?",
+      "image": "images/oefenvragen/Techniek-image49.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Cool.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Cooling and cleaning.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Cooling, cleaning and lubricating.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The oil lubricates and cleans the engine, drains the heat, seals the piston springs and dampens the engine noise.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When will the rear wheel block the fastest?",
+      "image": "images/oefenvragen/AAM154.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No passenger.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "With passenger.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "That doesn't make any difference.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>With passenger there is more pressure on the rear axle and the brake has to be squeezed harder to block the wheel.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is retro-reflective material required in the motorcycle clothes?",
+      "image": "images/oefenvragen/AAM79.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When on motorways and motorways the driver of a breakdown vehicle or after an accident ends up in a place where he is not allowed to stop or park, he shall wear a retro-reflective safety vest as soon as he leaves his vehicle.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Should a passenger wear gloves?",
+      "image": "images/oefenvragen/AAM78.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Motorcyclists and passengers of engines of more than 50 cc must wear a motorcycle helmet, in combination with full equipment (gloves, jacket and long trousers, high shoes or boots). On the moped or scooter only a helmet is required.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What do you do when you approach a right turn?",
+      "image": "images/oefenvragen/image136.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Slow down.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Disconnect.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Drive to the right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Motorcyclists can't afford to slow down too much while tilting the bend. For the motorcyclist it is comfortable to speed up when leaving the bend.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When do you use the emergency stop switch?",
+      "image": "images/oefenvragen/AAM169.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "To make an emergency stop.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "To disable the engine in an accident.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>With the emergency stop switch, you can switch off the ignition.</p>\r\n<p>Use this in case of an accident, because this will keep the lights working.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is maximum noise production imposed on motor vehicles?",
+      "image": "images/oefenvragen/AAM58.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Each vehicle has a maximum sound production. This means that a particular vehicle may not produce more noise than is legally established.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive with tires that have been re-cut?",
+      "image": "images/oefenvragen/AAM02.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, front and back.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, just in the back.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A car tire must not be re-sliced. If you cut a car tire again, you weaken the structure of the tyre and increase the risk of a hit tyre.\r\n</p>\r\n<p> The cutting of tyres to achieve a greater profile depth is done in racing and in truck tyres. On these tapes you will find the text \"Regrovable\" .</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When will the ABS not always work optimally?",
+      "image": "images/oefenvragen/A-AM-16.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "In fog.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "On a loose surface.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "On a dry road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>ABS is an anti-lock system that prevents wheel blocking when braking force is applied. The main advantage is that the vehicle remains controllable during such a powerful brake. In some cases it can provide a shorter braking path, on smooth and wet surfaces it usually provides a longer braking path.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is the sitting position good when taking the turn?",
+      "image": "images/oefenvragen/AAM177.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sitting position is important. You have to be able to feel what's happening under you.</p>\r\n<p>-Put your feet against the frame\r\n  </p>\r\n<p>-Knees in contact with the tank\r\n  </p>\r\n<p>-Send hold with all fingers (but do not squeeze to death)\r\n  </p>\r\n<p>- Keep your arms and wrists supple, not stretched.\r\n  </p>\r\n<p>-Check in the corner\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Winter tyres are recommended at temperatures below",
+      "image": "images/oefenvragen/AAM33.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "7°C.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "0°C.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "-5°C.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Unlike summer tyres, winter tyres retain their flexibility at temperatures below 7°C.</p>\r\n<p> Winter tyres wear faster in summer.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which light should you use resistantly?",
+      "image": "images/oefenvragen/AAM12.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The passing lights.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The main power lines.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The stand.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The passing beam and the red rear light of the two-wheeled mopeds and of the motorcycles shall be used in a secure manner.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "ABS prevents the wheels from blocking. This means there's less chance",
+      "image": "images/oefenvragen/AAM85.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "To slip.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "On a flat tire.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "to tyre wear.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "on aquaplaning.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>ABS is an anti-lock system that prevents wheel blocking when braking force is applied. The main advantage is that the vehicle remains controllable during such a powerful brake. In some cases it can provide a shorter braking path, on smooth and wet surfaces it usually provides a longer braking path.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Your response time is one second. How many meters do you take at a speed of 70 km/h?",
+      "image": "images/oefenvragen/Techniek-image111.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "About 20 feet.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "About 19 meters.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "About 40 feet.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>70 km/h: 3.6 = 19.44 m/s</p>\r\n<p>In this case, calculate a brake distance of about 24 meters. Then the complete stop distance is about 43 meters!\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Do you have to wear a fluo hoist when you're riding a motorcycle?",
+      "image": "images/oefenvragen/AAM181.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, always.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if visibility is less than 200 meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When on motorways and motorways the driver of a breakdown vehicle or after an accident ends up in a place where he is not allowed to stop or park, he shall wear a retro-reflective safety vest as soon as he leaves his vehicle.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How much voltage does the battery deliver?",
+      "image": "images/oefenvragen/AAM013.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "6V",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "12V",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "24V",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Contemporary vehicles all use a 12 volt battery, with old engines the battery can deliver 6 volts.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "It's starting to snow. The tyre pressure shall be:",
+      "image": "images/oefenvragen/AAM81.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "If you are not sure, you will be able to reduce your dose.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "remain unchanged.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Increased.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The tyre pressure depends on the temperature, so the voltage adjusts automatically. So you leave the tire pressure unchanged.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive jeans?",
+      "image": "images/oefenvragen/AAM147.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Motorcyclists and passengers of engines of more than 50 cc must wear a motorcycle helmet, in combination with full equipment (gloves, jacket and long trousers, high shoes or boots). On the moped or scooter only a helmet is required.</p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "It froze and the track is smooth.",
+      "image": "images/oefenvragen/Techniek-image72_170516_102108.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Then you increase the tire pressure.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You lower the tire pressure.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Then you leave the tire pressure unchanged.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The tyre pressure depends on the temperature, so the voltage adjusts automatically. So you leave the tire pressure unchanged.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When do you check the brakes?",
+      "image": "images/oefenvragen/AAM38.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "For every ride.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Monthly.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "During the planned maintenance periods.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Check the BRAVOK before each departure<br></p>\r\n<p>B: Tyres and fuel\r\n  </p>\r\n<p>R: Brakes:\r\n  </p>\r\n<p>A: Battery\r\n  </p>\r\n<p>V: lighting and suspension\r\n  </p>\r\n<p>O: Oil K: Chain and Cooling</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How do you slow down on a wet road?",
+      "image": "images/oefenvragen/Techniek-image88.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Pumping brakes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Build-up brakes.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Hard brakes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>On a slippery road, there is a good chance that the front wheel will be blocked and therefore slipped. Therefore use the rear brake.</p>\r\n<p>A slipping rear wheel is much better to control than a slipping front wheel.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is the main cause of aquaplaning?",
+      "image": "images/oefenvragen/Techniek-image28_170513_190651.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "High speed.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Tracking.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Too low tire pressure.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Aquaplaning creates a thin layer of water between the tyre and the road surface, making the vehicle temporarily uncontrolled.</p>\r\n<p>Aquaplaning is faster at a lot of water, high speed and low profile depth. By driving slower you can prevent aquaplaning.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How wide can you load a motorcycle?",
+      "image": "images/oefenvragen/AAM172.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No wider than the vehicle.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A maximum of 1,25 meters.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Maximum two meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The width of a loaded motorcycle, without a sidecar or its trailer, measured with all the projections included, shall not exceed 1.25 metres.</p>\r\n<p>The width of a loaded motorcycle with side-car shall not exceed 0,30 m above the width of the unladen vehicle.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which brake causes the biggest deceleration?",
+      "image": "images/oefenvragen/AAM38.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The front brake.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The rear brake.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Under normal conditions, you use both brakes. First use the front brake, then the rear brake and last, squeeze the clutch lever.</p>\r\n<p>The faster it is driven, the harder it is braked. The front suspension will be pressed more, increasing the pressure on the front wheel and reducing the rear wheel. The more pressure on the front wheel, the more grip the tyre has on the road surface, the more powerful it can be braked with the front brake.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What measures do you have to take every time you leave?",
+      "image": "images/oefenvragen/AAM10.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Smear the chain.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Check the brake fluid level.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Adjust the lights.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Before each ride there are a number of checkpoints:</p>\r\n<p>Mr Bravak</p>\r\n<p>B: Tyres and fuel<br>R: braking<br>A: Battery<br>V: lighting and suspension<br>O: oil<br>K: chain and cooling</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Are you obliged to use the direction indicators in a mandatory direction?",
+      "image": "images/oefenvragen/Techniek-image37_170528_131635.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The driver making a change of direction shall indicate his intention in sufficient time by means of the direction indicator when the vehicle is fitted with it or, if not, by means of a sign with the arm.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The tyre characteristics are 180/55ZR17. What does the  modify to \"\"17\"?",
+      "image": "images/oefenvragen/AAM38.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Width / Height ratio",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Rim diameter",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Speed index",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Examples include: 180/55ZR17 (73W)</p>\r\n<p>180 = width in mm\r\n  </p>\r\n<p>55 = % of the width that the tyre is high (i.e. 0,55 x 180 = 99mm)\r\n  </p>\r\n<p>Z = speed over 240km/h\r\n  </p>\r\n<p>R = tyre construction (R = radial tyre)\r\n  </p>\r\n<p>17 = diameter of the rim for which the tyre is made in inches\r\n  </p>\r\n<p>73 = load index (see table below)\r\n  </p>\r\n<p>W = speed index chosen by supplier according to advice ETRO\r\n  </p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How much can the play of the chinband be?",
+      "image": "images/oefenvragen/A-AM-18.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "0.5 cm",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "2 cm",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "5 cm",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>2cm is just enough clearance to be safe and comfortable to drive.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When making an emergency stop with a vehicle equipped with ABS",
+      "image": "images/oefenvragen/AAM86.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to brake pumping.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Slow down.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Brake you immediately to maximum.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>ABS is an anti-lock system that prevents wheel blocking when braking force is applied. The ABS system will take over the .pumping runner from you when you push the brake pedal to the maximum.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is aquaplaning?",
+      "image": "images/oefenvragen/Techniek-image87.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The tires cannot drain the water in time.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The wipers cannot drain the water.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The view is limited by splashing water.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Aquaplaning creates a thin layer of water between the tyre and the road surface, making the vehicle temporarily uncontrolled. The smaller the tread depth of the tyres, the greater the risk of aquaplaning.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What's the response time?",
+      "image": "images/oefenvragen/Techniek-image103.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The time between detecting the danger and pressing the brake pedal.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The time between noticing the danger and stopping of the feedui",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The time between pressing the brake pedal and stopping the feed",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The reaction time is the time between seeing the danger and the moment you react. The reaction time depends on: fatigue, influence of alcohol, distraction,...</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who needs to wear a helmet?",
+      "image": "images/oefenvragen/AAM50.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Just the driver.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Just the passenger.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Both passenger and driver.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Motorcyclists and passengers of engines of more than 50 cc must wear a motorcycle helmet, in combination with full equipment (gloves, jacket and long trousers, high shoes or boots). On the moped or scooter only a helmet is required.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The minimum profile depth of the main grooves of an engine tyre is",
+      "image": "images/oefenvragen/AAM011.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "1 mm.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "1.2 mm.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "1.6 mm.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "3 mm.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The tread depth of the main grooves of a tyre shall be at least 1,6 mm.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The use of the 4 directional indicators is permitted in",
+      "image": "images/oefenvragen/AAM79.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Catching up on the right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "parking on the sidewalk.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "approaching a traffic jam on the motorway.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The 4 direction indicators shall only be used in the event of an imminent accident to alert other road users and to indicate a defective vehicle.\r\n</p>\r\n<p> A school bus may also use the 4 direction indicators to warn children that they can get on or off.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive with re-sliced tires?",
+      "image": "images/oefenvragen/AAM33.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, but only in the back.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes, but only once.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>An engine tyre must not be re-sliced. If you cut the band again you weaken the structure of the band and increase the risk of a flat tire.\r\n</p>\r\n<p> The cutting of tyres to achieve a greater profile depth is done in racing and in truck tyres. On these tapes you will find the text \"Regrovable\" .</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The characteristics of the tyre are 120/70 ZR 17. What does the \"O'120' mean?",
+      "image": "images/oefenvragen/AAM186.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Rim diameter",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Bandwidth",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Speed index",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Examples include: 180/55ZR17 (73W)</p>\r\n<p>180 = width in mm\r\n  </p>\r\n<p>55 = % of the width that the tyre is high (i.e. 0,55 x 180 = 99mm)\r\n  </p>\r\n<p>Z = speed over 240km/h\r\n  </p>\r\n<p>R = tyre construction (R = radial tyre)\r\n  </p>\r\n<p>17 = diameter of the rim for which the tyre is made in inches\r\n  </p>\r\n<p>73 = load index (see table below)\r\n  </p>\r\n<p>W = speed index chosen by supplier according to advice ETRO\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How deep should the main grooves of my tires be at least everywhere?",
+      "image": "images/oefenvragen/AAM33.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "0,6 mm",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "1 mm",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "1.6 mm",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The tread depth of the main grooves of a tyre shall be at least 1,6 mm.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "If your vehicle is equipped with an ABS brake system, your braking distance becomes wet",
+      "image": "images/oefenvragen/Techniek-image97.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A little shorter than on dry road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "equal to that on dry ground.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "slightly longer than on dry road.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>ABS is an anti-lock system that prevents wheel blocking when braking force is applied. The main advantage is that the vehicle remains controllable during such a powerful brake. In some cases it can provide a shorter braking path, on smooth and wet surfaces it usually provides a longer braking path.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Black smoke indicates",
+      "image": "images/oefenvragen/Techniek-image55.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "leaking coolant.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a problem with the air supply.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "combustion of oil.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Black smoke indicates a problem with the fuel system. This could be a problem with the air supply.</p>",
+    "givenAnswer": ""
+  }
+]

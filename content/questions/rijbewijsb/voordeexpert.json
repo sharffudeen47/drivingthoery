@@ -1,0 +1,1770 @@
+[
+  {
+    "questionArray": {
+      "question": "Do you need insurance to drive a speed pedal?",
+      "image": "images/oefenvragen/Snelheid-image51_170511_085402.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A bike with stair support up to 25 km/h does not need insurance. A bike in which the engine can also work autonomously (speed pedelec).</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Your driver's license was revoked for reasons of traffic-insecure behaviour. Can you continue riding the bike?",
+      "image": "images/oefenvragen/Expert-image15.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When the king's prosecutor immediately withdraws the licence for reasons of traffic insecure behaviour, you may still drive vehicles that do not require a driving licence.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does the W designation on this band mean?",
+      "image": "images/oefenvragen/Expert-image68.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "It's a winter tire.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A speed index.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A load index.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>There is a lot to read on a car tire, like the tyre size, but also the load capacity and the production date.\r\n  \r\n</p>\r\n<p>As an example we take a band in the size 205/45 R16 83Y Herein is:\r\n  \r\n</p>\r\n<p>205: The width of the tyre in mm.\r\n<br>  \r\n45: The height/width ratio of the tyre, in this case is 45%. The height is measured from the rim edge to the tread.\r\n<br>  \r\nR: Abbreviation of radial band or D of diagonal band.\r\n<br>  \r\n16: External diameter of the rim, expressed in inches. 1 inch is 2.54 cm.\r\n<br>  \r\n83: The load index. This shows the load capacity of a tyre (in kg). 83 corresponds to a load capacity of 487 kg.\r\n<br>  \r\nY: Speed index. This indicates the maximum speed of a tyre. H stands for 300 km/h. </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does the number 83 indicate?",
+      "image": "images/oefenvragen/Expert-image69.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The loading index.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Maximum permitted speed in miles/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The height of the tyre in mm.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>There is a lot to read on a car tire, like the tyre size, but also the load capacity and the production date.\r\n  \r\n</p>\r\n<p>As an example we take a band in the size 205/45 R16 83Y Herein is:\r\n  \r\n</p>\r\n<p>205: The width of the tyre in mm.<br>\r\n45: The height/width ratio of the tyre, in this case is 45%. The height is measured from the rim edge to the tread.\r\n<br>  \r\nR: Abbreviation of radial band or D of diagonal band.\r\n<br>  \r\n16: External diameter of the rim, expressed in inches. 1 inch is 2.54 cm.\r\n<br>  \r\n83: The load index. This shows the load capacity of a tyre (in kg). 83 corresponds to a load capacity of 487 kg.\r\n<br>  \r\nY: Speed index. This indicates the maximum speed of a tyre. Y stands for 300 km/h. </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does the 17 designation on this tape mean?",
+      "image": "images/oefenvragen/Expert-image68.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The speed index.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The outer diameter of the tyre.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The loading index.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>There is a lot to read on a car tire, like the tyre size, but also the load capacity and the production date.\r\n  \r\n</p><p>As an example we take a band in the size 205/45 R16 83Y Herein is:\r\n  \r\n<p>205: The width of the tyre in mm.\r\n<br>  \r\n45: The height/width ratio of the tyre, in this case is 45%. The height is measured from the rim edge to the tread.\r\n<br>  \r\nR: Abbreviation of radial band or D of diagonal band.\r\n<br>  \r\n16: External diameter of the rim, expressed in inches. 1 inch is 2.54 cm.\r\n<br>  \r\n83: The load index. This shows the load capacity of a tyre (in kg). 83 corresponds to a load capacity of 487 kg.\r\n<br>  \r\nY: Speed index. This indicates the maximum speed of a tyre. H stands for 300 km/h. </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How is the end of a cycling race marked?",
+      "image": "images/oefenvragen/Expert-image55.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "By a vehicle with a red flag.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "By a vehicle with a green flag.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "By a vehicle with a blue flag.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p></p><p>When approaching a group of riders participating in a cycling race, each driver must immediately egress and stop.\r\n  \r\n<p>This race will be announced by the opening car with the red flag. The end of the game is marked by the green flag closing car.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does the 60 mark on this tape mean?",
+      "image": "images/oefenvragen/Expert-image67.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The circumference of the belt in cm.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The width of the tyre in mm.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The height width ratio of the tyre.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>There is a lot to read on a car tire, like the tyre size, but also the load capacity and the production date.\r\n  \r\n</p><p>As an example we take a band in the size 205/45 R16 83Y Herein is:\r\n  \r\n<p>205: The width of the tyre in mm.\r\n<br>  \r\n45: The height/width ratio of the tyre, in this case is 45%. The height is measured from the rim edge to the tread.\r\n<br>  \r\nR: Abbreviation of radial band or D of diagonal band.\r\n<br>  \r\n16: External diameter of the rim, expressed in inches. 1 inch is 2.54 cm.\r\n<br>  \r\n83: The load index. This shows the load capacity of a tyre (in kg). 83 corresponds to a load capacity of 487 kg.\r\n<br>  \r\nY: Speed index. This indicates the maximum speed of a tyre. H stands for 300 km/h. </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does the road sign that says 50 meters?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image43_170721_215948.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Forbidden access for vehicles over 50 metres.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to keep 50 meters away from traffic.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "This sign is not in our traffic regulations.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This sign is not in our traffic regulations. You might run into this road sign abroad. Then this sign indicates that vehicles have to keep a distance of 50 meters. </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Parking on the 24th day of the month is allowed on the side with",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image16_170916_203627.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Odd house number.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A little house number.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The semi-monthly rotating parking is effective on all lanes of a built-up area when the sign is placed above the signs indicating the beginning of this built-up area.</p>\r\n<p>Parking on the lane is then only allowed from the 1st to the 15th of the month, along the side of the buildings with unpared numbers and, from the 16th to the end of the month, along the side of the buildings with pairs of numbers.\r\n  </p>\r\n<p>Changing side of the lane must be done on the last day of each period between 19h. 30 and 20h.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How fast can this vehicle go?",
+      "image": "images/oefenvragen/Expert-image59.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "25 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "45 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This moped has a license plate that starts with S-A, from which you can conclude that this is a moped class A.\r\n  \r\n</p>\r\n<p>A moped class A may not drive more than 25 km/h.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You can drive up to 30 km/h",
+      "image": "images/oefenvragen/Snelheid-image17_170916_203827.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "And with the next intersection.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the end of the settlement.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign indicating 30 km per hour, placed above the sign indicating the built-up area, applies to all public roads within the built-up area.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who can't drive this playground?",
+      "image": "images/oefenvragen/Expert-image73.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Residents.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Visitors.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Garage holders.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "All above road users may come here.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Only drivers of motor vehicles, who live in the street or whose garage is located in that street, priority vehicles, vehicles holding a licence and cyclists have access to play streets. </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Inner built-up area",
+      "image": "images/oefenvragen/Verkeersborden-image85.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "It's illegal to catch up.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a danger triangle shall be placed at 30 metres or less in case of unlucky operation.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "parking is prohibited on the verges.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Within the built-up area, where the distance of 30 metres cannot be observed, the danger triangle may be placed at a smaller distance and possibly on the vehicle.</p>\r\n<p>Within the built-up area there is still and parking is only prohibited on the elevated banks.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does DOT . . . . . . . . . . . . . . . . .",
+      "image": "images/oefenvragen/Expert-image71.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Manufacturer's code.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Production date of the band.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The maximum permissible tyre pressure.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The DOT (Department of Transportation) number of the band indicates the production date. It consists of 4 digits indicating the week and year of production.\r\n  \r\n</p>\r\n<p>Example:<strong>DOT B94W HWNX 2516</strong></p>\r\n<p><strong>B9</strong>: Band manufacturer code.\r\n  \r\n</p>\r\n<p><strong>4W</strong>: Manufacturer's dimension code.\r\n  \r\n</p>\r\n<p><strong>HWNX</strong>: Manufacturer's specific (optional) code.\r\n  \r\n</p>\r\n<p><strong>2516</strong>: Production date of the band. In this case the band was produced in the 25th week of 2016\r\n  \r\n</p>\r\n<p>An automotive belt is made of different rubber components that are naturally subject to ageing. Not only by using the tyre, therefore, wear occurs. Tyres older than 10 years should be replaced anyway, even though they look good on the outside.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which road sign is this the back?",
+      "image": "images/oefenvragen/Expert-image80.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/B21.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/F103.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/E9b.png",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/F4b.png",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The back of road signs relate to standing and parking always have an orange color.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Inner built-up area",
+      "image": "images/oefenvragen/Verkeersborden-image86_170528_150045.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can horn to warn when you catch up.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "It is forbidden to gallop a horse.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "parking on the lane is prohibited.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Within the built-up area it is prohibited to gallop the stretched or the driven animals. Claxing to warn when catching up is only allowed outside the built-up area.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which road sign is aimed at the opposite cars at the yellow frame?",
+      "image": "images/oefenvragen/Verkeersborden-image205.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/C1.png",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/E1.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/C35.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/D1.png",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The danger sign (the triangle with the arrow pointing upwards and downwards) on the right side of the street indicates that the traffic is allowed again to drive in both directions, after a section of the lane with one-way traffic.</p>\r\n<p>So you're in a one-way street right now. Across the street there will therefore be a sign indicating a forbidden direction of travel.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How many meters does a follow-up car have to follow a group of cyclists?",
+      "image": "images/oefenvragen/Expert-image64.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 metres",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 meters",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>They must be preceded and followed, at a distance of about 30 metres, by an accompanying car.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is this license plate regulated?",
+      "image": "images/oefenvragen/Rijbewijs-image19.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The reproduction number plate should consist of an aluminium background or an acrylic plate, so no other material such as a sticker, cardboard, ...</p>\r\n<p>It consists of 2 different sizes, the rectangular (52 cm by 11 cm) and the square (34 cm by 21 cm).\r\n  </p>\r\n<p>The front shall also be retro-reflective and shall have a colourless identification sign of the film manufacturer as well as the entry \"R'-KB 20/07/2001.\r\n  </p>\r\n<p>Please also note that the reproduction number plate must be attached either in the middle of the front or to the left of the front - so placing behind the windscreen is not allowed.\r\n  </p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How fast can you drive after the first intersection?",
+      "image": "images/oefenvragen/Snelheid-image17_170916_203827.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "70 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign indicating 30 km per hour, placed above the sign indicating the built-up area, applies to all public roads within the built-up area.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Should a moped (max 45 km/h) have a front plate?",
+      "image": "images/oefenvragen/Expert-image61.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes, if registered after 1 October 2016.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p></p><p>A moped shall be equipped with a number plate (starting with S-U) in the rear, in the front.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Where is the cyclist in the blind corner of the car?",
+      "image": "",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Expert-image31.jpeg",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Expert-image32.jpeg",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/Expert-image33.jpeg",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Through the right mirror, the driver has a view of what is at the rear right of the vehicle and a difficult to see if it is near the vehicle.</p>\r\n<p>In a low car with rear window the driver can get a view of this piece of blind corner by looking in the right side window of the back seat.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How is the start of a cycling race marked?",
+      "image": "images/oefenvragen/Expert-image55.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "By a vehicle with a red flag.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "By a vehicle with a green flag.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "By a vehicle with a blue flag.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p></p><p>When approaching a group of riders participating in a cycling race, each driver must immediately egress and stop.\r\n  \r\n<p>This race will be announced by the opening car with the red flag. The end of the game is marked by the green flag closing car.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The bike path split at the beginning of the settlement",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image25.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is an exit for mopeds class B.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is an error of the road manager.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is a speed inhibitor.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Where speed is limited to 50 km/h or less, drivers of two-wheel mopeds class B and speed pedelecs may follow the cycle path or lane. When a higher speed limit applies, bi-wheeled mopeds Class B and speed pedals shall follow the cycle path.<br></p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Outside built-up area",
+      "image": "images/oefenvragen/Verkeersborden-image87_170528_150325.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can only park on an elevated berm.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can drive 90 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can horn to warn when you catch up.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Outside the built-up area it is allowed to park on all side trees.</p>\r\n<p>Claxing to warn when catching up is only allowed outside the built-up area.\r\n  </p>\r\n<p>Since 1/1/2017, the maximum speed in Flanders is 70 km/h outside the built-up area.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is the maximum allowed speed of this 25 meter long carnival vehicle?",
+      "image": "images/oefenvragen/Expert-image58.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "25 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p></p><p>Towing of carnival vehicles shall not exceed 25 metres in length and shall not exceed 25 km/h. </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What's the maximum allowed speed when you're riding nail tires?",
+      "image": "images/oefenvragen/Expert-image64_170721_223931.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "40 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "60 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "80 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p></p><p>The nail straps may be used from 1 November to 31 March.\r\n  \r\n<p>Without prejudice to provisions imposing lower speed limits, the speed of vehicles equipped with nail tyres shall be limited:\r\n  \r\n<p><b>1°</b>up to 90 km per hour on motorways and public roads divided into four or more lanes, of which at least two are intended for each direction of travel;\r\n  \r\n<p><b>2°</b>up to 60 km per hour on the other public roads.\r\n  \r\n<p>A speed plate indicating \" 60 km\" shall be placed in a visible position at the rear of the vehicles equipped with nail tyres.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is it allowed to use nail tapes?",
+      "image": "images/oefenvragen/Expert-image64_170721_223931.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, but only in snow and freezing.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes, between November 1st and March 31st.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p></p><p>The nail straps may be used from 1 November to 31 March.\r\n  \r\n<p>Without prejudice to provisions imposing lower speed limits, the speed of vehicles equipped with nail tyres shall be limited:\r\n  \r\n<p><b>1°</b>up to 90 km per hour on motorways and public roads divided into four or more lanes, of which at least two are intended for each direction of travel;\r\n  \r\n<p><b>2°</b>up to 60 km per hour on the other public roads.\r\n  \r\n<p>\r\n  A speed plate indicating \" 60 km\" shall be placed in a visible position at the rear of the vehicles equipped with nail tyres.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What are these blue reflectors for?",
+      "image": "images/oefenvragen/Expert-image77.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The aim is to prevent accidents involving animals.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Indicates the right side of the lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Indicates that this road is a cycling route.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The lights of a car are distributed in the environment by this reflector (wild mirror). The intention is to scare animals so they won't cross the road. If no vehicles pass, the animals are not frightened and can still cross.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Parking on the 12th day of the month is allowed on the side with",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image16_170916_203627.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Odd house number.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A little house number.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The semi-monthly rotating parking is effective on all lanes of a built-up area when the sign is placed above the signs indicating the beginning of this built-up area.</p>\r\n<p>Parking on the lane is then only allowed from the 1st to the 15th of the month, along the side of the buildings with unpared numbers and, from the 16th to the end of the month, along the side of the buildings with pairs of numbers.\r\n  </p>\r\n<p>Changing side of the lane must be done on the last day of each period between 19h. 30 and 20h.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What route does the yellow sign indicate?",
+      "image": "images/oefenvragen/Verkeersborden-image211.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A parking route.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A diversion route for vehicles with harmful substances.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A disaster route.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>In emergency situations, the motorway could be closed down, for example following a major road accident.</p>\r\n<p>A route of calamity, a kind of diversion, will then be proposed on the motorway. \r\n  </p>\r\n<p>These are indicated by a letter and form a certain route, not a destination.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who doesn't have access to a pedestrian zone?",
+      "image": "images/oefenvragen/Expert-image74.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Residents.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Garage holders.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A bus from The Line.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Only pedestrians shall have access to pedestrians, as well as vehicles for monitoring, monitoring and maintenance of this zone and vehicles for disposing of garbage; priority vehicles; vehicles of regular common transport services; drivers of vehicles whose garage is located within those zones and is only accessible via that zone; miniature tourist tow; Tension vehicles (horse and cart) and bicycle taxis. </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this rectangular reflector mean at the back of a truck?",
+      "image": "images/oefenvragen/Rijbewijs-image23.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Tractor with trailer.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Heavy and long motor vehicle.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Nothing special.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This is a heavy and long motor vehicle that consists of two parts.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is the maximum allowed speed of this little tourist train?",
+      "image": "images/oefenvragen/Expert-image57.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "25 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Tourist miniature tows shall not exceed 25 metres in length and shall not exceed 25 km/h. </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this sign mean at the back of a vehicle?",
+      "image": "images/oefenvragen/Gevaarlijke-stoffen.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The maximum allowed speed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The number.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The identification of dangerous substances.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign indicates that this vehicle is intended to carry dangerous substances.</p>\r\n<p>The upper number is the hazard code number, the lower number indicates the substance identification number.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Index plates 'O' are for",
+      "image": "images/oefenvragen/Rijbewijs-image20.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Oldtimers.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "car rentals.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "temporary plates.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A number plate whose index starts with O is reserved for oldtimers.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does this rectangular reflector mean at the back of a truck?",
+      "image": "images/oefenvragen/Rijbewijs-image24.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Tractor with trailer.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Heavy and long motor vehicle.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Nothing special.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This is a heavy and long motor vehicle that is made up of one whole.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who can turn right at the intersection?",
+      "image": "images/oefenvragen/Expert-image62.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Nobody",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Everybody",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Vehicles with an MTM &lt; 7,5 tonnes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p></p><p>The blue underboard is above the prohibition board and therefore does not apply to this sign. A traffic sign that should hang above the +7.5T is believed to have disappeared.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What do these signs mean?",
+      "image": "images/oefenvragen/F1-E11.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Parking ban for vehicles with an MTM between 16 and 31 tonnes in the whole built-up area.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Half-monthly access restrictions in the urban area.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Half-monthly parking in the entire built-up area.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The semi-monthly parking is in place on all lanes of a built-up area, when above the signs indicating the beginning of this built-up area the sign as shown above.</p>\r\n<p>Parking on the lane is then only allowed from the 1st to the 15th of the month, along the side of the buildings with onpare house numbers and, from the 16th to the end of the month, along the side of the buildings with two house numbers.\r\n  </p>\r\n<p>Changing side of the lane should be done on the last day of each period between 7.30 p.m. and 8 p.m.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "A license plate starting with Q indicates that this vehicle",
+      "image": "images/oefenvragen/Rijbewijs-image22.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is a trailer.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is an old timer.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is a long vehicle.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The indices 1 or 2 of the above categories are replaced by the respective letters Q are reserved for trailers.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You have two radial tires and two diagonal tires. How should these be mounted?",
+      "image": "images/oefenvragen/Expert-image65.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Two radial tyres on the front axle and two diagonal tyres on the rear axle.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Two diagonal tyres on the front axle and two radial tyres on the rear axle.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Do not mix: or mount 4 diagonal tyres or 4 radial tyres.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p></p><p>Radial or diagonal has to do with the cord layers in the band (how a band is composed).\r\n  \r\n<p>Radial tyres are more mobile than diagonal tyres and are therefore best placed on the rear axle. With the front wheels you make most of the movements.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What's a green wave?",
+      "image": "images/oefenvragen/expert-image30.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Environmentally friendly cars are given priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The traffic gets several traffic lights green one after the other.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Boats are given priority to a movable bridge.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A green wave is a traffic-related term for a series of traffic lights which are tuned so that the traffic can continue at multiple traffic lights in succession without having to stop. The traffic lights cycle shall be adjusted for a smooth flow of traffic.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What type of road sign is here?",
+      "image": "images/oefenvragen/Expert-image78.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A commandment board.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "It's a prohibition board.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A sign relating to parking and standing still.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The back of road signs relate to standing and parking always have an orange color. </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Under what conditions can tyres be fitted with a speed index below the top speed of the car?",
+      "image": "images/oefenvragen/Expert-image65.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Never.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "If your car is equipped with a speed limitation device.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "When using winter tyres between 1 October and 30 April",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>With a speed index lower than the minimum required, this assembly shall be accepted from 1 October to 30 April, provided that the driver's field of vision has a clearly legible self-adhesive label indicating the maximum speed for the M+S tyres concerned. </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who doesn't have access to this public road?",
+      "image": "images/oefenvragen/F99.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Resident",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Visitors",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Agricultural vehicles",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p></p><p>Only road users listed on the road sign are allowed in this public road.\r\n  \r\n<p>However, these roads may also be followed by priority vehicles, vehicles for monitoring, monitoring and maintenance of these roads, residents and their suppliers and vehicles for the disposal of waste on the basis of a permit.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does the 215 mark on this tape mean?",
+      "image": "images/oefenvragen/Expert-image67.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The height of the tyre in mm.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The width of the tyre in mm.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The maximum allowed speed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>There is a lot to read on a car tire, like the tyre size, but also the load capacity and the production date.\r\n  \r\n</p><p>As an example we take a band in the size 205/45 R16 83Y Herein is:\r\n  \r\n<p>205: The width of the tyre in mm. <br>\r\n45: The height/width ratio of the tyre, in this case is 45%. The height is measured from the rim edge to the tread.\r\n<br>  \r\nR: Abbreviation of radial band or D of diagonal band.\r\n<br>  \r\n16: External diameter of the rim, expressed in inches. 1 inch is 2.54 cm.\r\n<br>  \r\n83: The load index. This shows the load capacity of a tyre (in kg). 83 corresponds to a load capacity of 487 kg.\r\n<br>  \r\nY: Speed index. This indicates the maximum speed of a tyre. H stands for 300 km/h. </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who gets to drive first?",
+      "image": "images/oefenvragen/Bewegingen-image44.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The black car",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The blue car",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>In principle, the person making a lane change should always give priority, because he is performing a manoeuvre.</p>\r\n<p>However, a judgment of the Court of Cassation ruled that in these circumstances the driver does not change the lane but maintains his position on the right side of the lane. So he's maintaining his priority.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "To where does the speed limit of 30 km/h apply?",
+      "image": "images/oefenvragen/F1-30.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Until the next intersection.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "In the entire built-up area.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If within a built-up area a traffic sign C43 indicates a different speed, the speed limit of 50 km/h is again applicable from the next intersection.</p>\r\n<p>When the sign is placed 30 km/h above the sign of the settlement, 30 km/h applies to all public roads within the settlement.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What do these signs mean?",
+      "image": "images/oefenvragen/Expert-image63.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Crossing points for pedestrians over 30 meters for 60 meters.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Crossing points for pedestrians over 60 meters for 30 meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No pedestrian access over 30 meters for 60 meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p></p><p>A danger sign is always placed at 150m from the danger, a smaller or larger distance is indicated approximately on a lower sign. In this case, that's 30 meters.\r\n  \r\n<p>The length of a dangerous part of the public road can be indicated by a bottom sign with the arrows. So, this is a warning about crossing over a distance of 60 meters.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "A group of riders consists of minimum",
+      "image": "images/oefenvragen/Expert-image72.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "3 riders.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Five riders.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Ten riders.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Equestrian riders who ride in a group of at least 10 may be accompanied by a group leader who will monitor the smooth course of the journey. </p>",
+    "givenAnswer": ""
+  }
+]

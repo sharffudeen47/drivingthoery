@@ -1,0 +1,358 @@
+[
+  {
+    "questionArray": {
+      "question": "Can you park the motorcycle on the bike path?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image15.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>No vehicle may park on a bicycle path.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you park a motorcycle here?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image93_170528_151156.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Parking only for motorcycles, passenger cars, double-use cars and minibuses.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What vehicles can park here?",
+      "image": "images/oefenvragen/E9i.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Motorcycles.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Motor vehicles.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Bombs and motorcycles.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Parking only for motorcycles.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What does the top traffic sign mean?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image43_170721_215948.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Banned access for freight traffic.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No access for vehicles with pollutants.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No access for vehicles with flammable or explosive substances.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Banned access for vehicles carrying dangerous goods.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Banned access for drivers of vehicles transporting the dangerous goods determined by the Ministers responsible for the transport of dangerous goods. </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can a motorcycle stand in this parking lot?",
+      "image": "images/oefenvragen/AAM142.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Parking only for motorcycles, passenger cars, double-use cars and minibuses.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you park a motorcycle here?",
+      "image": "images/oefenvragen/AAM141.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Before and beyond the board.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Just for the sign.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Parking only for motorcycles, passenger cars, double-use cars and minibuses.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can two motorcycles be set up in one parking space for one car?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image31.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, with one parking ticket.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, with one parking ticket for every motorcycle.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If more than one motorcycle is parked within a defined parking space intended for one car, the parking space must be paid only once.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "If you're in one car park with two motorcycles",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image31.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "only one parking ticket must be taken.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Both motorcycles must take a parking ticket.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If more than one motorcycle is parked within a defined parking space intended for one car, the parking space must be paid only once.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Do you have to lay the parking disc if you were to park in the free space?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image39.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, always.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, between 8:00 and 7:00, except on Sundays.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A bike can park here. The parking time is not limited for them and the use of the parking disc is not mandatory.</p>\r\n<p>Any driver who, on a working day or on the days indicated on the sign, parks a car, a quadricycle, a tricycle with engine or a quadricycle with engine in a restricted parking zone shall apply a parking disc on the inside of the windscreen or, if there is no windscreen, on the front part of the vehicle.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Do you have to put the parking disc down when you park the motofiet here in the parking lot?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image38.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A bike can park here. The parking time is not limited for them and the use of the parking disc is not mandatory.</p>\r\n<p>Any driver who, on a working day or on the days indicated on the sign, parks a car, a quadricycle, a tricycle with engine or a quadricycle with engine in a restricted parking zone shall apply a parking disc on the inside of the windscreen or, if there is no windscreen, on the front part of the vehicle.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you park a motorcycle here?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image38.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A bike can park here. The parking time is not limited for them and the use of the parking disc is not mandatory.</p>\r\n<p>Any driver who, on a working day or on the days indicated on the sign, parks a car, a quadricycle, a tricycle with engine or a quadricycle with engine in a restricted parking zone shall apply a parking disc on the inside of the windscreen or, if there is no windscreen, on the front part of the vehicle.</p>",
+    "givenAnswer": ""
+  }
+]

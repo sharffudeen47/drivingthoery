@@ -1,0 +1,1730 @@
+[
+  {
+    "questionArray": {
+      "question": "What influence does switching off the air conditioning have on fuel consumption?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image45.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Fuel consumption's dropping.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Fuel consumption remains the same.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Fuel consumption is rising.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving speed and driving style are an important factor in fuel consumption, but use of the air conditioning or driving with open windows also affects fuel consumption.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can your driver's license be revoked if you drive through a red light?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image39.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The driver's driving licence may be withdrawn in the event of a breach of the 2nd, 3rd or 4th degree or if the driver has exceeded the maximum authorised speed by more than 20 km/h within a built-up area, zone 30, school environment, residential or heirloom or if the driver has exceeded the maximum authorised speed by more than 30 km/h.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive on the motorway with a provisional driver's license?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image34.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>With a provisional license you can drive anywhere in Belgium, so also on the motorway.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What's car sharing?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image106.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Drive to the same place with several people.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "One car is used by several people via a reservation system.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Putting together friends to buy one car.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The use of one or more cars for payment through a car sharing association is systematic and in turn by predefined persons.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The person pushes his defective car. He is",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image33.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A pedestrian.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a driver.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Even if you push a car, you're still a driver.</p>\r\n<p>The position of this driver is on the lane and not on a bike path or pavement.\r\n  </p>\r\n<p>He will also have to follow the rules of a driver and should not be under the influence of alcohol or drugs, among other things.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This person is pushing his bike. What is he?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image23-3.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He's a driver.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He's a pedestrian.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A pedestrian is a person moving on foot. Persons who lead a wheelbarrow, a stroller, a wheelchair or any other vehicle without an engine (which does not need a wider space than the space required for pedestrians) are considered to be pedestrians. The same applies to persons who lead a bike, a motorised bicycle or a two-wheeled moped.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "License: Can you drive this road with a provisional license?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image35.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only with a handler.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>With a provisional license you can drive anywhere in Belgium, so also on a motorway.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When you drive the car, do you always have to carry the original documents?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image12.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The vehicle you are allowed to drive on the public road always includes a certificate of conformity, an insurance certificate, a registration certificate and a certificate of inspection.</p>\r\n<p>These shall always be present on the vehicle when the vehicle is on the public road. In addition, these should be the original documents and not a copy.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Fuel consumption with the air conditioning on",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image42.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Up.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stay even.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "down.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving speed and driving style are an important factor in fuel consumption, but use of the air conditioning or driving with open windows also affects fuel consumption.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What documents do you have with you as a driver?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image7.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Your license.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Your license and ID.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Your license, ID and vehicle documents.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Your driver's license, ID, vehicle documents and a hit-and-run form.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Road users over the age of 15 must always have their identity card in their possession.</p>\r\n<p>As a driver, you must also be in possession of the corresponding driving licence and the accompanying documents of the vehicle.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The traffic regulations do not apply to a dirt road.",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image3.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The traffic rules apply to all public roads and apply to all road users except for railway vehicles.</p>\r\n<p>This also means that the traffic regulations apply on earth roads.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You need the conformity test",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image11.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "always with you.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "It's okay to go home.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "keep only the first 4 years in the car.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A vehicle with which you are allowed to drive on the public road is always subject to a certificate of conformity, an insurance certificate, a registration certificate and a certificate of inspection.</p>\r\n<p>These shall always be present on the vehicle when the vehicle is on the public road. In addition, it must be the original documents and not a copy.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Fuel consumption while driving with open window is",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image46.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "lower than when driving with closed window.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "same as when driving with closed window.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "higher than when driving with closed window.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving speed and driving style are an important factor in fuel consumption, but use of the air conditioning or driving with open windows also affects fuel consumption.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Driving with open window in hot weather",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image46.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "reduces fuel consumption.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "does not affect fuel consumption.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "increases fuel consumption.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving speed and driving style are an important factor in fuel consumption, but use of the air conditioning or driving with open windows also affects fuel consumption.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "With an electric car",
+      "image": "images/oefenvragen/Mobiliteit-Afbeelding1.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "be extra careful with regard to vulnerable road users.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "must horn regularly so others hear you coming.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can use the bus lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Electric car dynamometers make little or no engine noise. So these cars are quieter and therefore harder to notice by cyclists and pedestrians.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "To use as little fuel as possible on departure",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image68.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Drive away as quietly as you can.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Get out of here as fast as you can.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Rapid lifting means high speed.</p>\r\n<p>The higher the speed, the higher the fuel consumption. \r\n  </p>\r\n<p>Moreover, it reduces the life of the tyres.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When do you get to drive a provisional license?",
+      "image": "images/oefenvragen/image1.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Every day.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "All days except on weekends between 10:00 and 6:00.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "All days, except on weekends and public holidays and night before between 10:00 and 6:00.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>With a provisional license you can drive anywhere in Belgium, so also on the motorway.</p><p>You are not allowed to drive on Friday, Saturday and Sunday evenings from 10:00 to 6:00, as well as the day for a legal holiday and the night for the holiday from 10:00 to 6:00.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Driving with open window",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image47.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "reduces fuel consumption.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "does not affect fuel consumption.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "increases fuel consumption.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving speed and driving style are an important factor in fuel consumption, but use of the air conditioning or driving with open windows also affects fuel consumption.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The windows of your vehicle are covered with ice. What do you do first?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image23-2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Scratch the ice.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Turn on the engine.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Pour hot water over the windows.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Always make your car snow and ice free first. Then start the engine and drive away.</p>\r\n<p>Keeping the engine stationary for a long time is not good for the engine, nor for the environment. It is also prohibited.</p>\r\n<p>Don't ever pour hot water over the car. The temperature difference could break the window.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How old do you have to be at least to be a taxi driver?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image20.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "18 years",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 years",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "21 years",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The legislation states that a person under 21 years old may not drive with paying passengers</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "To drive a light van with a maximum authorised mass below 3,5 tonnes",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image18.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You need a driver's license A.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You need a driver's license.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You need a license C.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You need a driver's license D.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>With a driving licence B you can drive vehicles with a maximum authorised mass (MTM) of up to 3.5 tonnes.</p>\r\n<p>If the vehicle has a higher MTM, you will need a driving licence C (freight transport) or D (transport of passengers).\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "If you travel a lot of short distances by car you use",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image70.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "less fuel.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Same amount of fuel.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "more fuel.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>At short distances the operating temperature (optimal temperature) of the engine is not reached or not sufficiently.</p>\r\n<p>Only when the operating temperature is reached, the oil circulates in the right way. \r\n  </p>\r\n<p>If the temperature is too low or too high, there is more wear and tear.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "From what age should someone show their identity card if involved in an accident?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image9.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "15 years",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "17 years",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "18 years",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Road users over the age of 15 must always have their identity card in their possession. You are also obliged to show them to the parties involved in an accident.</p>\r\n<p>A qualified person may ask at any time.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What will reduce fuel consumption?",
+      "image": "images/oefenvragen/Mobiliteit-Rijbewijs-Milieu-image37_170510_222857.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Slow down.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Let's slow down.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Pull up faster.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Driving in low gear",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Slowing down will reduce fuel consumption. Be careful not to drive abnormally slow, you must always participate in traffic in a smooth way.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When increasing rapidly, consumption is",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image67.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Lower.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "equal to gradual lifting.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Higher.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Rapid lifting means high speed.</p>\r\n<p>The higher the speed, the higher the fuel consumption. \r\n  </p>\r\n<p>Moreover, it reduces the life of the tyres.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What are nitrogen oxide and sunlight?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image49.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Sulphur oxide",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Ozone",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Benzene",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Nitrogen oxide contributes to the formation of ozone and fine dust.</p>\r\n<p>Transport (road traffic and shipping) are the main sources of nitrogen oxide.\r\n  </p>\r\n<p>Nitrogen oxide causes irritation and inflammation of the airways, eyes, throat and nose.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "A rider on the public road is a driver.",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image31.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Someone who guides/ride his horse is a driver.</p>\r\n<p>The position of this driver is on the lane and not on a bike path or pavement. \r\n  </p>\r\n<p>He will also have to follow the rules of the driver and should not be under the influence of alcohol or drugs.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When driving in a low gear there is a",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image64.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "increased carbon dioxide formation.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "reduced carbon dioxide formation.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "reduced fuel consumption.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If you drive in too low a gear, the speed is higher than optimal.</p>\r\n<p>As a result, fuel consumption is increasing and emissions are also rising.\r\n \r\n \r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "A novice driver, who has his driving licence for less than two years, can get a driving ban faster.",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image10.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Certain offences committed by a motor vehicle, by a person who has a Belgian driving licence B for less than two years, will be more severely punished. It is mainly about offences involving alcohol, drugs, speed, hit-and-run and relapse (repeated crime).</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who can ask for my ID?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image8.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Everyone.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Anyone involved in the accident I'm involved in.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Nobody.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Road users over the age of 15 must always have their identity card in their possession. You are obliged to show these to all parties involved in an accident.</p>\r\n<p>A qualified person may ask at any time.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When is it better to turn off the engine of the car?",
+      "image": "images/oefenvragen/Milieu-image15.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "As soon as you stop.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "If you stand still for more than one minute.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "If you stand still for more than three minutes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The engine turns off if you stop for more than a minute If you turn it off every time, it costs more fuel, because the engine has to start up again and again. If you let the engine run if you stand still longer, it will cost unnecessary fuel and this is also worse for the environment.</p>\r\n<p>Many new cars also have a built-in start-stop system that ensures that the engine stops automatically when the car stops.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is this person on his hoverboard?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image29.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He's a driver.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He's a pedestrian.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Pedestrians are people on foot, persons pushing a wheelchair or stroller, persons leading a (moped) bike, but also persons on a step, with roller skates, a skateboard, a hoverboard and the like.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Mixing of exhaust gases and sunlight forms",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image58.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "ozone.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "benzene.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Sulphur.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Ozone is not directly emitted by traffic, but is formed by emissions combined with high temperatures and sunlight.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The tire pressure is too low. What influence does this have on the road?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image74.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The road position is improving.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The road position remains the same.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The road's slowing down.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If the tyre pressure is too low, the vehicle will consume more fuel and the tyre will wear out faster.\r\n</p>\r\n<p> If the tyre pressure is extremely low, the tyre will heat through the large contact surface. This could lead to a flat tire.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who can ask for my ID?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image8.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Everyone.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A police officer.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Nobody.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Road users over the age of 15 must always have their identity card in their possession. You are obliged to show these to all parties involved in an accident.</p>\r\n<p>A qualified person may ask at any time.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What harmful vapours are released when filling?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image50.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Ozone",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "CO2",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Benzene",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Benzene is released from tobacco smoke, exhaust gases from auto-smoke and industry.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which fuel is the most environmentally friendly?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image72.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Red diesel.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Diesel with reduced sulphur content.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Diesel with a product to reduce smoke.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Sulphur is responsible for the phenomenon of ristic acid rain.</p>\r\n<p>Sulphur should be avoided in fuels as far as possible.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is the traffic regulations also applicable to dirt roads?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The traffic rules apply to all public roads and apply to all road users except for railway vehicles.<br></p>\r\n<p>This also means that the traffic regulations apply on earth roads.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What should be present in the car while practicing with a companion?",
+      "image": "images/oefenvragen/image1.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "An L mark on the rear window.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "An L sign on the rear window and an extra interior mirror.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "An L sign on the rear window, an extra interior mirror and an extra exterior mirror.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A control L shall be attached to the rear window and an additional interior mirror shall be placed for the escort so that it also has a clear view of the rear traffic.</p>\r\n<p>An extra exterior mirror is only required if your car has a closed body.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What are the consequences of too low tyre pressure?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image73.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The tyres have more grip on the road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The tyres have less friction on the road.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The tires will wear out faster.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If the tyre pressure is too low, the vehicle will consume more fuel and the tyre will wear out faster.\r\n</p>\r\n<p> If the tyre pressure is extremely low, the tyre will heat through the large contact surface. This could lead to a flat tire.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is the farmer who guides his cows on foot?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image25.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A pedestrian.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A driver.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>For the road manager, the farmer is regarded as a driver, even though he leads his cattle on foot.\r\n</p>\r\n<p> The position of this driver is on the lane and not on a bike path or pavement. He will also have to follow the rules of a driver and therefore not be under the influence of alcohol or drugs.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "If you drive preventively,",
+      "image": "images/oefenvragen/gevaar-image23.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Always drive slow.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Always drive fast to get away.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "adjust the speed to the conditions to be able to properly assess risk derivatives.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Each driver must adjust his speed to the conditions as there are: the presence of other road users, in particular the most vulnerable, the weather conditions, the location, the obstacle and obstacles on the lane, the traffic density, the visibility, the state of the road, the state and the load of his vehicle. Its speed must not cause accidents or hinder traffic.</p>\r\n<p>The driver shall keep sufficient safety distance between his vehicle and his vehicle and his vehicle in front, taking into account his speed. The driver shall be able to stop in all circumstances for a barrier that can be foreseen.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Your car's insurance expired.",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image38-2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You always have 15 days to fix this.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The police will immediately proceed to clamping the car.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Car insurance is not mandatory.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>An uninsured vehicle shall not be allowed on public roads. On check, the police will immobilize the vehicle.</p>\r\n<p>Only when you can submit a valid insurance document will the clamp be removed.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The maximum permissible mass is",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image40.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the total weight of the vehicle itself + the load + the driver + the occupants.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the total weight which a vehicle may weigh to a maximum.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the whole weight of a ready-to-use vehicle, without the weight of the load, the drivers and the occupants.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The maximum permissible mass is determined by the car manufacturer and tells how much the vehicle as a whole may weigh. Only the traffic signs relating to speed, parking, overtaking, cruise control refer to the maximum permitted mass (MTM).</p>\r\n<p>All other signs refer to the laden mass.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "At a lower speed the consumption is",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image69.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Higher.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Lower.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The lower the speed, the lower the consumption.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're only in possession of a driver's license B. What is the maximum weight of the vehicle you are allowed to drive?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image15.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "3,5T Maximum authorised mass (MTM)",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "3,5T laden",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "5.3T Maximum authorised mass (MTM)",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>With a driving licence B you can drive vehicles with a maximum authorised mass (MTM) of up to 3.5 tonnes.</p>\r\n<p>If the vehicle has a higher MTM, you will need a driving licence C (freight transport) or D (transport of passengers).\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What license do you need for a trailer with an MTM of 1 tonne?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image19.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "B",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "BE",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "C",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>With a driving licence B you can pull a trailer with a maximum authorised mass (MTM) of 750 kg.\r\n</p><p> If it is more than 750 kg, you must have a driving licence BE.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which fuel is the least harmful to the environment?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image51.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Petrol",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Diesel",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "LPG",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A LPG car emits much less polluting gases than a diesel or petrol car.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you take passengers with you when you're driving a provisional driver's license?",
+      "image": "images/oefenvragen/Techniek-image174.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only a tutor / driver.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Maximum one passenger who does not meet the conditions of an escort.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>As a candidate with a driving licence for 18 months, you may only be accompanied by one of the two supervisors.</p>\r\n<p>As a candidate with a driving licence for 36 months, you must be accompanied by at least one of the two supervisors or by a driver. A second companion may also take a seat in the car.\r\n  </p>\r\n<p>However, from 1 October 2017, a companion must meet these conditions:\r\n  </p>\r\n<ul><li>Followed a mandatory training moment.</li><li>The candidate's driving licence shall bear the indication of his/her name.</li><li>8 years have a driving licence and the last 3 years have not expired from the right to drive.</li></ul>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Drive with the air conditioning",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image42.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is stressful for the battery.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "ensures a longer braking path.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "increases fuel consumption.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving speed and driving style are an important factor in fuel consumption, but use of the air conditioning or driving with open windows also affects fuel consumption.</p>",
+    "givenAnswer": ""
+  }
+]

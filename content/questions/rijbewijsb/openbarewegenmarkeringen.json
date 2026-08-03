@@ -1,0 +1,1650 @@
+[
+  {
+    "questionArray": {
+      "question": "Which car has a correct position on the lane?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image12.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The blue car.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The black car.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A bicycle suggestion strip is part of the lane.</p>\r\n<p>You have to drive your vehicle to the right on the lane.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to go right towards Lochristi.",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image46.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "That's not allowed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You sort for the bus lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can turn right, but you have to keep driving this lane.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving across the bus lane is only allowed in the vicinity of a crossroads if you want to turn. A bus strip can be recognized by the thick broken stripes and by the traffic sign.</p>\r\n<p>The strip on the right (here) is a particularly passable bed, not a bus lane.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Driving over the bus stop markings is",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image41.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "prohibited.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": ".",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving over and still on stop markings is allowed.</p>\r\n<p>Stand still is allowed, parking prohibited.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to go to Harelbeke. Where do you drive?",
+      "image": "images/oefenvragen/Verkeersborden-image189.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to keep driving here.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You need to move a lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to move two lanes.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>These signs above the lane indicate a choice of direction.</p>\r\n<p>Downward or upward directed arrows refer to forward directions, upward or downward directional arrows refer to downward directions.</p>\r\n<p>The number of arrows represents the number of lanes.\r\n  </p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The grey car for you wants to turn right.",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image44.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He can pre-order on the bus lane.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He's got to keep this lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving across the bus lane is only allowed in the vicinity of a crossroads if you want to turn.\r\n</p>\r\n<p> A bus strip can be recognized by the thick broken stripes and by the traffic sign.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "These markings",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image58-2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "indicate the cyclist and two-wheeled moped set-up compartment.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "indicate the end of the cycle path.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When approaching a crossroads, front sorting strips for cyclists and drivers of two-wheel mopeds may be delineated by means of white continuous stripes.</p>\r\n<p>The following symbols shall appear in white in these strips: the symbol of the bicycle and the arrow indicating the direction to be followed. \r\n  </p>\r\n<p>These pre-sorting strips are reserved for cyclists and drivers of two-wheel mopeds.\r\n \r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you cross the line on the right to drive to your property?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image19-2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The continuous line only indicates the imaginary edge of the lane.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What's all part of an intersection?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image23.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The lane and the bike paths.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The lane, the bike paths and the sidewalks.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The lane, the bike paths, the sidewalks and the verges.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A crossroads is a place where two or more public roads come together.</p>\r\n<p>All parts of this public road therefore belong to the intersection.\r\n \r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the red car cross the lane to reach its property?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image26.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>An interrupted line may be crossed by drivers in the following cases:</p>\r\n<p>-to catch up;</p>\r\n<p> -to turn left;</p>\r\n<p> -to reverse;</p><p>-to change lanes.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to go left towards Brussels. Can you change lanes?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image82.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "That's not allowed anymore.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "That is allowed if no one is hindered by changing lanes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>A continuous line means that any driver is prohibited from crossing it.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which vehicles are not allowed in a bicycle street?",
+      "image": "images/oefenvragen/F111.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Passenger cars.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Drivers of vehicles intended or used for the carriage of goods.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Cyclists.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "All above road users may come here.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>In bicycle streets, cyclists may use the entire width of the lane, provided that it is only open in their direction and half the width along the right side if the lane is open in both directions. Motor vehicles have access to bicycle streets. However, they must not overtake cyclists. The speed must never exceed 30 kilometres per hour in a cycle street. </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can cyclists continue to ride side by side within the built-up area?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image54.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, except when crosses aren't possible.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Cyclists following the lane may drive with two side by side, except when crossing (crossing in opposite direction) is not possible.</p>\r\n<p>Outside the built-up area, they must also drive in a row when approaching a rear vehicle.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you keep driving here?",
+      "image": "",
+      "video": "txss6sYJuyU"
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>On a motorway you have to drive the right lane.<br></p>\r\n<p>The other lanes may be used only in the case of heavy traffic or for catching up.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to turn right towards Nieuwerkerken. Can you change lanes here?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image61.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>An interrupted line means that any driver is prohibited from crossing it, except for catching up, turning left, turning back or changing lane.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The part of the public road between the continuous and interrupted stripes is called",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image5.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a driving compartment.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a lane.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a driving direction.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The section of the lane divided by marks in the longitudinal direction is called a lane.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The car in front of you has misplaced the lane and wants to go to Boom/Wilrijk. Can he change lane here?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image72.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if he uses his direction indicator.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>A continuous line means that any driver is prohibited from crossing it.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to turn left at the next intersection. Can you drive left on the lane?",
+      "image": "images/oefenvragen/Openbare-wegimage29.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The driver turning to the left shall move to the left (on a two-way lane) without hindering the anti-carriages.</p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you expect an oncoming car on this street?",
+      "image": "images/oefenvragen/F111.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>All traffic is allowed in a bicycle street.</p>\r\n<p>The maximum allowed speed is limited to 30 km/h and motorised traffic must not catch up with cyclists.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to turn right at the next intersection. Can you drive here on the right lane?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image47.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving across the bus lane is only allowed in the vicinity of a crossroads if you want to turn. A bus strip can be recognized by the thick broken stripes and by the traffic sign.</p>\r\n<p>The strip on the right (here) is a particularly passable bed, not a bus lane.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who can't go on a playground?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image30.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A resident.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A cyclist.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A moped class A.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>In a play street the full width of the public road is reserved for play.</p>\r\n<p>Only cyclists, residents and garage owners are allowed, as well as drivers with a license.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the cars drive to your left?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image64.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The lane on your left is a particularly overrideable bed (to be recognized by the damboard mark).</p>\r\n<p>This is not allowed to drive, stand still or park.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can a moped who wants to turn left stand up in this setup box?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image56.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, but only class A.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Front sorting strips are reserved for cyclists and drivers of two-wheel mopeds.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The road surface is bad. What are you doing?",
+      "image": "images/oefenvragen/gevaar-image11.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're gonna keep it right here.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You drive a little more in the middle.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You'll keep as much left as you can.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Your seat on the lane is as right as possible.</p>\r\n<p>Driving in lakes of water, however, reduces the grip of the tyres on the track.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The grey car wants to drive to the right towards Wilrijk. Can he change lane here?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image80.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><b>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</b></p><p>A continuous line means that any driver is prohibited from crossing it.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to go straight. Do you have to change lanes?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image74.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>White pre-sorting arrows may be applied when approaching a crossroads. These arrows indicate the lane to be followed by the drivers to drive in the direction indicated by the arrows. At the intersection, drivers shall also follow the directions indicated in the lane in which they are located.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "On a disposal surface, it is prohibited to",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image36.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stand still.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "stand still and park.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "stand still, park and drive.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The oblique stripes form a expulsion plane.</p>\r\n<p>It is forbidden to drive, stand still and park.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you change lanes here to turn left?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image87.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>An interrupted line shall mean that any driver shall be prohibited from exceeding it, except:</p>\r\n<p>-to catch up, </p>\r\n<p> -to turn left, </p>\r\n<p> -to reverse or </p>\r\n<p>-to change lanes.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The right strip",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image71.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is a bus lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is a peak.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is a insert.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>An interrupted line with shorter intermediate distances and longer draw than the lane marking shall define a point of contact.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What can the white car do on the bike path?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image17.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He can't ride it.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He can drive slowly to find his destination.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "If there are no cyclists, he can drive slowly to find his destination.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The cycle path is part of the public road, but not of the lane.</p>\r\n<p>Automotive performance is therefore strictly prohibited.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Are only pedestrians and cyclists allowed on a dirt road?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image21.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Every road user is allowed on a dirt road. So on a dirt road you can drive the car.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you continue to drive in this one-way street within the built-up area on the middle lane?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image51.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only if you want to turn left up ahead.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>As a driver, you have to drive as right as possible.</p>\r\n<p>Within the built-up area, however, you can take the lane in a one-way street that best suits your destination.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to visit friends. Can you drive down the playground?",
+      "image": "images/oefenvragen/C3-Speelstraat.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes, because you're local traffic.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if you're in on the street activities.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>In a play street the full width of the public road is reserved for play.</p>\r\n<p>Only cyclists, residents and garage owners are allowed, as well as drivers with a license.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Getting your passenger off at a bus stop is",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image42.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "prohibited.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": ".",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving over and still on stop markings is allowed.</p>\r\n<p>However, parking is prohibited.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The strip to the right of the continuous line is",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image68.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a ground-floor berm.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a parking lot.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a bad luck strip.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A broad continuous line indicates the imaginary edge of the lane.</p>\r\n<p>The right side is reserved for parking and parking, except on motorways and motorways. That's where we're talking bad luck.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Leaving a roundabout with two lanes can be done from",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image99.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the inner lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the outer lane.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the inner or outer lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When you turn right, you are obliged to drive as right as possible and take your turn as short as possible.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to go right to Tournai. Can you still take the exit?",
+      "image": "images/oefenvragen/Openbare-weg-image55.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Traffic guides and expulsion surfaces may be applied to the ground by white parallel oblique stripes.</p>\r\n<p>Drivers shall not drive, stop or park on these markings.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What arrow indicates the part of the public road, where mopeds and car drivers are allowed to drive?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image4.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the blue arrow.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the orange arrow.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The lane is the part of the public road which is designed for vehicles. A bicycle suggestions strip is part of the lane.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you take the car down this dirt road?",
+      "image": "images/oefenvragen/Openbare-weg-image52.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "With a permit.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This public road is a cycle path reserved for the traffic of bicycles and two-wheeled mopeds class A. </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive here to the left of the traffic guide?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image38.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only within the built-up area",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A traffic guide must be passed by the right, unless a sign permits otherwise.</p>\r\n<p>The sign also obliges you to follow the direction of the arrow.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive at the arrow's place to find house numbers?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image94.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, always.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if there's no cyclists.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, because the bike path is not part of the lane.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A bicycle path is not part of the lane.</p>\r\n<p>On a bike path you should never drive your car.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can a dirt road only be used by a ranger?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image19.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Every road user is allowed on a dirt road. So on a dirt road you can drive the car.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "These arrows",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image34.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Make me turn right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Announce a lane reduction.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "indicate the direction of the next bend.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The slanted arrows on a lane announce the end of this lane.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The yellow mark is",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image5_170916_190950.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "valid on the lane.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "valid on lane and roadside.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "means nothing.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Along this yellow stripe, parking on the lane is prohibited.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "No one's parked. What are you doing?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image39.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You drive across the parking lot.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You drive around the parking lot.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can drive over the parking spaces at a maximum speed of 20 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>It is allowed to drive over the parking spaces indicated on the lane.</p>\r\n<p>Moreover, our place on the lane is far right.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the red car cross the lane to reach its property?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image27.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The continuous line is briefly interrupted to allow the left turn to that place.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to turn left. Can you pre-sort on the expulsion plane?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image91.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, that's allowed, no stopping.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Traffic guides and expulsion surfaces may be applied to the ground by white parallel oblique stripes.</p>\r\n<p>Drivers shall not drive, stop or park on these markings.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The strip indicated by the two parallel interrupted lines is",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image16.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a bicycle path.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "a ground-floor berm.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A sidewalk.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A cycle path is indicated by:</p>\r\n<p>-a road sign D7 or </p>\r\n<p> -a road sign D9 or </p>\r\n<p> - two parallel interrupted stripes which are not wide enough for car traffic.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The road's closed. Where are you waiting?",
+      "image": "",
+      "video": "2KffO-I4Ciw"
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "On the stop line.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "At the traffic light.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "For the crossroads.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A driver shall not enter a crossroads where the passage is obstructed in such a way that he would probably have to stop at the intersection and thus hinder or prevent crossway traffic.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Footers are obliged to use the crossing point if it is located at less than",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image28.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 meters away.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 meters away.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 meters away.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When a crossing point is provided within 20 metres, pedestrians wishing to cross the lane must use it.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "These orange arrows",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image32.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Make me turn right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Announce a lane reduction.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "indicate that trucks should be moved to the left lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The slanted arrows on a lane announce the end of this lane.</p>",
+    "givenAnswer": ""
+  }
+]

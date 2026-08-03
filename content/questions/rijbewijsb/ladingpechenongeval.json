@@ -1,0 +1,1687 @@
+[
+  {
+    "questionArray": {
+      "question": "There was an accident on the other side of the motorway. What are you doing?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image70.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're gonna stop on the bad luck lane and offer help.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're gonna keep driving because you can't cross the motorway.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You're required to provide the first aid in an accident. When the emergency services are on the scene, you just keep driving.</p>\r\n<p>Never stop where you're a danger to the other road users.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which side of the collision form should be completed at the time of collision?",
+      "image": "images/oefenvragen/Lading-pech-ongeval-Europees-aanrijdingsformulier.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Just the front.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Just the back.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Front and back.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If you are involved in a road accident, you must fill out the European accident form. Fill this out thoroughly and correctly. The document helps insurers to deal with the damage quickly.</p>\r\n<p>Since the document is the same in terms of questioning and classification throughout Europe, you can also use it abroad, even if you are not powerful in that language.\r\n  </p>\r\n<p>Always fill in only the front as complete as possible, check all details on site and hand sign at the bottom. Nothing can be changed after the signature.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You leave for France and want to take the bikes. Can you transport them this way?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image1.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The bikes can be left behind in this way.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "That's allowed as long as the license plate remains visible.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "That's not allowed, the bikes cover the lights and license plate.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The load of a vehicle shall be such that, under normal conditions:</p>\r\n<ol><li>cannot impede the visibility of the driver;</li><li>cannot constitute a danger to the driver, the persons transported and the other road users;</li><li>cannot cause damage to the public road, its characteristics, to the works of art or to public or private property;</li><li>cannot drag or fall on public roads;</li><li>The stability of the vehicle cannot be compromised;</li><li>The lamps, reflectors and registration number cannot be made invisible.</li></ol>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Are you obliged to place a danger triangle when you're unlucky?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image30.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, always.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Just at night.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, that's not mandatory.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The driver of a defective vehicle shall take the necessary measures to ensure the safety and smoothness of the traffic.</p>\r\n<p>The danger triangle shall be placed in front of the vehicle, at a distance of at least 30 metres on normal roads and at least 100 metres on motorways, so that it is visible to the approaching drivers from a distance of about 50 metres.</p>\r\n<p>Within the built-up area, where the distance of 30 metres cannot be observed, the danger triangle may be placed at a smaller distance and possibly on the vehicle.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is the main cause of a traffic accident?",
+      "image": "images/oefenvragen/gevaar-image8.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Drive too fast.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Fatigue.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Cell phone usage.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Traffic remains the number one cause of death among young people aged 20-24.</p>\r\n<p>The cause of many accidents is often due to speeding.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're out of business with bad luck.",
+      "image": "images/oefenvragen/lading-pech-ongeval-image38.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "invulAntwoord",
+        "fields": {
+          "zin": "Op hoeveel meter moet de gevaarsdriehoek hier geplaatst worden? (Enkel getal invullen)",
+          "antwoord": "30"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The danger triangle shall be placed in front of the vehicle approximately vertically, at a distance of at least 30 metres on the normal roads and at least 100 metres on the motorways, so that it is visible to the approaching drivers from a distance of about 50 metres.</p>\r\n<p>Within the built-up area, where the distance of 30 metres cannot be observed, the danger triangle may be placed at a smaller distance and possibly on the vehicle.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What do you do first in a minor hit-and-run with no injuries?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image64.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Fill in a European collision form.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Call the police.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Move the car to a safe place.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Each person involved in an accident must take the necessary measures to ensure the safety and smoothness of traffic.</p>\r\n<p>If possible, always set your vehicle as a parked vehicle.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "At what distance do you have to place the danger triangle when you are standing on the motorway with a defective vehicle?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image32.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 meters in front of the vehicle.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "100 meters in front of the vehicle.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "150 meters in front of the vehicle.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The danger triangle shall be placed in front of the vehicle, at a distance of at least 30 metres on normal roads and at least 100 metres on motorways, so that it is visible to the approaching drivers from a distance of about 50 metres.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When can the luggage carrier and any load cover the license plate?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "During the day.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "At distances less than 3 km.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Never.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The load of a vehicle shall be such that, under normal conditions:</p>\r\n<ol><li>cannot impede the visibility of the driver;</li><li>cannot constitute a danger to the driver, the persons transported and the other road users;</li><li>cannot cause damage to the public road, its characteristics, to the works of art or to public or private property;</li><li>cannot drag or fall on public roads;</li><li>The stability of the vehicle cannot be compromised;</li><li>The lamps, reflectors and registration number cannot be made invisible.</li></ol>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "If you have to place a danger triangle,",
+      "image": "images/oefenvragen/lading-pech-ongeval-image43.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "invulAntwoord",
+        "fields": {
+          "zin": "vanaf hoeveel meter moet deze dan zichtbaar zijn? (Enkel getal invullen)",
+          "antwoord": "50"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The danger triangle shall be placed in front of the vehicle approximately vertically, at a distance of at least 30 metres on the normal roads and at least 100 metres on the motorways, so that it is visible to the approaching drivers from a distance of about 50 metres.</p>\r\n<p>Within the built-up area, where the distance of 30 metres cannot be observed, the danger triangle may be placed at a smaller distance and possibly on the vehicle.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're on the motorway with bad luck. What are you waiting for help?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image34.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "In the vehicle.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "At the level of the danger triangle.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "As far as possible from the lane, if possible behind the guardrail.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>An unlucky strip is not necessarily a safe place.</p>\r\n<p>Always wait as far as possible from the lane for help, even in bad weather.\r\n  </p>\r\n<p>When you have to check something on the vehicle or when placing the danger triangle, you keep an eye on traffic and don't stall.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What do you do when there's a fire in the tunnel?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image47.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're going backwards.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You leave the tunnel through the emergency exit and leave the key in the ignition.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're trying to put out the fire.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Leave your vehicle as soon as possible and leave the keys in the ignition.</p>\r\n<p>For example, emergency services can easily move the vehicle if necessary.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How high can a vehicle be maximum laden?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image11.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "3,50 meters",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "4 metres",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "4.20 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The height of a laden vehicle shall not exceed 4 metres.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you ride a bike with your dog on the leash?",
+      "image": "images/oefenvragen/Lading-image6.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if the dog walks fast enough.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, always.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Cyclists and mopeds are forbidden to drive:</p>\r\n<ul><li>without holding the steering wheel;\r\n  </li><li>without having the feet on the pedals or on the footrests;\r\n  </li><li>by moving;\r\n  </li><li>while they hold an animal on a leash.\r\n</li></ul>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Speed increases the risk of an accident because it",
+      "image": "images/oefenvragen/Lading-pech-ongeval-image76.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "narrows your vision.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Your reflexes are slowing down.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The higher the speed, the closer the driver's field of vision becomes. A high speed also extends the brake distance.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The wounded person is bleeding heavily.",
+      "image": "images/oefenvragen/lading-pech-ongeval-image65.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The person must be resuscitated as soon as possible.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're gonna stop the wounds and alert the emergency services.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The person must be ventilated as soon as possible.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The best way to stop the bleeding is by pressing the wound.</p>\r\n<p>Leave the person and increase the body part where the wound is located.\r\n  </p>\r\n<p>Press the wound with a cloth afterwards.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is not possible because of driving a spare wheel?",
+      "image": "images/oefenvragen/gevaar-image2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Deteriorated road position.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Consumption is higher.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The speed indicator may vary.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Less than 20% of the passenger cars are still equipped with a fully-fledged cyclist spare wheel.</p>\r\n<p>Most passenger cars have an emergency wheel with a narrow band, also called a \"homecoming\" . This band always has a speed limit.\r\n  </p>\r\n<p>The maximum speed can be found on the band itself. Also the brake road will be longer.\r\n  </p>\r\n<p>Other vehicles are equipped with a repair kit. The system allows a small leak in the car tyre to be closed thanks to a chemical filler sprayed through the valve. With this system you can travel a few tens of kilometres at limited speed (not more than 80 km/h) to go to the (closest) garage for a repair or a new tire.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "From how many meters should the cargo that is protruding at the back be detected?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image9.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "0.5 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "0,8 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "1 meter",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The load shall not extend beyond one metre outside the rear end of the vehicle.</p>\r\n<p>However, the projection may be three metres when the vehicle is loaded with long indivisible pieces.\r\n  </p>\r\n<p>Cargo which extends more than one metre outside the rear end of the vehicle shall be detected by a square sign with red stripes attached to the most protruding part of the load.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The driver's in his car. Can you give him/her a glass of water?",
+      "image": "images/oefenvragen/Lading-pech-ongeval-water2.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A person may have suffered internal injuries at any time.</p>\r\n<p>Never give food or drink to a person who might need surgery.\r\n  </p>\r\n<p>Never water a person who's unconscious.\r\n  </p>\r\n<p>In other words: Never give food or drink to a victim involved in an accident!\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is done in an accident without injury?",
+      "image": "images/oefenvragen/Lading-pech-en-ongeval-Europees-aanrijdingsformulier.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The Parties shall complete a European collision form.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The police must fill out a European collision form.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The parties shall only exchange contact information.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If you are involved in a road accident, you must fill out the European accident form. Fill this out thoroughly and correctly. The document helps insurers to deal with the damage quickly.</p>\r\n<p>Since the document is the same in terms of questioning and classification throughout Europe, you can also use it abroad, even if you are not powerful in that language.\r\n  </p>\r\n<p>Always fill in only the front as complete as possible, check all details on site and hand sign at the bottom. Nothing can be changed after the signature.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What speed are you limited to when you transport bicycles at the back of the car when you're on the motorway?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image55.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The speed is limited to 90 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The speed is limited to 120 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>There is no speed limitation for vehicles with loads sticking out.</p>\r\n<p>If that load is more than 1 meter at the back, it must be detected by a warning sign.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're worried about a seriously injured person. There is no additional risk to road safety. What are you doing?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image21.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You wait for the emergency services and give them a glass of water.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're giving the injured person as much help as possible on the scene.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You take the wounded to a quieter place.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When the car dynamometers are in a safe place, it's better to help the injured.</p>\r\n<p>Quietly speaking and reassuring the injured is very important.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is this how you can transport the cargo?",
+      "image": "images/oefenvragen/Lading-Pech-ongeval-image49_170511_085150.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The load of a vehicle shall be such that, under normal road conditions:</p>\r\n<p>1° is unable to impede the visibility of the driver;<br>2° does not constitute a danger to the driver, the persons transported and the other road users;<br>3° cannot cause damage to the public road, its capacity, to the works of art or to public or private property;<br>cannot drag or fall 4° on the public road;<br>5° shall not compromise the stability of the vehicle;<br>6° cannot make the lamps, reflectors and registration number invisible.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Folding tire, you can safely move the vehicle to the side of the road on the road. What are you doing?",
+      "image": "images/oefenvragen/Pech-defect-ongeval-image20.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Replace the wheel immediately.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A driver of another vehicle is asking you to help.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Put on a flush and put the danger triangle on.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Alert the emergency services.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When you are in a bad situation, the driver must take the necessary measures to ensure the safety and smoothness of the traffic.</p>\r\n<p>This means the danger triangle places and on a motorway and motorway the wearing of a fluo hoist is mandatory.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who is obliged to wear a fluohesje on the motorway if they are unlucky?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image29.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The driver.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The passengers.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Everyone, but only at night.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When on motorways and motorways the driver of a breakdown vehicle arrives at a place where he is not allowed to stop or park, he must wear a retro-reflective safety vest as soon as he leaves his vehicle.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What do you do when the brakes stop working?",
+      "image": "images/oefenvragen/Techniek-image101.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Switch to a lower gear and gradually lift the hand brake.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Turn off the engine.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Accelerate and horn.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>By switching to a lower gear the vehicle will slow down. Then gradually pull up the hand brake to further slow down.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you stop on the bad luck lane to help someone with bad luck?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image25.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>It is forbidden to stand still on the bad luck lane, even to help someone.\r\n  </p>\r\n<p>The unlucky strip should only be used in case of bad luck, when you suddenly become unwell or after an accident.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're in a tunnel with bad luck. Where do you put the danger triangle?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image33.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "At least 30 metres in front of the vehicle, if outside the built-up area.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "At least 50 metres in front of the vehicle, if inside the built-up area.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "At the entrance to the tunnel.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The danger triangle shall be placed in front of the vehicle, at a distance of at least 30 metres on normal roads and at least 100 metres on motorways, so that it is visible to the approaching drivers from a distance of about 50 metres.</p>\r\n<p>Within the built-up area, where the distance of 30 metres cannot be observed, the danger triangle may be placed at a smaller distance and possibly on the vehicle.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How much can the load of a vehicle be allowed to extend to the rear without signaling?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image18.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "0.5 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "1 meter",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "1.5 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The load shall not extend beyond one metre outside the rear end of the vehicle.</p>\r\n<p>However, the projection may be three metres when the vehicle is loaded with long indivisible pieces.\r\n  </p>\r\n<p>Cargo extending more than one metre outside the rear end of the vehicle shall be detected by a square sign with red stripes attached to the most protruding part of the load.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're obligated to wear a fluohesje when you're out of luck?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image29.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Not if the danger triangle is up.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Not if it happens during the day.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes, as soon as you leave the car.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When on motorways and motorways the driver of a breakdown vehicle arrives at a place where he is not allowed to stop or park, he must wear a retro-reflective safety vest as soon as he leaves his vehicle.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What should you do after a seizure?",
+      "image": "images/oefenvragen/Lading-pech-ongeval-Medicatie.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can drive on condition that you take medication.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can drive after a medical examination.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to turn in your license spontaneously.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The driver's licence must be included in this period within four days (saturdays, Sundays and public holidays) after the day on which the holder becomes aware of the defect or of the illness, return his driving licence to the service population of the municipality where he/she resides.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're witnessing an accident.",
+      "image": "images/oefenvragen/Lading-pech-ongeval-image48_170511_085109.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're driving.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You park the car in a safe place and check to see if you can help.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're calling 911.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Think first of your own safety. So park your car in a safe place and check to see if you can help.</p>\r\n<p>As a witness to a traffic accident you can play a crucial role in the future of the victims and towards insurance.\r\n  </p>\r\n<p>At least leave your contact details to the persons concerned or if the emergency services need to be called, they must be reported to the police.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In a major accident, the driver is pinched. You better give him a little water.",
+      "image": "images/oefenvragen/Lading-pech-ongeval-Water.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A person may have suffered internal injuries at any time.</p>\r\n<p>Never give food or drink to a person who might need surgery.\r\n  </p>\r\n<p>Never water a person who's unconscious.\r\n  </p>\r\n<p>In other words: Never give food or drink to a victim involved in an accident!\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're behind this vehicle with loose cargo. What are you doing?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image3.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You'll catch up with this person as soon as possible.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're gonna have a bigger tracking distance than usual.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You write down his license plate.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The law provides that you must be able to stop at any obstacle that can be foreseen.</p>\r\n<p>Loose load can fall on the road surface, so keep sufficient distance from this vehicle.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How do you call emergency services when you're in a tunnel with bad luck?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image47.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "With the cell phone.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "With the emergency phone in the tunnel.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Make the most of a talk pole if you want to reach the emergency services.</p>\r\n<p>In this way, the emergency service always has the correct location.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What are you doing in case of a fire in a tunnel?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image48.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're going backwards.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You put on the four direction indicators.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You leave the car and leave the keys in the ignition.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Leave your vehicle as soon as possible and leave the keys in the ignition.</p>\r\n<p>For example, emergency services can easily move the vehicle if necessary.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The cyclist is no longer responding. What do you do first?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image22-2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "911 calls",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "See how the cyclist's doing.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Secure the place.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Each person involved in an accident must take the necessary measures to ensure the safety and smoothness of traffic. This means always place the danger triangle first.</p>\r\n<p>The danger triangle shall be placed in front of the vehicle approximately vertically, at a distance of at least 30 metres on the normal roads and at least 100 metres on the motorways, so that it is visible to the approaching drivers from a distance of about 50 metres.</p><p>Within the built-up area, where the distance of 30 metres cannot be observed, the danger triangle may be placed at a smaller distance and possibly on the vehicle.</p>\r\n<p>Then check the condition of the cyclist and call 112 if necessary.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The person is unconscious. What's the first priority?",
+      "image": "images/oefenvragen/AAM07.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Find out what his name is.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Wake him up.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Checking for airway clearance.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>In a unconscious person, the tongue can fall down the throat. The airway of the person keeps you free by turning the victim on the back and tilting the head backwards with the chin up.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The biker that was hit by a car asks for a painkiller. What are you doing?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image54.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can give me this.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't give this to me.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't give him this and offer him a bottle of water.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Drug administration is not an emergency. That is reserved for doctors and other medical professions. Other people who give medication are legally punishable.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This defective vehicle",
+      "image": "images/oefenvragen/lading-pech-ongeval-image46.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "must be on the bad track.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "may be in the unlucky port.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>On a motorway, you can leave a defective vehicle on the road. An unlucky strip is not necessarily a safe place.</p>\r\n<p>Always set your vehicle as far away from the lane as possible and wait as far away as possible from the lane for help, even in bad weather (behind the guardrail).\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What answer is correct?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image38.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "If I'm unlucky, I have to notify the police.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The danger triangle shall be at least 30 metres outside the built-up area.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The 4 direction indicator lamps shall be switched on in case of bad luck.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Each person involved in an accident must take the necessary measures to ensure the safety and smoothness of traffic. This means always place the danger triangle first.</p>\r\n<p>The danger triangle shall be placed in front of the vehicle, at a distance of at least 30 metres on normal roads and at least 100 metres on motorways, so that it is visible to the approaching drivers from a distance of about 50 metres.</p>\r\n<p>If you're unlucky, you can use the four direction indicators, but you shouldn't.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "There has been a serious accident and the fire department is already on the scene. What are you doing?",
+      "image": "images/oefenvragen/gevaar-image29.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You slow down and see how you can help.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You just keep driving.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You stop and offer your help.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You're required to provide the first aid in an accident. When the emergency services are on the scene, you just keep driving.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When can the lights of the Audi A4 be covered by the load?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image4.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Just during the day.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "As long as the lights aren't on, it's allowed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Never.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The load of a vehicle must never cover the lamps, even the number plate must remain legible at all times</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How many meters does the driver of this car have to place the danger triangle inside the built-up area?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image36.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 meters or less.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "At least 30 meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "At least 50 meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "At least 100 meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The danger triangle shall be placed in front of the vehicle, at a distance of at least 30 metres on normal roads and at least 100 metres on motorways, so that it is visible to the approaching drivers from a distance of about 50 metres.</p>\r\n<p>Within the built-up area, where the distance of 30 metres cannot be observed, the danger triangle may be placed at a smaller distance and possibly on the vehicle.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're on the bad track with car trouble. Is it safe to wait in the car?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image28.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>An unlucky strip is not necessarily a safe place.</p>\r\n<p>Always wait as far as possible from the lane for help, even in bad weather. \r\n  </p>\r\n<p>When you have to check something on the vehicle or when placing the danger triangle, you keep an eye on traffic and don't stall.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The load at the front of the Audi A1 may be",
+      "image": "images/oefenvragen/lading-pech-ongeval-image8.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Don't stick it out.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Thirty feet out.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Snap out six feet.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The load of a vehicle shall be such that, under normal conditions:</p>\r\n<ol><li>cannot impede the visibility of the driver;</li><li>cannot constitute a danger to the driver, the persons transported and the other road users;</li><li>cannot cause damage to the public road, its characteristics, to the works of art or to public or private property;</li><li>cannot drag or fall on public roads;</li><li>The stability of the vehicle cannot be compromised;</li><li>The lamps, reflectors and registration number cannot be made invisible.</li></ol>\r\n<p>In addition, the front load shall not be allowed to protrude outside the vehicle.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When should the police be notified?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image63.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "In every accident.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Always in an accident with physical damage.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "If you fail to fill out the European collision form.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Any person involved in an accident which has caused only physical damage must:</p>\r\n<p>1. If he is more than 15 years old, show his identity card or the evidence valid as such to other persons involved in the accident who request it;\r\n  </p>\r\n<p>2. Stay on the ground in order to make the necessary determinations jointly or, if there is no agreement between the Parties, to allow a qualified person to make such determinations. If no authorised person can be reached within a reasonable time, the persons concerned may report the accident as soon as possible, either at the nearest police or national guard office or at their place of residence or residence.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What restrictions should be taken into account when driving a \"place-saving\" spare wheel?",
+      "image": "images/oefenvragen/gevaar-image1.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't drive it on the motorway.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't pull a trailer anymore.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There is a maximum speed and maximum driving distance.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Less than 20% of the passenger cars are still equipped with a fully-fledged cyclist spare wheel.</p>\r\n<p>Most passenger cars have an emergency wheel with a narrow band, also called a \"homecoming\" . This band always has a speed limit. The maximum speed can be found on the band itself.</p>\r\n<p>Other vehicles are equipped with a repair kit. The system allows a small leak in the car tyre to be closed thanks to a chemical filler sprayed through the valve. With this system you can travel a few tens of kilometres at limited speed (not more than 80 km/h) to go to the (closest) garage for a repair or a new tire.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're on the motorway with bad luck.",
+      "image": "images/oefenvragen/lading-pech-ongeval-image44.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "invulAntwoord",
+        "fields": {
+          "zin": "Op hoeveel meter moet je de gevaarsdriehoek plaatsen? (Enkel getal invullen)",
+          "antwoord": "100"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The danger triangle shall be placed in front of the vehicle approximately vertically, at a distance of at least 30 metres on the normal roads and at least 100 metres on the motorways, so that it is visible to the approaching drivers from a distance of about 50 metres.</p>\r\n<p>Within the built-up area, where the distance of 30 metres cannot be observed, the danger triangle may be placed at a smaller distance and possibly on the vehicle.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "For medical reasons, the doctor forbids you to drive a car.",
+      "image": "images/oefenvragen/gevaar-image5.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can keep your license, but you can't drive.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to turn in your license the next day.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have four days to turn in your license.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The driver's licence must be included in this period within four days (saturdays, Sundays and public holidays) after the day on which the holder becomes aware of the defect or of the illness, return his driving licence to the service population of the municipality where he/she resides.</p>",
+    "givenAnswer": ""
+  }
+]

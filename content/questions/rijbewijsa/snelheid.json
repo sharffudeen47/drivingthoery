@@ -1,0 +1,1662 @@
+[
+  {
+    "questionArray": {
+      "question": "What do you have to do when the engine starts slipping?",
+      "image": "images/oefenvragen/AAM163.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Disconnect.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Brake!",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Gas!",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Release the front brake to relieve the front wheel and go pumping brake until you come to a standstill with an engine without ABS. On a motorcycle with ABS, the system will do it for you. Continue to brake hard when the ABS system starts operating.<span></span></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "On the motorway you can drive up to 120 km/h. Does this apply to everyone?",
+      "image": "images/oefenvragen/Snelheid-image76.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Not for vehicles and tow with an MTM exceeding 3,5 tonnes.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Not for vehicles and tow with an MTM of more than 7,5 tonnes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The speed of vehicles and towing with a maximum authorised mass of more than 3.5 tonnes is limited here to 90 km/h.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The speed limit is valid until",
+      "image": "images/oefenvragen/Snelheid-image35.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/F47.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/C45-30_170426_101030.png",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/F4b_170426_101025.png",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Speed restrictions or authorisations by means of this sign apply from the traffic sign to the next intersection or through a C45 traffic sign (end speed limitation).</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Beyond this sign inside the built-up area is the maximum permitted speed",
+      "image": "images/oefenvragen/Snelheid-image33.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This danger sign announces a place where many children come (150 meters further), but there is no speed limit attached. Drivers do moderate their speed, because of the presence of children on the public road.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How fast can you drive your motorcycle on this road outside built-up bowl?",
+      "image": "images/oefenvragen/Snelheid-image37_170721_214505.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "70 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "90 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p>The lower sign +3,5T applies to the speed sign of 50 km/h.<br></p>\r\n<p>Consequently, the maximum permitted speed on this road is 70 km/h except for vehicles with a maximum authorised mass of 3,5T, they have a maximum authorised speed of 50 km/h.\r\n  \r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How fast do you have to be able to drive a vehicle to drive the motorway?",
+      "image": "images/oefenvragen/Snelheid-image67.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "70 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "90 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "120 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The minimum speed on the motorway is 70 km/h.</p>\r\n<p>Your vehicle must also be able to reach the speed of 70 km/h on a horizontal road.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How fast can you drive on the elevated decor?",
+      "image": "images/oefenvragen/Snelheid-image27.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This designation sign announces an elevated facility.<br></p>\r\n<p>On raised devices, a driver shall be twice as careful and shall approach them only at moderate speed so that he or she drives over them at a speed not exceeding 30 km/h. Catching up on each left is forbidden and, moreover, he may not stand or park on it unless there is a sign that it is allowed.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The visibility is limited by fog to less than 50 metres. What are you doing?",
+      "image": "images/oefenvragen/gevaar-image22-2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're not doing anything special.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You slow down.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're slowing down as fast as you can.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You are not obliged to drive the maximum allowed speed at all times. On the other hand, you are obliged to adapt your speed to the circumstances. In weather conditions with poor visibility you will have to drive slower. In these circumstances, avoid sudden braking, as the underlying traffic cannot detect this in time.</p>\r\n<p>The fog lights shall be used in fog or snowfalls that reduce visibility to less than 100 m and in strong rain. These lamps shall not be used in any other circumstances.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The bus stopped at its stop.",
+      "image": "images/oefenvragen/Snelheid-image45_170511_084625.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You'll continue at maximum allowed speed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You drive at a moderate speed.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The driver shall moderate his or her speed when driving along a car, a bus, a trolleybus, a minibus or a railway vehicle which is stationary to allow passengers to board or exit.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're approaching the curve too fast. When do you slow down?",
+      "image": "images/oefenvragen/Snelheid-image45.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "For the turn.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "In the bend.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "After the turn.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Always slow down before the bend, so you can speed up when the bend goes out.</p>\r\n<p>By braking in the bend, you increase the chance of slipping.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is the maximum allowed speed here?",
+      "image": "images/oefenvragen/Verkeersborden-image139.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "70 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "90 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The blue underboard with the entry \"P'+3,5T' shall mark the sign \"P'70T' above and shall be valid only for vehicles with an MTM of 3,5 tonnes or more.</p>\r\n<p>The weight of a motorcycle is never more than 3.5 tons MTM.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "After this road sign the maximum allowed speed in Flanders is",
+      "image": "images/oefenvragen/Snelheid-image49.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "70 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "90 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This sign indicates the administrative border of the municipality and does not affect speed limits.<br></p>\r\n<p>You drive outside the built-up area, so a maximum of 70 km/h in Flanders. That's true since 1/1/2017.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to leave the motorway. What are you doing?",
+      "image": "images/oefenvragen/Snelheid-image78.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Now you're gonna slow down and turn on the direction indicator.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You set up the direction indicator and slow down gradually on the exit.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>At about 300 to 400 meters before the exit you should set the direction indicator (calling traffic behind), but only on the exit you start to brake (not to hinder the rear beams on the right lane of the motorway).</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You drive inside the built-up area.",
+      "image": "images/oefenvragen/Snelheid-image16.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "invulAntwoord",
+        "fields": {
+          "zin": "Hoe snel mag je in deze straat rijden? (Enkel getal invullen)",
+          "antwoord": "20"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>In a residential area, the speed is limited to 20 km per hour.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What's path control?",
+      "image": "images/oefenvragen/image117.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A function in the car to maintain a constant speed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A function in the car to monitor the driving style.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A longer distance control of average speed.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Trajectory control is a system where the average speed is measured over a longer distance. Based on camera dynamometers reading the plate at the beginning and end of the trajectory. If the vehicle is moving too fast, this will be passed on to the federal police who will draw up a PV.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How fast can you drive on this road? (From the road sign)",
+      "image": "images/oefenvragen/Snelheid-image81_170528_143509.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "70 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "90 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Within the built-up area the speed is limited to 50 km per hour.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You drive inside the built-up area.",
+      "image": "images/oefenvragen/Snelheid-image32.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "invulAntwoord",
+        "fields": {
+          "zin": "Hoe snel mag je in deze straat rijden? (Enkel getal invullen)",
+          "antwoord": "30"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>In a cycling street the speed is limited to 30 km per hour.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is the maximum allowed speed outside the built-up area in the Walloon region, on a single lane per direction?",
+      "image": "images/oefenvragen/Snelheid-image90.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "70 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "90 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Only in Flanders has the maximum speed outside the built-up area (since 1/1/2017) been reduced to 70 km/h.</p>\r\n<p>In the Walloon Region, the speed remains outside the built-up area 90 km/h.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The speed limit is valid until",
+      "image": "images/oefenvragen/Snelheid-image24.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "and with the next intersection",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/F4b.png",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/C45-30.png",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>From the \"P' zone sign to the \"P' end zone sign', it is prohibited to drive at a speed exceeding 30 km/h.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You cross a cycling race. What do you have to do?",
+      "image": "images/oefenvragen/Snelheid-image65.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stop!",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Escape and stop.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Slow driving.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When approaching a group of riders participating in a cycling race, each driver must immediately egress and stop.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "2x2 lanes with a centre-berm. Your speed outside the built-up area in the Walloon Region is",
+      "image": "images/oefenvragen/Snelheid-image69-2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "70 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "90 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "120 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If a public road has four lanes with a centre-berm, the speed outside the built-up is 120 km/h, unless signs indicate a different speed.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is the maximum speed allowed in this street within the built-up area?",
+      "image": "images/oefenvragen/Snelheid-image11.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "5 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p>The entry \"km' on the road sign is optional.<br></p>\r\n<p>The same sign indicating \"R'5' means that access is prohibited for drivers of vehicles weighing more than 5 tonnes.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to drive on the motorway. Is your speed therefore limited to 50 km/h?",
+      "image": "images/oefenvragen/Snelheid-image75.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The road sign, supplemented by a white underboard with a black arrow, only covers the right exit.</p>\r\n<p>As a result, you can drive faster than 50 km/h (maximum 120 km/h).\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This speed limitation is",
+      "image": "images/oefenvragen/Snelheid-image39.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "always valid if the sign lights up.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only valid during school hours.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This sign is called a signage with variable information or a variable board and should only be observed if it lights up.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "For which drivers is the speed 50 km/h?",
+      "image": "images/oefenvragen/Snelheid-image75.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only for drivers taking the exit.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only for drivers driving straight ahead.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "For all drivers.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Where a sign only covers an exit to the right of the lane divided into lanes, it shall be supplemented by a white underboard with a black arrow.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "On this road in Wallonia outside of built-up area is the maximum permitted speed",
+      "image": "images/oefenvragen/Snelheid-image1.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "70 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "90 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "120 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Outside the built-up area in Wallonia, a maximum speed of 90 km/h outside the built-up area applies.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're driving this road inside the built-up area.",
+      "image": "images/oefenvragen/Snelheid-image64.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "invulAntwoord",
+        "fields": {
+          "zin": "Wat is hier de maximaal toegelaten snelheid? (Enkel getal invullen)",
+          "antwoord": "50"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means that only motor vehicles are allowed, except for<br></p>\r\n<p>-mopeds,<br>- agricultural vehicles,<br>- towing of carnival vehicles,<br>- quadricycles without passenger compartment.</p>\r\n<p>However, the board does not say anything about speed. The maximum permitted speed depends on whether the motorway is inside or outside the built-up area or the presence of signs relating to speed.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're approaching a flash pole. What are you doing?",
+      "image": "images/oefenvragen/gevaar-image32.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You slow down for a while, you never know.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're keeping a safe distance from your front.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're warning your opponents that there's a flash camera.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>No driver shall interfere with the normal course of other drivers by driving abnormally slowly when there is no valid reason to do so or by suddenly braking when this is not required for safety reasons.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How fast can you drive past the intersection at the traffic lights?",
+      "image": "images/oefenvragen/Snelheid-image41.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "70 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Speed restrictions apply from the traffic sign to the next intersection.<br></p>\r\n<p>You are in the built-up area, so after the next crossing the maximum allowed speed is 50 km/h unless the sign of 70 km/h is repeated after the crossing.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Where do you give the best gas?",
+      "image": "images/oefenvragen/AAM176.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "For the turn.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "In the bend.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "After the turn.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Motorcyclists can't afford to slow down too much while tilting the bend. For the motorcyclist it is comfortable to speed up when leaving the bend.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is the maximum allowed speed outside the built-up area in the Walloon Region?",
+      "image": "images/oefenvragen/Snelheid-image17-2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "70 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "90 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The maximum allowed speed outside the built-up area is 90 km/h in the Walloon Region.\r\n</p>\r\n<p> In Flanders that is 70 km/h since 1/1/2017.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The lane is slippery. What are you doing?",
+      "image": "images/oefenvragen/gevaar-image26-2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You set the four direction indicators.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You just keep driving.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You'll take into account that the braking distance will be longer.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>With a smooth surface, your braking distance will increase considerably.</p>\r\n<p>Think of a slide, for example.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Beyond these dynamic signs",
+      "image": "images/oefenvragen/Snelheid-image74.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "you can drive up to 70 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "it is recommended to drive 70 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You must drive at least 70 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>These signs are called \"sustainable information\" or \"sustainable or dynamic board\" and should only be observed if they are illuminated. The maximum speed shall apply to drivers on the lane below the variable sign.<br></p>\r\n<p>This applies to all drivers up to 70 km/h.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You drive into a fog bank. What are you doing?",
+      "image": "images/oefenvragen/gevaar-image20.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're braking immediately.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're not slowing down.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You slow down.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If you brake immediately, there is a danger that the traffic behind will not be able to slow down in time.</p>\r\n<p>It is therefore better to slow down gradually.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How do you keep a safe distance at your front?",
+      "image": "images/oefenvragen/Openbare-weg-markeringen-image36.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're two seconds away.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You keep one car length away.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You keep two car lengths away.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're at least 20 meters away.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The two-second rule is a rule of thumb to estimate a safe tracking distance under normal conditions. In case of heavy rain, smoothness by freezing or snow, you should apply the three-second rule.</p>\r\n<p>The two seconds rule basically means you're two seconds behind your lead. The track distance depends on the speed at which you drive.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Does the speed limit apply in zone 30 only during school hours?",
+      "image": "images/oefenvragen/Snelheid-image20.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>It's a fixed sign, so it must always be respected.<br></p>\r\n<p>From the \"P' zone sign to the \"P' end zone sign', it is prohibited to drive at a speed exceeding 30 km/h.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In this residential area within the town the speed is limited to",
+      "image": "images/oefenvragen/Snelheid-image17.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This sign looks like a plate of .. .. or .. . ..inherited .. ..but it is not.</p>\r\n<p>Within the built-up area the speed is limited to 50 km/h, unless there are other signs that require you to adjust your speed.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "On this road in Flanders outside the town is the maximum speed allowed",
+      "image": "images/oefenvragen/Snelheid-image1.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "70 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "90 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "120 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Outside the built-up area in Flanders, a maximum speed of 70 km/h outside the built-up area applies.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is the maximum allowed speed outside the built-up area in Flanders?",
+      "image": "images/oefenvragen/grensbord.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "70 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "90 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "120 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Since 1/1/2017, outside the built-up area, the maximum speed in Flanders has been reduced to 70 km/h.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How fast can you drive past this sign?",
+      "image": "images/oefenvragen/Snelheid-image66_170528_140748.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "At the same maximum allowed speed as for the sign.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This sign only warns about working and does not impose speed limitation.</p>\r\n<p>Even though there is no speed limit down the road, you have to adjust your speed to the conditions.\r\n  </p>\r\n<p>In particular, you must never endanger staff working for road maintenance.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This speed limitation applies",
+      "image": "images/oefenvragen/Snelheid-image18.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "until the next intersection.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "to the sign \"end zone'.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "until the end of the works.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Speed limits or authorisations by means of this sign apply from the traffic sign to the next intersection.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "On Flemish territory the speed on the motorway is",
+      "image": "images/oefenvragen/Snelheid-image71-2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "70 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "120 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "depending on the signs.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>There is no minimum or maximum speed on a motorway.</p>\r\n<p>So you're gonna have to look out for signs that tell you how much you can drive.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You drive inside the built-up area.",
+      "image": "images/oefenvragen/Snelheid-image88_170511_100603.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "invulAntwoord",
+        "fields": {
+          "zin": "Hoe snel mag je voorbij dit bord rijden? (Enkel getal invullen)",
+          "antwoord": "30"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>On elevated furnishings the speed is limited to 30 km per hour.<br></p>\r\n<p>On raised devices, a driver shall be twice as careful and shall approach them only at moderate speed so that he or she drives over them at a speed not exceeding 30 km/h. Catching up on each left is forbidden and, moreover, he may not stand or park on it unless there is a sign that it is allowed.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "On this road in the Walloon region the maximum speed allowed is outside the built-up area",
+      "image": "images/oefenvragen/Snelheid-image51.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "70 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "90 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "120 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p>Outside the built-up area the speed is limited to 90 km/h in the Walloon Region, unless there are minimum 2x2 lanes, separated by a middle beam. On these roads the maximum speed is 120 km/h in both the Flemish and Walloon regions.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is the maximum allowed speed in a bicycle street?",
+      "image": "images/oefenvragen/Snelheid-image32.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Step foot",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The blue sign indicates you're going into a bicycle street. The maximum speed in a cycling street is 30 km/h.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The car in front of you is a bit uncertain. What are you doing?",
+      "image": "images/oefenvragen/gevaar-image9.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're claxing to warn other drivers.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You just drive like you always do.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You keep a little more distance and keep a close eye.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Everyone had to learn how to drive. With father, mother or driving school.</p>\r\n<p>When approaching a teaching vehicle, you better take a little more distance. Please also note that in most cases it is a novice driver behind the wheel.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The speed limit is valid until",
+      "image": "images/oefenvragen/Snelheid-image35.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the end of the works.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "and the next intersection.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the end of zone 30.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Speed limits or authorisations by means of this sign apply from the traffic sign to the next intersection.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This speed limitation applies",
+      "image": "images/oefenvragen/Snelheid-image21.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "7h to 9h and 15h to 17h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only on school days.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Always.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>It's a fixed sign, so it must always be respected.<br></p>\r\n<p>From the \"P' zone sign to the \"P' end zone sign', it is prohibited to drive at a speed exceeding 30 km/h.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're on the motorway. How fast can you drive past these signs?",
+      "image": "images/oefenvragen/Snelheid-image73.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "70 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "90 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "120 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>These signs are called \"sustainable information\" or \"sustainable board\" and should only be observed if they are illuminated. The maximum speed shall apply to drivers on the lane below the variable sign.<br></p>\r\n<p>The extreme right-hand strip is reserved for \"Bus\" and \"Taxi.\"\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How fast can you pass the signs on the motorway?",
+      "image": "images/oefenvragen/Snelheid-image80_170528_143417.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "120 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "90 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>These signs are called \"sustainable information\" or \"sustainable board\" and should only be observed if they are illuminated.<br></p>\r\n<p>The maximum speed shall apply to drivers on the lane below the variable sign.</p>",
+    "givenAnswer": ""
+  }
+]

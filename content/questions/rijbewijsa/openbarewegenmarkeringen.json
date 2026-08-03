@@ -1,0 +1,750 @@
+[
+  {
+    "questionArray": {
+      "question": "Can two bikers ride side by side?",
+      "image": "images/oefenvragen/AAM131.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When motorcyclists with at least two in a group ride on a road with lanes, they shall not drive in a row; they may drive in two parallel rows in the same lane, with a sufficient safety distance between them.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Should a group of 15 motorcyclists be accompanied by 2 road captains?",
+      "image": "images/oefenvragen/AAM134.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Motorcyclists travelling in a group of more than 50 participants shall be accompanied by at least two road captains. Groups of 15 to 50 participants may be accompanied by at least two road captains.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "A group of more than 50 motorcyclists must be accompanied by",
+      "image": "images/oefenvragen/AAM133.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Two road captains.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Four road captains.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Six road captains.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Motorcyclists travelling in a group of more than 50 participants shall be accompanied by at least two road captains. Groups of 15 to 50 participants may be accompanied by at least two road captains.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What do you do when you can't avoid a well cover in a bend?",
+      "image": "images/oefenvragen/AAM184.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Brake with the front brake.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Brake with the rear brake.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Adjust the engine and return it after the well cover.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If you drive the engine at any speed, you'll be tilted. If you are leaning over a well cover - especially in the case of rain - the chance is considerable that you can slide away (front) wheel and you can go down. By bringing the engine more upright you reduce that chance considerably.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can a group of 15 motorcyclists be accompanied by 2 road captains?",
+      "image": "images/oefenvragen/AAM136.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Motorcyclists travelling in a group of more than 50 participants shall be accompanied by at least two road captains. Groups of 15 to 50 participants may be accompanied by at least two road captains.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Do you have to drive in group?",
+      "image": "images/oefenvragen/AAM127.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When motorcyclists with at least two in a group ride on a road with lanes, they shall not drive in a row; they may drive in two parallel rows in the same lane, with a sufficient safety distance between them<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is it allowed to do a wheelie on the public road?",
+      "image": "images/oefenvragen/AAM145.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Each driver must be able to steer and have the necessary body fitness and knowledge and driving skills. He must always be able to carry out all the necessary driving movements and keep his vehicle or his animals in constant control.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "If you're driving with 20 people in group",
+      "image": "images/oefenvragen/AAM131.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You must be accompanied by two road captains.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You may be accompanied by two road captains.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Motorcyclists travelling in a group of more than 50 participants shall be accompanied by at least two road captains. Groups of 15 to 50 participants may be accompanied by at least two road captains.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive a three-wheeled motorcycle straight ahead?",
+      "image": "images/oefenvragen/Verkeersborden-image166.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Access to motorways shall be prohibited:</p>\r\n<p>pedestrians, drivers of bicycles, mopeds and animals;\r\n  </p>\r\n<p>to drivers of vehicles or tow vehicles which cannot reach 70 km/h on a horizontal road;\r\n  </p>\r\n<p>to the drivers of vehicles towing another vehicle with an emergency coupling or an auxiliary coupling;\r\n  </p>\r\n<p>to drivers of quadricycles with engine without passenger compartment;\r\n  </p>\r\n<p>to drivers of agricultural vehicles.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Where do you get the best riding your motorcycle when you're driving alone?",
+      "image": "images/oefenvragen/AAM125.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Position 1",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Position 2",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Position 3",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You should be at 2/3 of the lane, so you are best visible to other road users.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive a quad up the motorway?",
+      "image": "images/oefenvragen/AAM25.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Access to motorways shall be prohibited:</p>\r\n<p>pedestrians, drivers of bicycles, mopeds and animals;\r\n  </p>\r\n<p>to drivers of vehicles or tow vehicles which cannot reach 70 km/h on a horizontal road;\r\n  </p>\r\n<p>to tow another vehicle to drivers of vehicles with an emergency coupling or with an auxiliary coupling;\r\n  </p>\r\n<p>to drivers of quadricycles with engine without passenger compartment;\r\n  </p>\r\n<p>to drivers of agricultural vehicles.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "A group of 55 motorcyclists",
+      "image": "images/oefenvragen/AAM06.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "may be accompanied by two road captains.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "must be accompanied by two road captains.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Motorcyclists travelling in a group of more than 50 participants shall be accompanied by at least two road captains. Groups of 15 to 50 participants may be accompanied by at least two road captains.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The bikers drive in a jig.",
+      "image": "images/oefenvragen/AAM132.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "That's correct.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "That's wrong.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When motorcyclists with at least two in a group ride on a road with lanes, they shall not drive in a row; they may drive in two parallel rows in the same lane, with a sufficient safety distance between them.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is it allowed to do a wheelie on the public road?",
+      "image": "images/oefenvragen/AAM146.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only inside built-up area.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only outside built-up area.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Each driver must be able to steer and have the necessary body fitness and knowledge and driving skills. He must always be able to carry out all the necessary driving movements and keep his vehicle or his animals in constant control.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive the A1/A2/A motorway with a provisional license?",
+      "image": "images/oefenvragen/Openbare-weg-image9.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, except between 10:00 and 6:00.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Access to motorways shall be prohibited:</p>\r\n<p>pedestrians, drivers of bicycles, mopeds and animals;\r\n  </p>\r\n<p>to drivers of vehicles or tow vehicles which cannot reach 70 km/h on a horizontal road;\r\n  </p>\r\n<p>to the drivers of vehicles towing another vehicle with an emergency coupling or an auxiliary coupling;\r\n  </p>\r\n<p>to drivers of quadricycles with engine without passenger compartment;\r\n  </p>\r\n<p>to drivers of agricultural vehicles.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You get to ride in group like this?",
+      "image": "images/oefenvragen/AAM129.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When motorcyclists with at least two in a group ride on a road with lanes, they shall not drive in a row; they may drive in two parallel rows in the same lane, with a sufficient safety distance between them.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is this group driving correctly on the lane?",
+      "image": "images/oefenvragen/AAM130.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When motorcyclists with at least two in a group ride on a road with lanes, they shall not drive in a row; they may drive in two parallel rows in the same lane, with a sufficient safety distance between them.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "A group of 20 motorcyclists",
+      "image": "images/oefenvragen/AAM132.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "may be accompanied by two road captains.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "may be accompanied by two signalers.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Motorcyclists travelling in a group of more than 50 participants shall be accompanied by at least two road captains. Groups of 15 to 50 participants may be accompanied by at least two road captains.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive two bikes side by side?",
+      "image": "images/oefenvragen/AAM128.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When motorcyclists with at least two in a group ride on a road with lanes, they shall not drive in a row; they may drive in two parallel rows in the same lane, with a sufficient safety distance between them.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the driver drive a motorcycle on the coloured strip?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image9.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A bicycle suggestions strip is part of the lane.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can a driver drive you A1 on this public road?",
+      "image": "images/oefenvragen/Openbare-weg-image90.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Only motor vehicles and their trailers, with the exception of mopeds, agricultural vehicles and tows of fairground vehicles, as well as quadricycles without passenger compartment, shall be allowed to travel on motorways.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Should a group of 60 motorcyclists be accompanied by 2 road captains?",
+      "image": "images/oefenvragen/AAM05.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Motorcyclists travelling in a group of more than 50 participants shall be accompanied by at least two road captains. Groups of 15 to 50 participants may be accompanied by at least two road captains.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Where do you drive the motorcycle?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image7.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Extremely right of the lane, as close to the gutter as possible.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "As right on the lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "He may use the entire width of the lane on which he drives.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The driver of a motorcycle may travel on a lane divided into lanes over the whole width of the lane on which he is driving. It is the whole of the vehicle, the driver, the passenger and the load to be taken into account to determine the location of the motorcycle.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive two motorcycles right next to each other?",
+      "image": "images/oefenvragen/AAM124.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When motorcyclists with at least two in a group ride on a road with lanes, they shall not drive in a row; they may drive in two parallel rows in the same lane, with a sufficient safety distance between them.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you drive your motorcycle on the motorway?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image67.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Access to motorways shall be prohibited:</p>\r\n<p>pedestrians, drivers of bicycles, mopeds and animals;\r\n  </p>\r\n<p>to drivers of vehicles or tow vehicles which cannot reach 70 km/h on a horizontal road;\r\n  </p>\r\n<p>to the drivers of vehicles towing another vehicle with an emergency coupling or an auxiliary coupling;\r\n  </p>\r\n<p>to drivers of quadricycles with engine without passenger compartment;\r\n  </p>\r\n<p>to drivers of agricultural vehicles.\r\n</p>",
+    "givenAnswer": ""
+  }
+]

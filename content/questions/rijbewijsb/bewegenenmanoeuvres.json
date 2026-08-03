@@ -1,0 +1,1608 @@
+[
+  {
+    "questionArray": {
+      "question": "What are you doing in this situation?",
+      "image": "images/oefenvragen/gevaar-image12.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're catching up with the cyclists.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're slowing down.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You quit.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><b>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</b></p><p>Overtaking is forbidden here given the continuous white stripe that divides the lane into lanes.</p>\r\n<p>Stopping without a valid reason is also prohibited. In this case, you will have to keep driving slowly behind the cyclists until the road marking becomes an interrupted step and the lane is free over a sufficiently long distance.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When overtaking the cyclist inside built bowl you should minimum",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image66.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Leave a five-foot radius.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "About five feet away.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Leave two meters away.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You must leave a lateral distance of at least one metre between your vehicle and pedestrians, cyclists or driver of a two-wheeled moped inside built-up area, outside built-up area that is 1.5 meters.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the green car catch up with the brown pickup on the right?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image98.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The catch-up is on the left. The catch-up is only done on the right when the driver to catch up has indicated that he wants to turn left and has gone left or has set up a left to perform this movement. </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You drive the blue car and you want to turn left.",
+      "image": "images/oefenvragen/Hierarchie-image189.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'm doing this for the cop.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'm doing this behind the cop.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'm waiting because I can't drive now.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The arm is placed upright, means stopping for all road users, except for those who are at a crossroads and who must therefore be freed.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What do you do if you can't leave a foot of lateral distance when you're catching up?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image70.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're claxing.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You slow down and drive by foot.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't catch up.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You must leave a lateral distance of at least one metre between your vehicle and the pedestrians.<br>If this minimum distance cannot be respected, the driver must only drive step foot and, if necessary, stop.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You have to get the left direction indicator to drive past this obstacle.",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image128.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Right.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only if someone's behind you.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Wrong.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Before carrying out a manoeuvre or movement requiring a lateral displacement or causing a change of direction, the driver shall make his intention sufficiently known to the direction indicators when fitted with the vehicle or, if not and if possible, by a sign with the arm. This indication shall cease as soon as the lateral displacement or change of direction is performed.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "To turn left",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image16.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Take the lane with the arrow to the left.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You must go left immediately.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to keep driving here.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>White pre-sorting arrows indicate the lane to be followed by the drivers to drive in the direction indicated by the arrows. \r\n  </p>\r\n<p>In addition, at the intersection, drivers must follow the or one of the directions indicated in the lane in which they are located.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the green car overtake the blue car in this situation on the right?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image99.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The catch-up is on the left. The catch-up is only done on the right when the driver to catch up has indicated that he wants to turn left and has gone left or has set up a left to perform this movement.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The vehicle ahead of you is turning left.",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image102.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't catch up on the right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can catch up on the right if you're not on the bike path.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can catch up on the right when his direction indicator gets up.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The catch-up is on the left. The catch-up is only done on the right when the driver to catch up has indicated that he wants to turn left and has gone left or has set up a left to perform this movement.</p><p><strong>The bike path is not part of the lane, so you will never be allowed to drive on it.</strong></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to turn left, how do you cross here?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image105.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "For each other (cross left).",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Straight (cross right).",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The cross is done on the right.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you catch the white car on the left?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image79.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When a continuous and interrupted line is drawn side by side, the driver shall only take into account the line on his side.</p>\r\n<p>However, drivers who have exceeded these stripes to catch up may again cross them in order to resume their normal position on the lane.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "At the next intersection you want to turn right",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image31.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You sort for the bus lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You sort for the special overrideable bed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You keep driving this lane.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The blue sign indicating bus indicates a special overrideable bed. It is prohibited to drive on a special overrideable bed when changing direction.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When catching up",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image41.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can use the left direction indicator.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The left direction indicator shall remain up during the catching up.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The left direction indicator must be turned off as soon as you have moved left.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When catching up, the driver must make his intention - to move to the left - sufficiently known by means of the direction indicators.</p>\r\n<p>This indication shall cease as soon as the lateral displacement has been performed.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "At the crossing on a narrow road",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image107.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Must wait for the counter.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can use the ground-floor berm.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If crossing is not easy due to the width of the lane, the driver may use the ground edge provided that he does not endanger road users who are there.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "These pedestrians must be on the lane to continue their journey. How many meters should you leave at least when you drive past the built-up area?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image73.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "0.5 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "1 meter",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "2 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When passing a barrier which requires pedestrians to pass on the lane, drivers must leave a free space of at least one metre inside and at least 1,5 metres outside of the building. If this requirement cannot be complied with and a pedestrian is at the obstacle, the driver shall not pass that obstacle faster than step foot.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The moon white light is blinking. Can you catch up with this vehicle on this road?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image43.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>It shall be prohibited to catch up on the road only if it is not equipped with lamps and/or barriers.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you turn left at the intersection?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image11.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The blue round sign obliges you to drive straight ahead. Turn left and right is not allowed here.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is right-wing overtaking allowed past this sign?",
+      "image": "images/oefenvragen/C35.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, always.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if the vehicle turns left for you.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This sign means: From the road sign to the next intersection, prohibit a cart or a vehicle with more than two wheels from catching up on the left.</p>\r\n<p>You may overtake right when the vehicle turns left in front of you and has already indicated this with the direction indicator and has positioned itself to the left.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you catch the cyclist?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image40.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if I leave at least a foot of lateral distance.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The second sign means: this is a bicycle street. In a cycling street it is forbidden to catch up with cyclists.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to turn right at this intersection, but the view is limited. What are you doing?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvresimage45.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'll stay close enough and see if traffic's coming.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'm stopping, even if no traffic is coming.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'm accelerating lightly so I can insert quickly.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I slow down and drive as far as I can to see the traffic coming.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The driver crossing the intersection shall be double-wise to prevent all accidents. </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you keep driving on this lane after catching up with the white car?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image63.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You're allowed to choose lanes in the event of heavy traffic.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to turn left, how do you cross here?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image105_170415_124716.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Cross links.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Cross right.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The cross is done on the right.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The car stopped at the crossing. Can you catch up here?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image75.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The left-hand overtaking of a truss, a two-wheeled motor vehicle or a vehicle with more than two wheels shall be prohibited when the driver stops for a pedestrian crossing point or a cross-over point for cyclists and drivers of two-wheeled mopeds or approaches these crossing points in places where traffic is not regulated by a qualified person or by traffic lights.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you catch up with the cyclists at the next intersection?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image65.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, always.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if there's no counter.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A cyclist can be caught up in the vicinity of a crossing.</p>\r\n<p>However, you must leave a lateral distance of at least one metre between your vehicle and the cyclist.\r\n  </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When catching up on the left, turn off the left direction indicator again as soon as",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image87.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You've moved sufficiently to the left.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "your vehicle is next to the vehicle to be overtaken.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You overtaken the vehicle.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You've taken your place on the right side of the lane.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The direction indicator lamps shall be switched off as soon as the lateral displacement has occurred.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This cyclist is going to turn left. Can the car overtake the white line?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image48.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The catch-up is on the left. However, the catch-up is done on the right when the driver to catch up has indicated that he wants to turn left and has turned left or has set up a left to perform this movement.</p>\r\n<p>The continuous line only indicates the edge of the lane. It is allowed to use the verges at the time of catching up and crossing without endangering other road users.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Your child is being taken to the hospital in an ambulance. The ambulance overtakes a vehicle over a continuous white stripe. Can you follow the ambulance?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image115.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A priority vehicle with blue lights and sirens must not always comply with traffic rules.</p>\r\n<p>However, as a driver of a car, you must comply with traffic rules at all times.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you catch the vehicle for you?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image42.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><b>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</b></p><p>A continuous line means that any driver is prohibited from crossing it.</p>\r\n<p>The provisional markings (orange) make the other white longitudinal markings placed in the same position worthless.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When the roundabout hits up",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image24_170413_195828.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The right direction indicator shall be switched on.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the right direction indicator may be switched on.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The left direction indicator shall be switched on.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "may turn on the left direction indicator.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving a roundabout is considered to be a change of direction where direction indicators are not to be used.</p>\r\n<p>Leaving a roundabout is a change of direction where direction indicators must be used.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the car pass the vehicle on the left lane for you?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image71.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, catching up on the right is forbidden.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If drivers follow the directions of the road signs and the direction of travel (F13 and F15), speeding up of the vehicles in one lane or traffic congestion in relation to the vehicles in another lane or traffic jams shall not be considered as catching up.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You drive the white car and you want to turn left.",
+      "image": "images/oefenvragen/Hierarchie-image184.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'm doing this for the cop.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'm doing this behind the cop.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'm waiting because I can't drive now.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The driver turning to the left shall carry out the movement as wide as possible at the intersections so that he drives the entered lane to the right.</p>\r\n<p>The arm (s) stretched horizontally means stopping for road users approaching from directions which cross them designated by the arm or arms.<br></p>A simple rule that you can remember: You see the cop's belly or his back, you stop!",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The car wants to catch up with the cyclist inside built-up bowl.",
+      "image": "images/oefenvragen/image15-2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "invulAntwoord",
+        "fields": {
+          "zin": "Hoeveel meter zijdelingse afstand moet er minimaal zijn? (Enkel getal invullen)",
+          "antwoord": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You must leave a lateral distance of at least one metre between your vehicle and pedestrians, cyclists or driver of a two-wheeled moped inside built-up area, outside built-up area that is 1.5 meters.<br></p>\r\n<p>If you can't keep a metre of lateral distance, you can only drive past it step foot.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you catch up with this cart on the left?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image59.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>To make up for the left, each driver must ensure that he can do so without danger:</p>\r\n<p>(a) the road is free over a sufficient distance to avoid any danger of accidents;\r\n  </p>\r\n<p>(b) that no retarder has already begun to catch up;\r\n  </p>\r\n<p>(c) that he may take his place on the right without hindering the other drivers;\r\n  </p>\r\n<p>(d) that he can catch up in a very short time.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The cyclist stretched his arm to the left and now he also deviates. Can you catch him on the right side of the lane?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image100.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The catch-up is on the left. The catch-up is only done on the right when the driver to catch up has indicated that he wants to turn left and has gone left or has set up a left to perform this movement. </p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This agricultural vehicle brings the cyclist into the built-up area.",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-Afbeelding9.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "invulAntwoord",
+        "fields": {
+          "zin": "Hoeveel meter zijdelingse afstand moet dit landbouwvoertuig laten? (Enkel getal invullen)",
+          "antwoord": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You must leave a lateral distance of at least one metre between your vehicle and pedestrians, cyclists or driver of a two-wheeled moped inside built-up area, outside built-up area that is 1.5 meters.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Both vehicles want to turn left.",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image115_170529_205030.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "One must cross right.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "One must cross left.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "One can choose how to cross.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The cross is done on the right.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When inserting on the motorway",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image50.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the white car shall give priority to the transit traffic.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The white car takes precedence over the transit traffic.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Road change is a maneuver. In the event of a manoeuvre, the driver shall give priority to all other road users.</p>\r\n<p>Moreover, there will always be a reverse triangle on the motorway driveway.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The truck turns right and takes its turn. What are you doing?",
+      "image": "images/oefenvragen/gevaar-image3.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're claxing because he can't do this.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're blinking with the mains.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You give the driver the space to manoeuvre.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When you turn right, you are obliged to drive as right as possible and take your turn as short as possible.</p>\r\n<p>However, larger car dynamometers, such as this truck, may first move to the left before hitting the right.\r\n  </p>\r\n<p>You have to take that into account and give them that place.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How should the vehicles cross?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image116.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Left",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Right",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The cross is done on the right.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to catch up. What do you have to do before you change lanes?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image83.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "First you look in the mirrors at the traffic behind you.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're gonna set your direction indicator first.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>To make up for the left, each driver must ensure that he can do so without danger:</p>\r\n<p>(a) the road is free over a sufficient distance to avoid any danger of accidents;\r\n  </p>\r\n<p>(b) that no retarder has already begun to catch up;\r\n  </p>\r\n<p>(c) that he may take his place on the right without hindering the other drivers;\r\n  </p>\r\n<p>(d) that he can catch up in a very short time.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "At the next intersection you want to turn right.",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image15.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The cyclist has priority.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The driver changing direction shall give priority to drivers and pedestrians following other parts of the same public road. On a continuous cycle path the cyclist always takes priority.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The vehicle for you is slow. Can you catch him on the left?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image86.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if there's no counter.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The sign indicates that it is prohibited to catch up with a car or a vehicle with more than two wheels on the left.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This piece",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image44.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Never catch up.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Never catch up at intersections with priority on the right.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can catch up at all intersections.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>It's forbidden to catch up at intersections where you have to give priority.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Are the two vehicles turning left right?",
+      "image": "",
+      "video": "fvzIU9MP6Ec"
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p>The cross is done on the right.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "At this intersection",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image5.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can only turn right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to turn right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to stay to the right of the middle island.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Meaning sign: Obligation to follow the direction indicated by the arrow. The position determines the position of the arrow.</p>\r\n<p>When the road sign (which represents an arrow not bent) is placed on an obstacle, it means that the direction indicated by the arrow must be passed.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the car move a lane to the right on your left after he overtakes you?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image116.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><b>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</b></p><p>A continuous line means that any driver is prohibited from crossing it.</p>\r\n<p>The provisional markings (orange) make the other white longitudinal markings placed in the same position worthless.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You want to catch up with the truck, but you see someone approaching you in the left side mirror. What are you doing?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image85.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You gotta let that car go first.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You turn the direction indicator to the left and move up when that car can move.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You turn the direction indicator to the left, then you have priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>To make up for the left, each driver must ensure that he can do so without danger:</p>\r\n<p>(a) the road is free over a sufficient distance to avoid any danger of accidents;\r\n  </p>\r\n<p>(b) that no retarder has already begun to catch up;\r\n  </p>\r\n<p>(c) that he may take his place on the right without hindering the other drivers;\r\n  </p>\r\n<p>(d) that he can catch up in a very short time.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you catch the vehicle for you?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image41_170528_132212.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if nobody crosses.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><b>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</b></p><p>The left-hand overtaking of a truss, a two-wheeled motor vehicle or a vehicle with more than two wheels shall be prohibited when the driver stops for a pedestrian crossing point or a cross-over point for cyclists and drivers of two-wheeled mopeds or approaches these crossing points in places where traffic is not regulated by a qualified person or by traffic lights.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The car for you is slowing down. Can you catch him?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image41_170528_132212.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><b>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</b></p><p>The left-hand overtaking of a truss, a two-wheeled motor vehicle or a vehicle with more than two wheels shall be prohibited when the driver stops for a pedestrian crossing point or a cross-over point for cyclists and drivers of two-wheeled mopeds or approaches these crossing points in places where traffic is not regulated by a qualified person or by traffic lights.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When passing these pedestrians outside built bowl",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image72.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to leave at least a foot of lateral distance.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can drive up to 30 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You must leave at least 1.5 meters lateral distance.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You must leave a lateral distance of at least one metre between your vehicle and pedestrians, cyclists or driver of a two-wheeled moped inside built-up area, outside built-up area that is 1.5 meters.</p>",
+    "givenAnswer": ""
+  }
+]

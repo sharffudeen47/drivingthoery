@@ -1,0 +1,1650 @@
+[
+  {
+    "questionArray": {
+      "question": "For whom is a danger triangle a mandatory equipment?",
+      "image": "images/oefenvragen/A-AM-7.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "For all motor vehicles.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "For motor vehicles with more than two wheels.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only for car dynamometers.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Vehicles with more than two wheels shall have a danger triangle on board for the purpose of signalling an immobilised vehicle or a load falling on the public road.</p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The wounded has a deep cut in the forearm. What are you doing?",
+      "image": "images/oefenvragen/AAM08.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Put pressure on the wounds.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Tie off the forearm.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Tie off the upper arm.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The best way to stop the bleeding is by pressing the wound.</p>\r\n<p>Leave the person and increase the body part where the wound is located. \r\n  </p>\r\n<p>Press the wound with a cloth afterwards.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is a danger triangle mandatory when you drive quad?",
+      "image": "images/oefenvragen/AAM25.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Vehicles with more than two wheels shall have a danger triangle on board for the purpose of signalling an immobilised vehicle or a load falling on the public road.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When should the police be notified?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image63.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "In every accident.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Always in an accident with physical damage.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "If you fail to fill out the European collision form.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Any person involved in an accident which has caused only physical damage must:</p>\r\n<p>1. If he is more than 15 years old, show his identity card or the evidence valid as such to other persons involved in the accident who request it;\r\n  </p>\r\n<p>2. Stay on the ground in order to make the necessary determinations jointly or, if there is no agreement between the Parties, to allow a qualified person to make such determinations. If no authorised person can be reached within a reasonable time, the persons concerned may report the accident as soon as possible, either at the nearest police or national guard office or at their place of residence or residence.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What do you do first in a minor hit-and-run with no injuries?",
+      "image": "images/oefenvragen/AAM09.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Fill in a European collision form.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Call the police.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Move the car to a safe place.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Each person involved in an accident must take the necessary measures to ensure the safety and smoothness of traffic.</p>\r\n<p>If possible, always set your vehicle as a parked vehicle.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The driver's in his car. Can you give him/her a glass of water?",
+      "image": "images/oefenvragen/Lading-pech-ongeval-water2.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A person may have suffered internal injuries at any time.</p>\r\n<p>Never give food or drink to a person who might need surgery.\r\n  </p>\r\n<p>Never water a person who's unconscious.\r\n  </p>\r\n<p>In other words: Never give food or drink to a victim involved in an accident!\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How do you call emergency services when you're in a tunnel with bad luck?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image47.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "With the cell phone.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "With the emergency phone in the tunnel.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Make the most of a talk pole if you want to reach the emergency services.</p>\r\n<p>In this way, the emergency service always has the correct location.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "There was an accident on the other side of the motorway. What are you doing?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image70.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're gonna stop on the bad luck lane and offer help.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're gonna keep driving because you can't cross the motorway.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You're required to provide the first aid in an accident. When the emergency services are on the scene, you just keep driving.</p>\r\n<p>Never stop where you're a danger to the other road users.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The 4 directional indicators may burn when you are involved in an accident.",
+      "image": "images/oefenvragen/lading-pech-ongeval-image54.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The 4 directional indicators shall only be used in the event of an imminent danger of accident to alert other road users and to signal a defective or accident vehicle.\r\n</p>\r\n<p> A school bus may also use the 4 direction indicators to warn children that they can get on or off.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In a major accident, the driver is pinched. You better give him a little water.",
+      "image": "images/oefenvragen/Lading-pech-ongeval-Water.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A person may have suffered internal injuries at any time.</p>\r\n<p>Never give food or drink to a person who might need surgery.\r\n  </p>\r\n<p>Never water a person who's unconscious.\r\n  </p>\r\n<p>In other words: Never give food or drink to a victim involved in an accident!\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How high can a vehicle be maximum laden?",
+      "image": "images/oefenvragen/AAM175.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "4 metres",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "2 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "2.5 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The height of a laden vehicle shall not exceed 4 metres.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you carry a passenger with a provisional driver's license A?",
+      "image": "images/oefenvragen/AAM60.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, when you're 21 years old.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The provisional driving licence Model 3 will remain valid for 12 months. During this period you have to drive an L-sign and you are not allowed to transport a passenger.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is a danger triangle mandatory in an engine with a sidecar?",
+      "image": "images/oefenvragen/AAM017.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Vehicles with more than two wheels shall have a danger triangle on board for the purpose of signalling an immobilised vehicle or a load falling on the public road.</p>\r\n<p>The fixing of a sidecar does not change the category of vehicle.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How long can you park a defective vehicle on the public road?",
+      "image": "images/oefenvragen/AAM65.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "12 hours max.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A maximum of 24 hours.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Unlimited, if the vehicle is in regulation.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>It is prohibited to have motor vehicles which are no longer able to drive and trailers park on the public road for more than twenty-four hours.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Who should fill out the European collision form?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image58.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The police.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The eyewitnesses.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The drivers.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If you are involved in a road accident, you must fill out the European accident form. Fill this out thoroughly and correctly. The document helps insurers to deal with the damage quickly.</p>\r\n<p>Since the document is the same in terms of questioning and classification throughout Europe, you can also use it abroad, even if you are not powerful in that language.\r\n  </p>\r\n<p>Always fill in only the front as complete as possible, check all details on site and hand sign at the bottom. Nothing can be changed after the signature.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can a 12-year-old ride along?",
+      "image": "images/oefenvragen/AAM165.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, in a custom child seat.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if the driver's over 24 years old.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Children under the age of three may not be transported by motorcycle.</p>\r\n<p>Children from three years of age or less than eight years of age may be transported in a child restraint suitable for them.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What should the sketch contain on a collision form?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image57.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only the vehicles concerned and their position.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The vehicles concerned, their position and direction of travel.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The vehicles concerned, their position, direction and signs",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If you are involved in a road accident, you must fill out the European accident form. Fill this out thoroughly and correctly. The document helps insurers to deal with the damage quickly.</p>\r\n<p>Since the document is the same in terms of questioning and classification throughout Europe, you can also use it abroad, even if you are not powerful in that language. Always fill in only the front as complete as possible, check all details on site and hand sign at the bottom. Nothing can be changed after the signature.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is the main cause of a traffic accident?",
+      "image": "images/oefenvragen/gevaar-image8.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Drive too fast.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Fatigue.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Cell phone usage.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Traffic remains the number one cause of death among young people aged 20-24.</p>\r\n<p>The cause of many accidents is often due to speeding.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Are you obliged to show your identity card to those involved in an accident?",
+      "image": "images/oefenvragen/Lading-pech-ongeval-image53.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, 15 years old.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only in case of physical injury.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only if the police say so.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, never.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Any person involved in an accident must, if he is more than 15 years old, present his identity card or the evidence as such to other persons involved in the accident who request it.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The person is unconscious. What's the first priority?",
+      "image": "images/oefenvragen/AAM07.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Find out what his name is.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Wake him up.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Checking for airway clearance.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>In a unconscious person, the tongue can fall down the throat. The airway of the person keeps you free by turning the victim on the back and tilting the head backwards with the chin up.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What is done in an accident without injury?",
+      "image": "images/oefenvragen/AAM09.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The Parties shall complete a European collision form.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The police must fill out a European collision form.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The parties shall only exchange contact information.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If you are involved in a road accident, you must fill out the European accident form. Fill this out thoroughly and correctly. The document helps insurers to deal with the damage quickly.</p>\r\n<p>Since the document is the same in terms of questioning and classification throughout Europe, you can also use it abroad, even if you are not powerful in that language.\r\n  </p>\r\n<p>Always fill in only the front as complete as possible, check all details on site and hand sign at the bottom. Nothing can be changed after the signature.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Speed increases the risk of an accident because it",
+      "image": "images/oefenvragen/AAM52.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "narrows your vision.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Your reflexes are slowing down.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The higher the speed, the closer the driver's field of vision becomes. A high speed also extends the brake distance.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're gonna fall with bad luck. Where do you push the motorcycle?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image14.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "On the lane.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "On the bike path.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Anyone who pushes a non-driving motorcycle is not considered a pedestrian, but a driver. Pushing a motorcycle must therefore be on the lane.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In an accident with casualties you call",
+      "image": "images/oefenvragen/lading-pech-ongeval-image68.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "112",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "911",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "900",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The general number for the emergency services is 112.</p>\r\n<p>Fire department and ambulance are reachable at 100, the police at 101.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Is a retro-reflective hoist mandatory in case of bad luck on the motorway?",
+      "image": "images/oefenvragen/Openbare-weg-image90.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, just for the driver.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes, for driver and passenger.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When on motorways and motorways the driver of a breakdown vehicle or after an accident ends up in a place where he is not allowed to stop or park, he shall wear a retro-reflective safety vest as soon as he leaves his vehicle.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Which side of the collision form should be completed at the time of collision?",
+      "image": "images/oefenvragen/Lading-pech-ongeval-Europees-aanrijdingsformulier.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Just the front.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Just the back.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Front and back.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If you are involved in a road accident, you must fill out the European accident form. Fill this out thoroughly and correctly. The document helps insurers to deal with the damage quickly.</p>\r\n<p>Since the document is the same in terms of questioning and classification throughout Europe, you can also use it abroad, even if you are not powerful in that language.\r\n  </p>\r\n<p>Always fill in only the front as complete as possible, check all details on site and hand sign at the bottom. Nothing can be changed after the signature.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're witnessing an accident.",
+      "image": "images/oefenvragen/Lading-pech-ongeval-image48_170511_085109.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're driving.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You park the vehicle in a safe place and check to see if you can help.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're calling 911.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Think first of your own safety. So park your car in a safe place and check to see if you can help.</p>\r\n<p>As a witness to a traffic accident you can play a crucial role in the future of the victims and towards insurance.\r\n  </p>\r\n<p>At least leave your contact details to the persons concerned or if the emergency services need to be called, they must be reported to the police.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The biker that was hit by a car asks for a painkiller. What are you doing?",
+      "image": "images/oefenvragen/AAM07.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can give me this.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't give this to me.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't give him this and offer him a bottle of water.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Drug administration is not an emergency. That is reserved for doctors and other medical professions. Other people who give medication are legally punishable.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Should any driver over 15 years of age submit his identity card to anyone who asks for it if he is involved in an accident?",
+      "image": "images/oefenvragen/Lading-pech-ongeval-identiteitskaart.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Any person involved in an accident must, if he is more than 15 years old, present his identity card or the evidence as such to other persons involved in the accident who request it.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The biker's on the ground. What are you doing?",
+      "image": "images/oefenvragen/AAM08.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're taking his helmet.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're not taking his helmet.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Taking the helmet can lead to head and neck injuries. Leave this to the emergency services all the time.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How far can cargo go in the back?",
+      "image": "images/oefenvragen/AAM171.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Thirty feet.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 centimeters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Five feet.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The load of bicycles, mopeds, motorcycles, tricycles and quadricycles with or without engines and their trailers shall not extend beyond the vehicle or trailer from behind by more than 0,50 metres. The length of trailers drawn by bicycles without engines, including load, shall not exceed 2,50 metres.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you stop on the bad luck lane to help someone with bad luck?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image25.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>It is forbidden to stand still on the bad luck lane, even to help someone.\r\n  </p>\r\n<p>The unlucky strip should only be used in case of bad luck, when you suddenly become unwell or after an accident.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "If you drive with a passenger",
+      "image": "images/oefenvragen/AAM108.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The road is different.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The braking distance shall remain unchanged.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Transporting a passenger on your bike is a lot different than driving alone.</p>\r\n<p>The seat position of the duopassegier is one of the main points for motor stability.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Do you need a danger triangle when you're driving a tricycle with a motor?",
+      "image": "images/oefenvragen/AAM102.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Vehicles with more than two wheels shall have a danger triangle on board for the purpose of signalling an immobilised vehicle or a load falling on the public road.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How high can a vehicle be maximum laden?",
+      "image": "images/oefenvragen/AAM171.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "3,50 meters",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "4 metres",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "4.20 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The height of a laden vehicle shall not exceed 4 metres.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Are you obliged to wear a retro-reflective safety vest in case of bad luck?",
+      "image": "images/oefenvragen/Techniek-image24_170515_193750.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Always.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only on the motorway and highway.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Not for two-wheel motor vehicles.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When on motorways and motorways the driver of a breakdown vehicle or after an accident ends up in a place where he is not allowed to stop or park, he shall wear a retro-reflective safety vest as soon as he leaves his vehicle.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "When you come home you will not find the conditions clearly shown on the crash form. What are you doing?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image58.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't change this anymore.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can change where necessary.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If you are involved in a road accident, you must fill out the European accident form. Fill this out thoroughly and correctly. The document helps insurers to deal with the damage quickly.</p>\r\n<p>Since the document is the same in terms of questioning and classification throughout Europe, you can also use it abroad, even if you are not powerful in that language.\r\n  </p>\r\n<p>Always fill in only the front as complete as possible, check all details on site and hand sign at the bottom. Nothing can be changed after the signature.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "There's been an accident, and a wounded man asks for a painkiller. What are you doing?",
+      "image": "images/oefenvragen/Lading-pech-ongeval-2Medicatie.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You give him the painkiller.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're just giving him a glass of water.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're not giving him anything.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Drug administration is not an emergency. That is reserved for doctors and other medical professions.</p>\r\n<p>Other people who give medication are legally punishable.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This defective vehicle",
+      "image": "images/oefenvragen/lading-pech-ongeval-image46.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "must be on the bad track.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "may be in the unlucky port.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>On a motorway, you can leave a defective vehicle on the road. An unlucky strip is not necessarily a safe place.</p>\r\n<p>Always set your vehicle as far away from the lane as possible and wait as far away as possible from the lane for help, even in bad weather (behind the guardrail).\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The wounded person is bleeding heavily.",
+      "image": "images/oefenvragen/lading-pech-ongeval-image65.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The person must be resuscitated as soon as possible.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're gonna stop the wounds and alert the emergency services.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The person must be ventilated as soon as possible.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The best way to stop the bleeding is by pressing the wound.</p>\r\n<p>Leave the person and increase the body part where the wound is located.\r\n  </p>\r\n<p>Press the wound with a cloth afterwards.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What should you do after a seizure?",
+      "image": "images/oefenvragen/Lading-pech-ongeval-Medicatie.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can drive on condition that you take medication.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can drive after a medical examination.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to turn in your license spontaneously.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The driver's licence must be included in this period within four days (saturdays, Sundays and public holidays) after the day on which the holder becomes aware of the defect or of the illness, return his driving licence to the service population of the municipality where he/she resides.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What are you doing in case of a fire in a tunnel?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image48.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're going backwards.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You put on the four direction indicators.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You leave the motorcycle and leave the keys in the ignition.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Leave your vehicle as soon as possible and leave the keys in the ignition.</p>\r\n<p>For example, emergency services can easily move the vehicle if necessary.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're worried about a seriously injured person. There is no additional risk to road safety. What are you doing?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image21.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You wait for the emergency services and give them a glass of water.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're giving the injured person as much help as possible on the scene.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You take the wounded to a quieter place.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When the car dynamometers are in a safe place, it's better to help the injured.</p>\r\n<p>Quietly speaking and reassuring the injured is very important.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're involved in an accident involving only physical damage. Are you required to send for a qualified person?",
+      "image": "images/oefenvragen/AAM09.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, always.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only if there is no agreement between the persons concerned.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Any person involved in an accident which has caused only physical damage must:</p>\r\n<p>1. If he is more than 15 years old, show his identity card or the evidence valid as such to other persons involved in the accident who request it;\r\n  </p>\r\n<p>2. Stay on the ground in order to make the necessary determinations jointly or, if there is no agreement between the Parties, to allow a qualified person to make such determinations. If no authorised person can be reached within a reasonable time, the persons concerned may report the accident as soon as possible, either at the nearest police or national guard office or at their place of residence or residence.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In the event of a motorcycle accident, injuries are usually",
+      "image": "images/oefenvragen/AAM026.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Less bad than a car accident.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Worse than a car accident.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>In the car, you'll be better protected in a metal cage. On your motorcycle you're much less protected. The consequences of an accident will therefore be serious quite quickly even though you wear protective clothing.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "For medical reasons, the doctor forbids you to drive.",
+      "image": "images/oefenvragen/AAM012.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can keep your license, but you can't drive.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to turn in your license the next day.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have four days to turn in your license.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The driver's licence must be included in this period within four days (saturdays, Sundays and public holidays) after the day on which the holder becomes aware of the defect or of the illness, return his driving licence to the service population of the municipality where he/she resides.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can you take a child under the age of three as a passenger?",
+      "image": "images/oefenvragen/AAM105.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Children under the age of three may not be transported by motorcycle.<br></p>\r\n<p>Children from three years of age or less than eight years of age may be transported in a child restraint suitable for them.\r\n  </p>\r\n<p>Children aged three or less than eight years may not be transported on a motorcycle of a cylinder capacity exceeding 125 cm3.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How far can cargo go in the back?",
+      "image": "images/oefenvragen/AAM175.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Not.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Thirty feet.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Five feet.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The load of bicycles, mopeds, motorcycles, tricycles and quadricycles with or without engines and their trailers shall not extend beyond the vehicle or trailer from behind by more than 0,50 metres. The length of trailers drawn by bicycles without engines, including load, shall not exceed 2,50 metres.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "How far can cargo go up front?",
+      "image": "images/oefenvragen/AAM171.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Not.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 centimeters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 centimeters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Under no circumstances shall the load extend from the front of the vehicle.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can cargo stick out front?",
+      "image": "images/oefenvragen/AAM170.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Under no circumstances shall the load extend from the front of the vehicle.</p>",
+    "givenAnswer": ""
+  }
+]

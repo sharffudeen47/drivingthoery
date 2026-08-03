@@ -1,0 +1,1680 @@
+[
+  {
+    "questionArray": {
+      "question": "In the opposite direction there is a police check. What are you doing?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image28-2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'm slowing down.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'll just drive.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I keep an eye on them, you never know.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You must not drive or brake abnormally slow without valid reason</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The result of the breath analysis is 0.39 mg/l UAL.",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image29.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "invulAntwoord",
+        "fields": {
+          "zin": "Hoeveel uur rijverbod krijg je? (Enkel getal invullen)",
+          "antwoord": "12"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>All drivers with an alcohol concentration of at least 0.22 mg/l UAL (0.5 g/l blood) are banned for 12 hours. For professional drivers, this is from 0.09 mg/l UAL (0.2 g/l blood). Previously, the duration of the driving ban was 2, 3 or 6 hours depending on alcohol concentration.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Does this person commit an offence because he/she has a cell phone in his/her hand?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image44.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, always.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Not if the vehicle is stationary in a traffic jam.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Not if the vehicle is parked.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Except where his vehicle is stationary or parked, the driver shall not use, hold or manipulate a mobile electronic device with a screen, unless the device is attached to the vehicle in a suitable container.</p>\r\n<p>For example, when you get a red traffic light, you should not call because you do not stand still or park. You stopped at the time. You can call hands-free, but it's distracting.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the driver's companion with a provisional driving licence be subjected to an alcohol test?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image4.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Only in an accident.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Always.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Never.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Anyone who drives a vehicle or a ride makes a vehicle or a ride or accompanies a student driver can be subjected to an alcohol test. This also applies to the suspected perpetrator of a traffic accident or anyone who may have contributed to causing it, even if he is the victim.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "During an alcohol check you are asked to have a breath test. How much waiting time can you ask for?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image16.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I need to blow right away.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Five minutes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "15 minutes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>From 1 May 2024, drivers shall no longer ask for a quarter of an hour for a breath test at an alcohol check. That waiting period was introduced at the time to exclude . However, as the current, modern devices that automatically detect and neutralize residual alcohol in the mouth, the waiting period is no longer necessary. The change could lead to significant savings in time for police forces in alcohol controls.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "If you have an alcohol intoxication of 0.50 mg/l UAL (1.5 . . .) you will get a driving ban of",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image23.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "3 hours.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "6:00.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "12 hours.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "8 days.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>All drivers with an alcohol concentration of at least 0.22 mg/l UAL (0.5 g/l blood) are banned for 12 hours. For professional drivers, this is from 0.09 mg/l UAL (0.2 g/l blood). Previously, the duration of the driving ban was 2, 3 or 6 hours depending on alcohol concentration.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "I drank a lot of beer. Does the alcohol percentage decrease when I drink coffee?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image15.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if the coffee's strong enough.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The liver takes about 1 to 1.5 hours to break down one standard glass of alcohol. So if you drink 8 glasses, the liver will be at 8 to 12 hours to break down the alcohol.</p>\r\n<p>This means that after a night of heavy drinking, you still have alcohol in your blood in the morning.\r\n  </p>\r\n<p>There's nothing you can do to make the alcohol percentage fall faster. \r\n  </p>\r\n<p>Coffee, lots of exercise, taking a cold shower or something to eat will not help. \r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Driving under alcohol",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image32.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "slows down response time.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "does not affect response time.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Accelerates response time.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>As alcohol consumption increases, your response time will extend.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In case of alcohol intoxication of 0.22 mg/l UAL or 0.5 .",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image25.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There are no consequences.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You get a three-hour driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You get a six-hour driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You get 12 hours driving ban.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>All drivers with an alcohol concentration of at least 0.22 mg/l UAL (0.5 g/l blood) are banned for 12 hours. For professional drivers, this is from 0.09 mg/l UAL (0.2 g/l blood). Previously, the duration of the driving ban was 2, 3 or 6 hours depending on alcohol concentration.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the police subject me to an alcohol test when I ride a bike?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image1.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Anyone who drives a vehicle or a ride makes a vehicle or a ride or accompanies a student driver can be subjected to an alcohol test. This also applies to the suspected perpetrator of a traffic accident or anyone who may have contributed to causing it, even if he is the victim.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "If the breath analysis fails, the police may proceed to a blood test.",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image22.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If you are not able to take a breath test or breath analysis, for example because you were injured during an accident, the police can appoint a doctor for a blood sample.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What do you do when this self-tester tells me you've been drinking too much to drive?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image19-2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I eat something greasy, I get sober faster.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I drink a lot of coffee, I get sober faster.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I don't drive myself, but find an alternative to get to my destination.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Drinking coffee or water, greasy food or other medicines are fables. It's not gonna make you sober any faster. You might want to find an alternative to move around. This can be by taxi or by public transport, riding with someone else or possibly staying overnight on location.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "From when do you have a criminal alcohol content?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image15.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "From 0.22 mg/l UAL and above.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "At more than 0.22 mg/l UAL.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You are already punishable by blowing from:</p>\r\n<p>- 0.22 mg per litre of exhaled alveolar air or 0.5 promille per litre of blood (minimum 3 hours driving ban);\r\n  </p>\r\n<p>- 0.35 mg per litre of exhaled alveolar air or 0.8 per litre of blood, in this case the penalties are heavier (minimum 6 hours driving ban).\r\n  </p>\r\n<p>For certain occupational categories this has been reduced to 0.09 mg per litre of alveolar air or 0.2 promille per litre of blood.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The test which accurately measures the alcohol content is called the",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image19.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "alcohol test.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Alcohol analysis.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If after the breath test the result is A (alarm) or P (positive) you have to go to the breath analysis.</p>\r\n<p>This second test is more accurate and is for the record.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The blood test is performed by",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image40.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The police.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Your house doctor.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A doctor called by the police.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If you are not able to take a breath test or breath analysis, for example because you were injured during an accident, the police can appoint a doctor for a blood sample.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The result of a breath analysis is 0.30 milligrams of alcohol per litre of breathed air (0.69 . What's the result?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image25.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "That's not a problem.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Three-hour driving ban immediately.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "6:00 a.m. immediate driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "12 hours driving ban immediately.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>All drivers with an alcohol concentration of at least 0.22 mg/l UAL (0.5 g/l blood) are banned for 12 hours. For professional drivers, this is from 0.09 mg/l UAL (0.2 g/l blood). Previously, the duration of the driving ban was 2, 3 or 6 hours depending on alcohol concentration.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You get a temporary driving ban if you refuse an alcohol test?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image44_170528_133723.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving in a public place of a vehicle or of a driver or accompanying him for the purpose of training shall be prohibited to any person who was driving a vehicle or a rider, who made such a move or accompanied a driver for the purpose of training or was about to accompany a driver for the purpose of training, for the duration of 12 hours from the date of determination:</p>\r\n<p><b>1°</b> when the breath analysis results in an alcohol concentration of<b> at least 0.22 milligrams</b> measures per litre of exhaled alveolar air;</p>\r\n<p><b>2°</b> when the breath analysis cannot be performed and the breath test indicates an alcohol concentration of <b>at least 0.22 milligrams</b> per litre of exhaled alveolar air;</p>\r\n<p><b>3°</b> in case of refusal of the breath test or of the breath analysis;</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "During the breath test, the result of the breath test means that I",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image34.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "may continue driving.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "get a three-hour driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "get a driving ban of 6 hours.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The breath test can give different results:</p>\r\n<p>S (safe)</p>\r\n<p>A (alarm) from 0.22 mg/l UAL or 0.5o to 0.34 mg/l UAL or 0.79o</p>\r\n<p>P (positive) from 0.35 mg/l UAL or 0.82 and above</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "After drinking alcohol",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image14.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Reduces my response rate.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "My response rate remains constant.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "increases my response rate.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>As alcohol consumption increases, you'll react slower.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Breath analysis indicates 0.42 mg/l UAL (0.96 . .)",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image25.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "3 hours driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "6 hours driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "12 hours driving ban.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "8 days driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>All drivers with an alcohol concentration of at least 0.22 mg/l UAL (0.5 g/l blood) are banned for 12 hours. For professional drivers, this is from 0.09 mg/l UAL (0.2 g/l blood). Previously, the duration of the driving ban was 2, 3 or 6 hours depending on alcohol concentration.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're facing a red light. Can you text me?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image48.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Except where his vehicle is stationary or parked, the driver shall not use, hold or manipulate a mobile electronic device with a screen, unless the device is attached to the vehicle in a suitable container.</p>\r\n<p>For example, when you get a red traffic light, you should not call because you do not stand still or park. You stopped at the time. You can call hands-free, but it's distracting.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What alcohol content are you punishable from?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image20.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "0.5 or 0.22 mg/l UAL.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "0.8 or 0.35 mg/l UAL.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "1.2 . or 0.52 mg/l UAL.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You are already punishable by blowing 0.22 mg per litre of exhaled alveolar air or 0.5 per litre of blood.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What substances have a negative impact on your driving behaviour at once?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image32.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Hashish, marijuana, heroin.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Muscle amps.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Grape sugar.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Hashish, marijuana and heroin are still in your urine weeks after use. All these drugs make you drive less well.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "If you get caught driving under the influence of drugs, you get",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image28.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "3 hours driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "6 hours driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "12 hours driving ban.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The check is done with a saliva test. If this is positive, you get an immediate driving ban of 12 hours.<br></p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "After taking a positive breath test you are obliged to undergo a breath analysis",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image18.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If after the breath test the resutate A (alarm) or P (positive) is, you have to go to the breath analysis.</p>\r\n<p>This second test is more accurate and is for the record.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The first control of alcohol is called the",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image18.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "alcohol test.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Alcohol analysis.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Today they often first use a sniffler to see if there is alcohol.</p>\r\n<p>When this is the case, alcohol analysis is carried out.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The introduction of breath analysis has resulted in the blood test being abolished.",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image31.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If you are not able to undergo a breath test or analysis,</p>\r\n<p>For example, because you were injured in an accident, the police can appoint a doctor for a blood sample.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Driving under the influence of drugs leads to",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image11.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "3 hours driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "6 hours driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "12 hours driving ban.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "8 days driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The check is done with a saliva test. If it's positive, you get an immediate 12-hour driving ban,</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the driver also be subjected to a breath test?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image4.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes, but only if there are signs of drunkenness.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "A",
+    "clarification": "<p>Anyone who drives a vehicle or a ride makes a vehicle or a ride or accompanies a student driver can be subjected to an alcohol test. The same applies to the suspected perpetrator of a traffic accident or anyone who could have contributed to causing it, even if he is the victim of it.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can a pill for car disease affect your ability to drive?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image28-3.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Not if the pills were prescribed by a doctor.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Any medication can affect driving.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Breath analysis indicates 0.19 mg/l UAL. What are the consequences?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image30.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'm allowed to drive.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "3 hours driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "6 hours driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>All drivers with an alcohol concentration of at least 0.22 mg/l UAL (0.5 g/l blood) are banned for 12 hours. For professional drivers, this is from 0.09 mg/l UAL (0.2 g/l blood). Previously, the duration of the driving ban was 2, 3 or 6 hours depending on alcohol concentration.<span></span></p><p>\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Are you distracted when you call behind the wheel?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image42.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Except where his vehicle is stationary or parked, the driver shall not use, hold or manipulate a mobile electronic device with a screen, unless the device is attached to the vehicle in a suitable container.</p>\r\n<p>You can call hands-free, but it's distracting.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What alcohol content are cyclists punishable?",
+      "image": "images/oefenvragen/Alcohol-image1.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "0.2 or 0.09 mg/l UAL.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "0.5 or 0.22 mg/l UAL.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "0.8 or 0.35 mg/l UAL.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>As a driver, so also as a cyclist, you are already punishable by blowing 0.22 mg per litre of exhaled alveolar air or 0.5 per litre of blood. As a driver, so also as a cyclist, you are already punishable by blowing 0.22 mg per litre of exhaled alveolar air or 0.5 per litre of blood.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You're lost. When do you set the navigation system the best?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image50.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'm driving.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "When I stand still by a red light.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "When I'm parked.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Each driver must be able to steer and possess the required body fitness and the necessary knowledge and driving skills.</p>\r\n<p>He must always be able to carry out all necessary driving movements and keep his vehicle or his animals in constant control.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You can't control the phone, but you can control it. Is this distracting?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image45.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Except where his vehicle is stationary or parked, the driver shall not use, hold or manipulate a mobile electronic device with a screen, unless the device is attached to the vehicle in a suitable container.</p>\r\n<p>For example, when you get a red traffic light, you should not call because you do not stand still or park. You stopped at the time. You can call hands-free, but it's distracting.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Handsfree calling is also distracting.",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image47.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Except where his vehicle is stationary or parked, the driver shall not use, hold or manipulate a mobile electronic device with a screen, unless the device is attached to the vehicle in a suitable container.</p>\r\n<p>For example, when you get a red traffic light, you should not call because you do not stand still or park. You stopped at the time. You can call hands-free, but it's distracting.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "After drinking alcohol during a night out it is possible that you are still under the influence the next morning.",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image35.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The liver takes about 1 to 1.5 hours to break down one standard glass of alcohol. So if you drink 8 glasses, the liver will be at 8 to 12 hours to break down the alcohol.</p>\r\n<p>This means that after a night of heavy drinking, you still have alcohol in your blood in the morning.\r\n  </p>\r\n<p>There's nothing you can do to make the alcohol percentage fall faster. \r\n  </p>\r\n<p>Coffee, lots of exercise, taking a cold shower or something to eat will not help. \r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "In a breath analysis of 0.29 mg/l of UAL (0.67 o) the effects are",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image23.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "3 hours driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "6 hours driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "12 hours driving ban.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>All drivers with an alcohol concentration of at least 0.22 mg/l UAL (0.5 g/l blood) are banned for 12 hours. For professional drivers, this is from 0.09 mg/l UAL (0.2 g/l blood). Previously, the duration of the driving ban was 2, 3 or 6 hours depending on the alcohol concentration</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can an immediate breath analysis be applied without an alcohol test?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image28.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Today they often first use a sniffler to see if there is alcohol. When this is the case, alcohol analysis is carried out.</p>\r\n<p>However, in certain cases alcohol analysis can be carried out immediately. This is possible when you'd be drunk.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "This person is pushing his faulty moped. Can he be asked to take an alcohol test?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image8.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, always.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if he caused an accident.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Someone who pushes his moped is considered a pedestrian and not a driver.</p>\r\n<p>Anyone who drives a vehicle or a ride makes a vehicle or a ride or accompanies a student driver can be subjected to an alcohol test. The same applies to the suspected perpetrator of a traffic accident or anyone who could have contributed to causing it, even if he is the victim of it.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What are the consequences if you refuse a breath test?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image10.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You get a six-hour driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You get a 12-hour driving ban.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can keep driving.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving in a public place of a vehicle or of a driver or accompanying him for the purpose of training shall be prohibited to any person who was driving a vehicle or a rider, who made such a move or accompanied a driver for the purpose of training or was about to accompany a driver for the purpose of training, for the duration of 12 hours from the date of determination:</p>\r\n<p><b>1°</b> when the breath analysis results in an alcohol concentration of<b> at least 0.22 milligrams</b> measures per litre of exhaled alveolar air;</p>\r\n<p><b>2°</b> when the breath analysis cannot be performed and the breath test indicates an alcohol concentration of <b>at least 0.22 milligrams</b> per litre of exhaled alveolar air;</p>\r\n<p><b>3°</b> in case of refusal of the breath test or of the breath analysis;</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What influence does alcohol have on your response time?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image13.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'm reacting slower.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Alcohol has no influence on this.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'm responding faster.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>As alcohol consumption increases, your response time will extend.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "The sleeping pills you took in the evening may still have some influence the next day.",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image28-3.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Often, the dosage (slightly) is too high when taking sleeping pills, which makes sleeping medication effective all night.</p>\r\n<p>That may not be worn out when you get up in the morning. \r\n  </p>\r\n<p>This means that during the day (especially in the morning) you can be tired and dull from the sleeping drugs you swallowed in the evening. This may have adverse effects on the concentration and ability to drive.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "You call hands-free while you're driving. Are you more at risk of an accident than a driver who doesn't call?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image46.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Except where his vehicle is stationary or parked, the driver shall not use, hold or manipulate a mobile electronic device with a screen, unless the device is attached to the vehicle in a suitable container.</p>\r\n<p>For example, when you get a red traffic light, you should not call because you do not stand still or park. You stopped at the time. You can call hands-free, but it's distracting.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "An alcohol test can be imposed on.",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image15.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Someone who walks in drunken condition to the driver's seat of his car.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A drunken passenger who's giving me a hard time.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A drunk person walking home by bike in his hand.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Anyone who drives a vehicle or a ride makes a vehicle or a ride or accompanies a student driver can be subjected to an alcohol test. The same applies to the suspected perpetrator of a traffic accident or anyone who could have contributed to causing it, even if he is the victim of it.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "What happens when you refuse to take an alcohol test?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image28.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You get a three-hour driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You get a six-hour driving ban.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You get a 12-hour driving ban.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Driving in a public place of a vehicle or of a driver or accompanying him for the purpose of training shall be prohibited to any person who was driving a vehicle or a rider, who made such a move or accompanied a driver for the purpose of training or was about to accompany a driver for the purpose of training, for the duration of 12 hours from the date of determination:</p>\r\n<p><b>1°</b> when the breath analysis results in an alcohol concentration of<b> at least 0.22 milligrams</b> measures per litre of exhaled alveolar air;</p>\r\n<p><b>2°</b> when the breath analysis cannot be performed and the breath test indicates an alcohol concentration of <b>at least 0.22 milligrams</b> per litre of exhaled alveolar air;</p>\r\n<p><b>3°</b> in case of refusal of the breath test or of the breath analysis;</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Does your response time increase while calling?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image43.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, always.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Don't call hands-free.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No, never.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Except where his vehicle is stationary or parked, the driver shall not use, hold or manipulate a mobile electronic device with a screen, unless the device is attached to the vehicle in a suitable container.</p>\r\n<p>For example, when you get a red traffic light, you should not call because you do not stand still or park. You stopped at the time. You can call hands-free, but it's distracting.</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "During a police check, you're gonna do a positive saliva test.",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image33.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "invulAntwoord",
+        "fields": {
+          "zin": "Hoeveel uur rijverbod krijg je opgelegd? (Enkel getal invullen)",
+          "antwoord": "12"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The control of drug use is performed by a saliva test.</p>\r\n<p>If this is positive, you get an immediate driving ban of 12 hours.\r\n</p>",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "Can the police subject a drunk pedestrian to an alcohol test if this was involved in an accident?",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image39.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Anyone who drives a vehicle or a ride makes a vehicle or a ride or accompanies a student driver can be subjected to an alcohol test. The same applies to the suspected perpetrator of a traffic accident or anyone who could have contributed to causing it, even if he is the victim of it.</p>\r\n",
+    "givenAnswer": ""
+  },
+  {
+    "questionArray": {
+      "question": "An alcohol test may be carried out on:",
+      "image": "images/oefenvragen/Alcohol-en-afleiding-image18.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Anyone who may have caused an accident.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A drunk passenger harassing the driver.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Someone who runs his bike.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Anyone who drives a vehicle or a ride makes a vehicle or a ride or accompanies a student driver can be subjected to an alcohol test. The same applies to the suspected perpetrator of a traffic accident or anyone who could have contributed to causing it, even if he is the victim of it.</p>",
+    "givenAnswer": ""
+  }
+]

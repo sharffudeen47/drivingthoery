@@ -1,0 +1,1639 @@
+[
+  {
+    "questionArray": {
+      "question": "Can you turn right here?",
+      "image": "images/oefenvragen/Verkeersborden-image123.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>It is prohibited to turn in the direction indicated by the arrow at the next intersection for vehicles with a laden mass exceeding 3,5 tonnes.\r\n</p><p> Only the traffic signs relating to speed, parking, overtaking and cruise control refer to the maximum permitted mass (MTM). All other signs refer to the laden mass.</p>\r\n<p> Since a B driving licence allows you to drive only a vehicle with a maximum authorised mass of 3.5 tonnes, your vehicle in laden condition will never exceed 3.5 tonnes and you may therefore always turn right at this intersection.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "At 90 km/h on dry road the stop distance is",
+      "image": "images/oefenvragen/Techniek-image109.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "less than 50 metres.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Between 50 and 70 meters.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "more than 70 metres.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The stopping distance is the length of the vehicle between the detection of the danger and the stopping of the vehicle. So the response distance + brake distance.</p>\r\n<p>The table below can help you with this.</p>\r\n<p>Speed: Distance</p>\r\n<p>50 km/h: ± 25 m</p>\r\n<p>70 km/h: ± 45 m</p>\r\n<p>90 km/h: ±70 m</p>\r\n<p>120 km/h: ±110 m</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Can this vehicle park here?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image100.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes, everyone.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Just customers.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If there is no usable roadside, the vehicle shall be positioned on the lane, to the right in relation to its direction of travel, as far as possible from the axis of the lane, parallel to the edge of the lane and in a single file.</p>\r\n<p>&nbsp;\r\n  </p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "At 120 km/h the stop distance is",
+      "image": "images/oefenvragen/Techniek-image7.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "102 meters.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "134 meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "161 meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The stopping distance is the length of the vehicle between the detection of the danger and the stopping of the vehicle. So the response distance + brake distance.</p>\r\n<p>The table below can help you with this.\r\n  </p>\r\n<p><strong>Speed Distance</strong>\r\n  </p>\r\n<p>50 km/h ± 25 m\r\n  </p>\r\n<p>70 km/h ± 45 m\r\n  </p>\r\n<p>90 km/h ±70 m</p><p>120 km/h ±110 m</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "When is the best time to switch to a higher gear with a diesel engine?",
+      "image": "images/oefenvragen/Techniek-image58.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "1500 rows per minute",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "2000 rpm",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "2500 RPM per minute",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "3000 rpm",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>With a diesel engine you should switch a gear higher between 2000 to 2500 rpm. With a petrol engine it is better to switch between 2500 and 3000 rpm. The sooner you switch off the less the consumption, but don't switch too early.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Who's got priority here?",
+      "image": "images/oefenvragen/voorrang-image87.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The tram.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The cyclist on the bike path.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The tram always takes precedence over all road users.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "What do you do when you feel the tyres are out of grip on the road?",
+      "image": "images/oefenvragen/Techniek-image89.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You send short to the left and right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're letting go of the accelerator.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're going to brake.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>As soon as the brakes are no longer applied, the wheels will regain their grip on the road surface. As soon as the Audi A6 has a grip again you can brake and or adjust.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "How fast can you drive this street?",
+      "image": "images/oefenvragen/Snelheid-image8_170916_191422.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>The sign indicating 30 km per hour, placed above the sign indicating the built-up area, applies to all public roads within the built-up area.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Footers are obliged to use the crossing point if it is located at less than",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image28.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 meters away.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 meters away.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 meters away.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When a crossing point is provided within 20 metres, pedestrians wishing to cross the lane must use it.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "How fast can you drive on the elevated decor?",
+      "image": "images/oefenvragen/Snelheid-image27.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>This designation sign announces an elevated facility.</p>\r\n<p>On raised devices, a driver shall be twice as careful and shall approach them only at moderate speed so that he or she drives over them at a speed not exceeding 30 km/h. Catching up on each left is forbidden and, moreover, he may not stand or park on it unless there is a sign that it is allowed.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "What is the stop distance at 120 km/h?",
+      "image": "images/oefenvragen/Techniek-image108.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "60 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "108 meters",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "144 meters",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The stopping distance is the length of the vehicle between the detection of the danger and the stopping of the vehicle. So the response distance + brake distance.</p>\r\n<p>The table below can help you with this.</p>\r\n<p>Speed: Distance</p>\r\n<p>50 km/h: ± 25 m</p>\r\n<p>70 km/h: ± 45 m</p>\r\n<p>90 km/h: ±70 m</p>\r\n<p>120 km/h: ±110 m</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "To the right of the continuous line",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image62.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Just stand still.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "stop and park.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Neither.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A broad white continuous line may be placed on the lane to indicate the imaginary edge of that lane.</p>\r\n<p>The section of the public road on the other side of this line is reserved for parking and parking, except on motorways and motorways.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "How high can a vehicle be maximum laden?",
+      "image": "images/oefenvragen/lading-pech-ongeval-image10.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "2 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "4 metres",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "5 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The height of a laden vehicle shall not exceed 4 metres.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Can you catch up on a roundabout?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image4.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Catching up on a roundabout is allowed.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "My speed after these traffic signs is limited to",
+      "image": "images/oefenvragen/Verkeersborden-image160.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The white sign indicates you're entering the built-up area.</p>\r\n<p>The maximum speed within the built-up area is 50 km/h, unless there are other signs that give you a different speed limit or speed limit.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "The road surface is in poor condition. What are you doing?",
+      "image": "images/oefenvragen/gevaar-image14.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're slowing down.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're slowing down.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're not doing anything.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Every driver must adjust his speed to the conditions.</p>\r\n<p>In this case, you'll have to adjust your speed to the road surface condition.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "How fast can you drive from the sign?",
+      "image": "images/oefenvragen/Snelheid-image15.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "30 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "50 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><b>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</b></p><p>This sign means \"inheritance' or \"inheritance'. The speed is limited to 20 km/h.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "The moon white flashing light means that",
+      "image": "images/oefenvragen/hierarchie-overweg-image51.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There's a train coming.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "The lights will flash red soon.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can cross the road.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A moon-white flashing light placed on a crossing means that it is allowed to pass by.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "It's downhill.",
+      "image": "images/oefenvragen/Techniek-image52.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're gearing down.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're switching one gear higher.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>If you fall steeply, you should slow down on the engine by taking a lower gear, so you avoid damage to the brakes. Long-term braking can lead to overheating and reduced braking performance.\r\n</p>\r\n<p> If you need to brake, do not do this all the time. It is better to brake pumping already so the brakes can cool down. Brakes in neutral or with pressed coupling can lead to very dangerous situations as the wheels run independently of the engine.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "At 90 km/h the stop distance is",
+      "image": "images/oefenvragen/Techniek-image107.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "45 meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "65 meters.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "85 meters.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The stopping distance is the length of the vehicle between the detection of the danger and the stopping of the vehicle. So the response distance + brake distance.</p>\r\n<p>The table below can help you with this.\r\n  </p>\r\n<p>Speed: Distance\r\n  </p>\r\n<p>50 km/h: ± 25 m\r\n  </p>\r\n<p>70 km/h: ± 45 m\r\n  </p>\r\n<p>90 km/h: ±70 m</p>\r\n<p>120 km/h: ±110 m</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Is catching up allowed at this intersection?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image39_170528_132020.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The left-hand overtaking of a car, a two-wheeled motor vehicle or a vehicle with more than two wheels shall be prohibited:</p>\r\n<p>- at the intersections where the right prevails;</p>\r\n<p> - at the other intersections for drivers who must give priority.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "You drive inside the built-up area.",
+      "image": "images/oefenvragen/Snelheid-image85_170511_100056.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "invulAntwoord",
+        "fields": {
+          "zin": "Hoe snel mag je in deze straat rijden?  (Enkel getal invullen)",
+          "antwoord": "30"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>In a school environment, speed is limited to 30 km per hour.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "From this road sign is",
+      "image": "images/oefenvragen/Verkeersborden-image146.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "it shall be prohibited to catch up with a belt or vehicle with more than two wheels.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "it is not appropriate to catch up with a belt or vehicle with more than two wheels.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "it is permitted to catch up with a belt or vehicle with more than two wheels.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign means the end of the ban imposed by the traffic sign C35</p>\r\n<p>The C35 sign means that, from the traffic sign to the next intersection, it is forbidden to catch a span or a vehicle with more than two wheels on the left.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "When can the front fog lights be lit?",
+      "image": "images/oefenvragen/Techniek-image138.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "When fog reduces visibility to 100 meters.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Always between the fall of the evening and the dawn of the day.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Always, out of town.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The rear fog lamp shall be lit when visibility by snow or fog is less than about 100 metres and always in the event of strong rain. Under the same conditions, the front fog lights may be lit.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "What sign is the number of the motorway?",
+      "image": "",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/F23a.png",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "",
+          "afbeelding": "images/oefenvragen/F23c.png",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A green sign with a number on it indicates an international road.</p>\r\n<p>The blue sign indicates a regular road.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "There are no signs at the intersection. Who's got priority?",
+      "image": "images/oefenvragen/voorrang-image81.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Drivers coming from the right have priority.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Road users coming from the right have priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Whoever arrives at the intersection first takes priority.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>There are no priority signs.</p>\r\n<p>This is therefore a priority for the right between drivers.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "In what order are these vehicles allowed to cross? Drag (the frames of) the vehicles in the correct order.",
+      "image": "images/oefenvragen/image126.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "volgordeAntwoord",
+        "fields": {
+          "zin1": "",
+          "zin2": "",
+          "zin3": "",
+          "afbeelding1": "images/oefenvragen/VW-groen.png",
+          "afbeelding2": "images/oefenvragen/VW-wit.png",
+          "afbeelding3": "images/oefenvragen/VW-rood.png"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The red car should give priority to the main road, so to the white and green car.</p>\r\n<p>The driver turning to the left shall give priority to the drivers on the lane he is leaving. The white car must therefore give priority to the green car.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "What's the brown strip?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image10.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "A bike path.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "It's a bike congestion strip.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A bicycle suggestions strip is part of the lane.</p>\r\n<p>You have to drive your vehicle to the right on the lane.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "A bicycle path is part of the lane.",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image14.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "True",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "False",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The cycle path is part of the public road, but not of the lane.</p>\r\n<p>You can't drive your car on the bike path.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Should the light grey car, which wants to turn right, stop at the red traffic light on his left?",
+      "image": "images/oefenvragen/hierarchie-overweg-image93.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The grey wagon should not stop, because the three-coloured circular traffic light is not on its right side.</p>\r\n<p>A three-colored circular traffic light should always be on your right.\r\n  </p>\r\n<p>When it is not circular, but in the form of arrows, this is not the case.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "You're driving 30 km/h on this street. What are you doing?",
+      "image": "images/oefenvragen/Snelheid-image3.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Nothing special.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Stop!",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Let go of the gas!",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>You drive behind a cyclist who you can't catch up on this street as you can't leave one meter sideways. So you'll have to adjust your speed. In addition, a moped rider coming from opposite direction will only be able to cross in a safe way just a little further, where no car is parked on the left side of the road.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "The lane is marked by",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image2.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the blue arrow.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the orange arrow.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the grey arrow.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The lane is the part of the public road which is designed for vehicles. A bicycle suggestions strip is part of the lane.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "What distance do you keep from the vehicle for you when it rains?",
+      "image": "images/oefenvragen/Techniek-image136.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Keep the same distance as in dry weather.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You keep a bigger distance than dry weather.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You keep a smaller distance than dry weather.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Due to bad weather conditions, such as poor visibility due to fog, heavy rain or slippery snow or freezing rain, the total stop distance will increase. So keep more distance from the vehicle for you.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "You need to get to the right lane. Do you have priority over the traffic that runs there?",
+      "image": "images/oefenvragen/Voorrang-image41.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>When changing lanes you have to give priority, because you make a manoeuvre.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "In what order are these road users allowed to cross? Drag (the frames of) the road users in the correct order.",
+      "image": "images/oefenvragen/Voorrang-image161.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "volgordeAntwoord",
+        "fields": {
+          "zin1": "",
+          "zin2": "",
+          "zin3": "",
+          "afbeelding1": "images/oefenvragen/Tram.png",
+          "afbeelding2": "images/oefenvragen/VW-wit.png",
+          "afbeelding3": "images/oefenvragen/VW-donker-grijze-wagen.png"
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p><strong>Attention, this question is a serious offense. A wrong answer costs you five points on the exam.</strong></p>\r\n<p>Rail vehicles always have priority.\r\n  </p>\r\n<p>The driver turning to the left shall give priority to the drivers on the lane he is leaving. The grey wagon must therefore give priority to the white wagon.\r\n  </p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "The lane is blocked by work. What are you doing?",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image79.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can continue on the particularly overrideable bed.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have to turn around.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're obliged to turn left.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The particularly overcrowdable bed is reserved for regular common transport vehicles (bus or tram).</p>\r\n<p>Other drivers may not ride them, except to drive around an obstacle on the lane.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "There's been an accident, and a wounded man asks for a painkiller. What are you doing?",
+      "image": "images/oefenvragen/Lading-pech-ongeval-2Medicatie.JPG",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You give him the painkiller.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're just giving him a glass of water.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You're not giving him anything.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>Drug administration is not an emergency. That is reserved for doctors and other medical professions.</p>\r\n<p>Other people who give medication are legally punishable.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "There's no traffic, can you turn around?",
+      "image": "images/oefenvragen/Verkeersborden-image61.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, if the lane is wide enough.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>From the road sign to the next intersection, ban to reverse.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Turn left at the next intersection",
+      "image": "images/oefenvragen/image10.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "shall be prohibited for all drivers.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is only allowed for cyclists.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "is only allowed for cyclists and mopeds.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The sign forbids drivers from turning left. However, the underboard allows this for the cyclists in this case.<br></p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "What is the minimum speed of this motorcycle on a motorway?",
+      "image": "images/oefenvragen/Snelheid-image85.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "There's no minimum speed.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "70 km/h.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "100 km/h.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The minimum speed for all vehicles on the motorway is 70 km/h.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "You're lost. Can you stop on the bad luck lane to set the GPS?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image94.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can do that with the 4 direction indicators.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "I'll let you do that on the bad side.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You can't do that on the bad side.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A broad continuous line indicates the imaginary edge of the lane. The right-hand section is reserved for stopping and parking except on motorways and motorways.</p>\r\n<p>You can't use this bad luck strip unless you have bad luck.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "These arrows",
+      "image": "images/oefenvragen/Openbare-weg-en-markeringen-image34.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Make me turn right.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Announce a lane reduction.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "indicate the direction of the next bend.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The slanted arrows on a lane announce the end of this lane.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Can your driver's license be revoked if you drive through a red light?",
+      "image": "images/oefenvragen/Mobiliteit-rijbewijs-milieu-image39.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The driver's driving licence may be withdrawn in the event of a breach of the 2nd, 3rd or 4th degree or if the driver has exceeded the maximum authorised speed by more than 20 km/h within a built-up area, zone 30, school environment, residential or heirloom or if the driver has exceeded the maximum authorised speed by more than 30 km/h.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Are the two vehicles turning left right?",
+      "image": "",
+      "video": "fvzIU9MP6Ec"
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "2",
+    "clarification": "<p>The cross is done on the right.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Can the vehicle turn right here?",
+      "image": "images/oefenvragen/Bewgingen-en-manoeuvres-image3.png",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>No, the round road sign obliges the driver to drive straight ahead at the next intersection.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "You're on the motorway. How fast can you drive here?",
+      "image": "images/oefenvragen/Snelheid-image56.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "90 km/h",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "120 km/h",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>The speed is limited to 120 km/h on motorways.</p>\r\n<p>Where a sign only covers an exit to the right of the lane divided into lanes, it shall be supplemented by a white underboard with a black arrow.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "How much distance do you have to keep when parking at a crossroads?",
+      "image": "images/oefenvragen/Stilstaan-en-parkeren-image25.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "1 meter",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "5 metres",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "20 metres",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>It is prohibited to park or stand still near a crossroads, less than 5 metres from the extension of the adjacent edge of the crossroads.<br></p>\r\n",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "Is catching up on the left on a public road where this sign is?",
+      "image": "images/oefenvragen/Bewegingen-en-manoeuvres-image34.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yeah, but not at a crossroads.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>This sign means it's a priority road.</p>\r\n<p>It is only forbidden to catch up at intersections where you must give priority.\r\n</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "This sign indicates that",
+      "image": "images/oefenvragen/Verkeersborden-image30_170721_213747.jpeg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "traffic in both directions has been re-approved.",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "the catching up is prohibited.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "You have priority at the narrow passage.",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>\r\nTraffic allowed in two directions after a section of the one-way lane.</p>",
+    "givenAnswer": null
+  },
+  {
+    "questionArray": {
+      "question": "You drive the white car. Do you have to give priority to the cyclist?",
+      "image": "images/oefenvragen/Voorrang-image148.jpg",
+      "video": ""
+    },
+    "answerArray": [
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "Yes",
+          "afbeelding": "",
+          "correct": "1"
+        }
+      },
+      {
+        "type": "normaalAntwoord",
+        "fields": {
+          "tekst": "No",
+          "afbeelding": "",
+          "correct": ""
+        }
+      }
+    ],
+    "pointsCategory": "1",
+    "clarification": "<p>A reverse triangle means that you must give priority</p>",
+    "givenAnswer": null
+  }
+]
